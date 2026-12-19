@@ -1,0 +1,27 @@
+TOP-UP/WALLET PAYMENT UPDATE REPORT
+
+
+Implemented:
+- Top-Up now asks for a whole-number amount, bounded by configured min/max.
+- Shows the configured local payment QR and configured UPI address when present.
+- Requires an image screenshot and then a UTR/transaction ID before creating a request.
+- Stores screenshot Telegram file_id, UTR, user ID, username, amount, status, and timestamps in the existing payments database structure.
+- Rejects duplicate UTR values (case-insensitive), with duplicate check and request insert guarded by the database lock.
+- Sends request details and screenshot to configured payment reviewers, with APPROVE/REJECT controls.
+- Wallet Top-Up approval checks pending status and saves approved status plus wallet credit together under the database lock; repeat approval is blocked.
+- User receives a success message with credited amount and new wallet balance.
+- Admin Payments screen now summarizes Pending, Approved, Rejected, and total history records.
+- Existing non-top-up plan payment handling remains in place.
+
+
+Validation performed:
+- Python syntax compile passed.
+- Existing coupon-related tests passed.
+- New static Top-Up regression checks passed.
+
+
+Limitations / not verified in this offline code review:
+- Telegram live integration was not exercised (no bot token/live test environment).
+- Payment authenticity is still manual: screenshot and UTR are collected, but actual bank/UPI settlement cannot be verified by the bot.
+- Optional admin rejection reason input was not added; rejection currently uses the existing reject action and standard rejection notification.
+- Existing JSON database provides application-level locking and atomic file save, not a SQL transaction engine or cross-host distributed lock.

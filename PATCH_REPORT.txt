@@ -1,0 +1,41 @@
+MINISTERxHOSTING — COUPON SYSTEM PATCH REPORT
+
+
+Modified files:
+- bot.py
+- coupon_core.py (new)
+- test_coupon_core.py (new)
+- test_coupon_integration_static.py (new)
+- test_coupon_migration.py (new)
+- COUPON_SYSTEM_UPDATE.md (new)
+
+
+Implemented:
+- Coupon validation and normalized legacy coupon fields
+- Plan restriction and enabled/status validation
+- Discount calculations with zero-price floor
+- SQLite-backed atomic usage ledger and migration
+- Total/per-user limits and concurrent redemption protection
+- Coupon apply/save and checkout integration
+- 100% coupon direct activation path
+- Paid coupon discounted amount with existing manual proof/approval flow
+- Payment rejection claim release
+- Coupon admin add/auto/edit/enable/disable/delete commands
+- Coupon validity duration, plan days, bot-slot override fields
+- Plan activation idempotency key
+- Hardcoded bot token removed; deployment must set BOT_TOKEN
+
+
+Verification:
+- Python syntax compile: passed
+- Unit + static tests: 23 passed
+- Legacy SQLite migration test: passed
+- Full Telegram runtime test: not run
+- Live payment verification: not run (existing manual admin workflow)
+- End-to-end suite for all 17 requested scenarios: not run
+
+
+Important deployment note:
+The uploaded original ZIP contained a hard-coded bot token. It has been removed
+from the patched source, but the original token must be revoked/rotated through
+BotFather before redeploying. Set the replacement token using BOT_TOKEN.

@@ -1,0 +1,16 @@
+CHANNEL JOIN VERIFICATION UPDATE
+
+Updated the mandatory join-verification system from Groups to Channels.
+
+Changes:
+- Admin panel now uses Channel Join Settings / Approval Channels.
+- Add, Remove, List, Verify toggle and Stats are channel-labelled.
+- User verification prompts now say Channel Join Required and include Join Channel buttons.
+- Membership check uses Telegram get_chat_member against configured channel IDs/handles.
+- Default required channel: @himanshu_official1 (https://t.me/himanshu_official1).
+- Existing required_groups setting is migrated/read as required_channels on startup for compatibility.
+- Existing private approval destination (used for bot upload approvals) was not changed.
+- Other UI and top-up code was not intentionally changed.
+
+Note: The bot must be an administrator in each required channel so membership checks can work reliably.
+Validation: main.py compiles; existing top-up/coupon tests passed (24 tests).
