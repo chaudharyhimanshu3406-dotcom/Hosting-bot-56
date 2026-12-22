@@ -830,6 +830,33 @@
         "bots_uploaded": 0,
         "logins": 7
       }
+    },
+    "6530679448": {
+      "_id": 6530679448,
+      "name": "unknown",
+      "username": "VIPDEVS",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-22T14:01:27.366951+00:00",
+      "last_seen": "2026-12-22T14:01:27.366974+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
     }
   },
   "bots": {
