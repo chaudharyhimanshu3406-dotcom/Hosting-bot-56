@@ -924,6 +924,33 @@
         "bots_uploaded": 0,
         "logins": 21
       }
+    },
+    "9113989281": {
+      "_id": 9113989281,
+      "name": "тιтαη",
+      "username": "G0zog",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-22T14:56:13.678234+00:00",
+      "last_seen": "2026-12-22T14:56:13.678409+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
     }
   },
   "bots": {
