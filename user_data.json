@@ -1290,12 +1290,12 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T18:29:58.394151+00:00",
-      "last_seen": "2026-12-22T18:29:58.394175+00:00",
+      "last_seen": "2026-12-22T18:31:31.016746+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
       "kyc": false,
-      "verified": false,
+      "verified": true,
       "verified_at": null,
       "ref_by": null,
       "ref_count": 0,
@@ -1306,8 +1306,8 @@
       "referrals": [],
       "stats": {
         "commands": 0,
-        "bots_uploaded": 0,
-        "logins": 1
+        "bots_uploaded": 2,
+        "logins": 10
       }
     }
   },
@@ -1371,6 +1371,31 @@
       "last_started": "2026-12-22T13:13:25.093999+00:00",
       "last_error": "",
       "last_exit_code": null
+    },
+    "ce883a6cade9c287": {
+      "_id": "ce883a6cade9c287",
+      "owner": 8665008403,
+      "name": "requirements",
+      "dir": "/app/sandbox/8665008403_ce883a6cade9c287",
+      "created": "2026-12-22T18:30:37.898028+00:00",
+      "enc_files": [
+        {
+          "key_id": "x4Hr1nz-NZAE4Q5NYyHBKg",
+          "enc_path": "/app/storage/encfiles/8665008403/1797964238_requirements_txt.enc",
+          "filename": "requirements.txt",
+          "rel_path": "requirements.txt"
+        }
+      ],
+      "env": {},
+      "status": "pending_approval",
+      "cron": {},
+      "security_scan": {
+        "verdict": "SUSPICIOUS",
+        "risk_score": 30,
+        "summary": "File type 'requirements.txt' allow nahi hai."
+      },
+      "gh_synced_at": 0,
+      "approval_status": "pending"
     }
   },
   "payments": [
@@ -1873,6 +1898,22 @@
       "verdict": "SUSPICIOUS",
       "risk_score": 30,
       "summary": "File type 'requirements.txt' allow nahi hai."
+    },
+    {
+      "ts": "2026-12-22T18:30:38.145173+00:00",
+      "uid": "8665008403",
+      "filename": "requirements.txt",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 30,
+      "summary": "File type 'requirements.txt' allow nahi hai."
+    },
+    {
+      "ts": "2026-12-22T18:30:39.422082+00:00",
+      "uid": "8665008403",
+      "filename": "bot.py",
+      "verdict": "SAFE",
+      "risk_score": 20,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
     }
   ],
   "referral_claims": {},
