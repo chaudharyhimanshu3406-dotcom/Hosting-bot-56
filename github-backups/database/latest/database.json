@@ -1,0 +1,109 @@
+{
+  "users": {
+    "8816528707": {
+      "_id": 8816528707,
+      "name": "Himanshu_Developer",
+      "username": "himanshu_Developer1",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-22T12:32:42.140687+00:00",
+      "last_seen": "2026-12-22T12:50:09.375777+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 32
+      }
+    },
+    "8755911692": {
+      "_id": 8755911692,
+      "name": "HIMANSHU RAJ",
+      "username": "Ethical_hacker1232",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-22T12:34:03.112446+00:00",
+      "last_seen": "2026-12-22T12:34:30.334051+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 7
+      }
+    }
+  },
+  "bots": {},
+  "payments": [],
+  "admins": {},
+  "audit": [
+    {
+      "ts": "2026-12-22T12:32:33.514846+00:00",
+      "uid": 8816528707,
+      "action": "owner_backup_sent",
+      "detail": "size=101126 file=himanshu_bothost_complete_backup_20261222_123232.zip"
+    },
+    {
+      "ts": "2026-12-22T12:33:19.586570+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=admin bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T12:33:28.593573+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=main bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T12:34:59.920133+00:00",
+      "uid": 8816528707,
+      "action": "ref_reward_set",
+      "detail": "10"
+    },
+    {
+      "ts": "2026-12-22T12:37:52.984404+00:00",
+      "uid": 8816528707,
+      "action": "grpv_add",
+      "detail": "name=FILE CHANNEL id=@bkkit5u"
+    },
+    {
+      "ts": "2026-12-22T12:38:38.248958+00:00",
+      "uid": 8816528707,
+      "action": "grpv_add",
+      "detail": "name=FREE FIRE PANEL SELLER id=@FreeFirePanelSeller3"
+    }
+  ],
+  "credit_redeem_codes": {},
+  "coupons": {},
+  "tickets": {},
+  "scheduled_broadcasts": [],
+  "notes": {},
+  "rate_violations": {},
+  "scan_log": [],
+  "referral_claims": {},
+  "trial_used_ids": [],
+  "_schema_version": 2
+}
