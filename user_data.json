@@ -1309,6 +1309,33 @@
         "bots_uploaded": 2,
         "logins": 26
       }
+    },
+    "8660068736": {
+      "_id": 8660068736,
+      "name": "𝗥𝐈𝗠𝐔𝗥𝐔 ꪶ",
+      "username": "",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-22T20:27:44.046955+00:00",
+      "last_seen": "2026-12-22T20:28:34.195131+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 1,
+        "logins": 3
+      }
     }
   },
   "bots": {
@@ -1371,6 +1398,26 @@
       "last_started": "2026-12-22T13:13:25.093999+00:00",
       "last_error": "",
       "last_exit_code": null
+    },
+    "f5f558be9c0c0cff": {
+      "_id": "f5f558be9c0c0cff",
+      "owner": 8660068736,
+      "name": "Hosting_1AM-FIX",
+      "dir": "/app/sandbox/8660068736_f5f558be9c0c0cff",
+      "created": "2026-12-22T20:28:34.580225+00:00",
+      "enc_files": [
+        {
+          "key_id": "rkrIqQ3gZmm1lYHNLL779w",
+          "enc_path": "/app/storage/encfiles/8660068736/1797971315_Hosting_1AM-FIX_py.enc",
+          "filename": "Hosting_1AM-FIX.py",
+          "rel_path": "Hosting_1AM-FIX.py"
+        }
+      ],
+      "env": {},
+      "status": "pending_approval",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "pending"
     }
   },
   "payments": [
@@ -1898,6 +1945,14 @@
       "ts": "2026-12-22T18:30:39.422082+00:00",
       "uid": "8665008403",
       "filename": "bot.py",
+      "verdict": "SAFE",
+      "risk_score": 20,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-22T20:28:34.835710+00:00",
+      "uid": "8660068736",
+      "filename": "Hosting_1AM-FIX.py",
       "verdict": "SAFE",
       "risk_score": 20,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
