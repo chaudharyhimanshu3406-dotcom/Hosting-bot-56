@@ -1175,6 +1175,86 @@
         "bots_uploaded": 0,
         "logins": 9
       }
+    },
+    "6932209742": {
+      "_id": 6932209742,
+      "name": "𝗚𝗼𝗷𝗼 メ 𝗦𝗔𝗧𝗢𝗥𝗨 シ",
+      "username": "princecoder1",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-22T16:54:36.495161+00:00",
+      "last_seen": "2026-12-22T16:54:48.690560+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 999.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T16:54:48.710380+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 999.0,
+          "balance": 999.0,
+          "ref": "CREDIT6F7C63E2:6932209742",
+          "note": "Redeem code CREDIT6F7C63E2"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT6F7C63E2:6932209742"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 6
+      }
+    },
+    "8523918665": {
+      "_id": 8523918665,
+      "name": "Shivam",
+      "username": "",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-22T16:57:57.286905+00:00",
+      "last_seen": "2026-12-22T16:59:00.662091+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T16:58:26.831434+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:8523918665",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:8523918665"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 11
+      }
     }
   },
   "bots": {
@@ -1548,13 +1628,25 @@
       "uid": 8771273114,
       "action": "credit_redeem_code",
       "detail": "code=CREDIT6F7C63E2 credits=999.0"
+    },
+    {
+      "ts": "2026-12-22T16:54:48.733623+00:00",
+      "uid": 6932209742,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT6F7C63E2 credits=999.0"
+    },
+    {
+      "ts": "2026-12-22T16:58:26.853185+00:00",
+      "uid": 8523918665,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
     }
   ],
   "credit_redeem_codes": {
     "CREDIT262D7074": {
       "credits": 20.0,
       "max_uses": 100,
-      "uses": 15,
+      "uses": 16,
       "per_user_limit": 1,
       "used_by": {
         "8162692393": 1,
@@ -1571,7 +1663,8 @@
         "7777242287": 1,
         "7598931348": 1,
         "6116640154": 1,
-        "8157796187": 1
+        "8157796187": 1,
+        "8523918665": 1
       },
       "enabled": true,
       "expiry": "2026-12-29T13:09:23.401056+00:00",
@@ -1653,16 +1746,22 @@
           "uid": 8157796187,
           "credits": 20.0,
           "ts": "2026-12-22T15:48:29.819112+00:00"
+        },
+        {
+          "uid": 8523918665,
+          "credits": 20.0,
+          "ts": "2026-12-22T16:58:26.831623+00:00"
         }
       ]
     },
     "CREDIT6F7C63E2": {
       "credits": 999.0,
       "max_uses": 2,
-      "uses": 1,
+      "uses": 2,
       "per_user_limit": 1,
       "used_by": {
-        "8771273114": 1
+        "8771273114": 1,
+        "6932209742": 1
       },
       "enabled": true,
       "expiry": "2026-12-22T17:50:27.004522+00:00",
@@ -1674,6 +1773,11 @@
           "uid": 8771273114,
           "credits": 999.0,
           "ts": "2026-12-22T16:52:20.941259+00:00"
+        },
+        {
+          "uid": 6932209742,
+          "credits": 999.0,
+          "ts": "2026-12-22T16:54:48.710405+00:00"
         }
       ]
     }
