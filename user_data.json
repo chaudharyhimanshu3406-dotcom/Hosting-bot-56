@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-22T16:27:54.926745+00:00",
+      "last_seen": "2026-12-22T16:50:26.982375+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 91
+        "logins": 98
       }
     },
     "7712542533": {
@@ -1135,6 +1135,46 @@
         "bots_uploaded": 0,
         "logins": 8
       }
+    },
+    "8771273114": {
+      "_id": 8771273114,
+      "name": "LOVE",
+      "username": "kazutoraNexx",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-22T16:51:59.406337+00:00",
+      "last_seen": "2026-12-22T16:53:04.683628+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 999.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T16:52:20.941228+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 999.0,
+          "balance": 999.0,
+          "ref": "CREDIT6F7C63E2:8771273114",
+          "note": "Redeem code CREDIT6F7C63E2"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT6F7C63E2:8771273114"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 9
+      }
     }
   },
   "bots": {
@@ -1496,6 +1536,18 @@
       "uid": 8755911692,
       "action": "plan_purchase_credits",
       "detail": "plan=enterprise credits=350.0 id=cp_Z87U0U0NAY"
+    },
+    {
+      "ts": "2026-12-22T16:50:27.026912+00:00",
+      "uid": 8816528707,
+      "action": "credit_redeem_code_create",
+      "detail": "code=CREDIT6F7C63E2 credits=999.0 uses=2"
+    },
+    {
+      "ts": "2026-12-22T16:52:20.967650+00:00",
+      "uid": 8771273114,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT6F7C63E2 credits=999.0"
     }
   ],
   "credit_redeem_codes": {
@@ -1601,6 +1653,27 @@
           "uid": 8157796187,
           "credits": 20.0,
           "ts": "2026-12-22T15:48:29.819112+00:00"
+        }
+      ]
+    },
+    "CREDIT6F7C63E2": {
+      "credits": 999.0,
+      "max_uses": 2,
+      "uses": 1,
+      "per_user_limit": 1,
+      "used_by": {
+        "8771273114": 1
+      },
+      "enabled": true,
+      "expiry": "2026-12-22T17:50:27.004522+00:00",
+      "validity": "1h",
+      "created_at": "2026-12-22T16:50:27.004612+00:00",
+      "created_by": 8816528707,
+      "redemption_log": [
+        {
+          "uid": 8771273114,
+          "credits": 999.0,
+          "ts": "2026-12-22T16:52:20.941259+00:00"
         }
       ]
     }
