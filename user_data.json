@@ -951,6 +951,46 @@
         "bots_uploaded": 0,
         "logins": 1
       }
+    },
+    "6116640154": {
+      "_id": 6116640154,
+      "name": "Prince",
+      "username": "Prince_0xo",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-22T14:58:07.390257+00:00",
+      "last_seen": "2026-12-22T14:58:32.512836+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T14:58:29.093020+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:6116640154",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:6116640154"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 7
+      }
     }
   },
   "bots": {
@@ -1185,13 +1225,19 @@
       "uid": 7598931348,
       "action": "credit_redeem_code",
       "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-22T14:58:29.109433+00:00",
+      "uid": 6116640154,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
     }
   ],
   "credit_redeem_codes": {
     "CREDIT262D7074": {
       "credits": 20.0,
       "max_uses": 100,
-      "uses": 13,
+      "uses": 14,
       "per_user_limit": 1,
       "used_by": {
         "8162692393": 1,
@@ -1206,7 +1252,8 @@
         "8716831311": 1,
         "8616717312": 1,
         "7777242287": 1,
-        "7598931348": 1
+        "7598931348": 1,
+        "6116640154": 1
       },
       "enabled": true,
       "expiry": "2026-12-29T13:09:23.401056+00:00",
@@ -1278,6 +1325,11 @@
           "uid": 7598931348,
           "credits": 20.0,
           "ts": "2026-12-22T14:18:18.656801+00:00"
+        },
+        {
+          "uid": 6116640154,
+          "credits": 20.0,
+          "ts": "2026-12-22T14:58:29.093805+00:00"
         }
       ]
     }
