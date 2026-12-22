@@ -1108,6 +1108,33 @@
         "bots_uploaded": 0,
         "logins": 1
       }
+    },
+    "8903528805": {
+      "_id": 8903528805,
+      "name": "CODEX",
+      "username": "Plokywh",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-22T16:34:48.650725+00:00",
+      "last_seen": "2026-12-22T16:35:28.087037+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 8
+      }
     }
   },
   "bots": {
