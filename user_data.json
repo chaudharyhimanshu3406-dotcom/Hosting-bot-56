@@ -723,6 +723,46 @@
         "bots_uploaded": 0,
         "logins": 3
       }
+    },
+    "8616717312": {
+      "_id": 8616717312,
+      "name": "Kartik Gupta",
+      "username": "Deepak102030j",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-22T13:40:25.132375+00:00",
+      "last_seen": "2026-12-22T13:41:14.329223+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T13:40:43.958807+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:8616717312",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:8616717312"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 10
+      }
     }
   },
   "bots": {
@@ -939,13 +979,19 @@
       "uid": 8716831311,
       "action": "credit_redeem_code",
       "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-22T13:40:44.009546+00:00",
+      "uid": 8616717312,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
     }
   ],
   "credit_redeem_codes": {
     "CREDIT262D7074": {
       "credits": 20.0,
       "max_uses": 100,
-      "uses": 10,
+      "uses": 11,
       "per_user_limit": 1,
       "used_by": {
         "8162692393": 1,
@@ -957,7 +1003,8 @@
         "8360502242": 1,
         "8990955935": 1,
         "8181720032": 1,
-        "8716831311": 1
+        "8716831311": 1,
+        "8616717312": 1
       },
       "enabled": true,
       "expiry": "2026-12-29T13:09:23.401056+00:00",
@@ -1014,6 +1061,11 @@
           "uid": 8716831311,
           "credits": 20.0,
           "ts": "2026-12-22T13:25:04.647892+00:00"
+        },
+        {
+          "uid": 8616717312,
+          "credits": 20.0,
+          "ts": "2026-12-22T13:40:43.959090+00:00"
         }
       ]
     }
