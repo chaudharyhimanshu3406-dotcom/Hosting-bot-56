@@ -857,6 +857,60 @@
         "bots_uploaded": 0,
         "logins": 1
       }
+    },
+    "8285357142": {
+      "_id": 8285357142,
+      "name": "pvt",
+      "username": "",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-22T14:13:15.468157+00:00",
+      "last_seen": "2026-12-22T14:13:39.663555+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 5
+      }
+    },
+    "7598931348": {
+      "_id": 7598931348,
+      "name": "Ꮶɪʟʟᴇʀ ꕶʜᴀʀᴍᴀ (ꕶɪʟᴇɴᴛ)",
+      "username": "SIL3NT_KILLER",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-22T14:15:17.418272+00:00",
+      "last_seen": "2026-12-22T14:17:35.162517+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 18
+      }
     }
   },
   "bots": {
