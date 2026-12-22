@@ -1,0 +1,166 @@
+{
+  "users": {
+    "9254474315": {
+      "_id": 9254474315,
+      "name": "—͟͞𝐌𝐫 𝐋stgp 𒈞",
+      "username": "lstgp",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-22T12:51:55.419078+00:00",
+      "last_seen": "2026-12-22T13:01:01.502058+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 3,
+        "logins": 36
+      }
+    },
+    "8816528707": {
+      "_id": 8816528707,
+      "name": "Himanshu_Developer",
+      "username": "himanshu_Developer1",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-22T12:52:27.397264+00:00",
+      "last_seen": "2026-12-22T13:04:06.775613+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 20
+      }
+    }
+  },
+  "bots": {
+    "1e738604ad1f6d3d": {
+      "_id": "1e738604ad1f6d3d",
+      "owner": 9254474315,
+      "name": "premiumhostingbot",
+      "dir": "/app/sandbox/9254474315_1e738604ad1f6d3d",
+      "created": "2026-12-22T12:57:15.470091+00:00",
+      "enc_files": [
+        {
+          "key_id": "348dm63URgCcGVPdiNWo4A",
+          "enc_path": "/app/storage/encfiles/9254474315/1797944235_premiumhostingbot_py.enc",
+          "filename": "premiumhostingbot.py",
+          "rel_path": "premiumhostingbot.py"
+        }
+      ],
+      "env": {},
+      "status": "crashed",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-22T13:01:02.183692+00:00",
+      "last_error": "════════════════ START 2026-12-22T13:01:02.121963+00:00 ════════════════\n  File \"/app/sandbox/9254474315_1e738604ad1f6d3d/premiumhostingbot.py\", line 1776\n    upt, SystemExit):\n                   ^\nSyntaxError: unmatched ')'",
+      "last_exit_code": 1,
+      "last_exit_at": "2026-12-22T13:01:02.233063+00:00"
+    }
+  },
+  "payments": [],
+  "admins": {},
+  "audit": [
+    {
+      "ts": "2026-12-22T12:51:53.780527+00:00",
+      "uid": 8816528707,
+      "action": "owner_backup_sent",
+      "detail": "size=101128 file=himanshu_bothost_complete_backup_20261222_125152.zip"
+    },
+    {
+      "ts": "2026-12-22T12:52:27.710840+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=fb6a205e66575e0f"
+    },
+    {
+      "ts": "2026-12-22T12:53:42.011166+00:00",
+      "uid": 9254474315,
+      "action": "bot_delete",
+      "detail": "bot=fb6a205e66575e0f; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-22T12:55:08.993888+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=eee33bea33c5b111"
+    },
+    {
+      "ts": "2026-12-22T12:56:51.491372+00:00",
+      "uid": 9254474315,
+      "action": "bot_delete",
+      "detail": "bot=eee33bea33c5b111; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-22T12:58:15.182192+00:00",
+      "uid": 9254474315,
+      "action": "bot_download",
+      "detail": "bot=1e738604ad1f6d3d"
+    },
+    {
+      "ts": "2026-12-22T13:00:29.866684+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=1e738604ad1f6d3d"
+    }
+  ],
+  "credit_redeem_codes": {},
+  "coupons": {},
+  "tickets": {},
+  "scheduled_broadcasts": [],
+  "notes": {},
+  "rate_violations": {},
+  "scan_log": [
+    {
+      "ts": "2026-12-22T12:51:56.604888+00:00",
+      "uid": "9254474315",
+      "filename": "lavnewprminumhosterrobot.py",
+      "verdict": "SAFE",
+      "risk_score": 15,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-22T12:55:01.192336+00:00",
+      "uid": "9254474315",
+      "filename": "storel.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-22T12:57:15.747168+00:00",
+      "uid": "9254474315",
+      "filename": "premiumhostingbot.py",
+      "verdict": "SAFE",
+      "risk_score": 5,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    }
+  ],
+  "referral_claims": {},
+  "trial_used_ids": [],
+  "_schema_version": 2
+}
