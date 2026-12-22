@@ -803,6 +803,33 @@
         "bots_uploaded": 0,
         "logins": 10
       }
+    },
+    "7134049299": {
+      "_id": 7134049299,
+      "name": "ABHASH[🇮🇳]",
+      "username": "Abhasff",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-22T13:53:38.713179+00:00",
+      "last_seen": "2026-12-22T13:54:21.330765+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 7
+      }
     }
   },
   "bots": {
