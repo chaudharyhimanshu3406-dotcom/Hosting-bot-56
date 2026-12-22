@@ -546,7 +546,7 @@ TOKEN = (
     os.environ.get("BOT_TOKEN")
     or os.environ.get("MAIN_BOT_TOKEN")
     or os.environ.get("TELEGRAM_BOT_TOKEN")
-    or "9009711307:AAGHKWNQt_q6PafMRfe-_lR5FOVMtxXsYPY"
+    or "9009711307:AAGFm-DI6_Z0gg_rkOVoVXP1MO-hH9nranA"
 ).strip()
 try:
     OWNER_ID = int(os.environ.get("OWNER_ID", "8816528707"))
