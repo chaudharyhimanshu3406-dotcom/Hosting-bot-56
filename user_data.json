@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-22T16:21:36.563414+00:00",
+      "last_seen": "2026-12-22T16:27:54.926745+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 85
+        "logins": 91
       }
     },
     "7712542533": {
@@ -178,13 +178,13 @@
       "_id": 8755911692,
       "name": "HIMANSHU RAJ",
       "username": "Ethical_hacker1232",
-      "plan": "free",
-      "plan_expires": null,
+      "plan": "enterprise",
+      "plan_expires": "2027-01-11T16:27:02.407623+00:00",
       "joined": "2026-12-22T13:10:57.908599+00:00",
-      "last_seen": "2026-12-22T16:23:57.790389+00:00",
+      "last_seen": "2026-12-22T16:27:30.540280+00:00",
       "banned": false,
       "ban_reason": "",
-      "wallet": 20.0,
+      "wallet": 30.0,
       "kyc": false,
       "verified": true,
       "verified_at": null,
@@ -202,17 +202,67 @@
           "balance": 20.0,
           "ref": "CREDIT262D7074:8755911692",
           "note": "Redeem code CREDIT262D7074"
+        },
+        {
+          "id": "ct00002",
+          "ts": "2026-12-22T16:25:15.805889+00:00",
+          "type": "credit",
+          "kind": "topup",
+          "amount": 60.0,
+          "balance": 80.0,
+          "ref": "301I0Z2H",
+          "note": "Credit purchase #301I0Z2H (paid ₹20)"
+        },
+        {
+          "id": "ct00003",
+          "ts": "2026-12-22T16:26:17.465659+00:00",
+          "type": "credit",
+          "kind": "topup",
+          "amount": 300.0,
+          "balance": 380.0,
+          "ref": "JGMO47WW",
+          "note": "Credit purchase #JGMO47WW (paid ₹100)"
+        },
+        {
+          "id": "ct00004",
+          "ts": "2026-12-22T16:27:02.407582+00:00",
+          "type": "debit",
+          "kind": "purchase",
+          "amount": 350.0,
+          "balance": 30.0,
+          "ref": "cp_Z87U0U0NAY",
+          "note": "Plan Enterprise"
         }
       ],
       "coin_refs": [
-        "redeem_code:CREDIT262D7074:8755911692"
+        "redeem_code:CREDIT262D7074:8755911692",
+        "topup:301I0Z2H",
+        "topup:JGMO47WW",
+        "purchase:cp_Z87U0U0NAY"
       ],
       "referrals": [],
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 29
-      }
+        "logins": 57
+      },
+      "plan_started": "2026-12-22T16:27:02.407623+00:00",
+      "last_expiry_warn": -1,
+      "expiry_reminded_for": null,
+      "purchase_history": [
+        {
+          "type": "plan_purchase_credits",
+          "ts": "2026-12-22T16:27:02.408487+00:00",
+          "plan": "enterprise",
+          "credits": 350.0,
+          "purchase_id": "cp_Z87U0U0NAY",
+          "mode": "fresh",
+          "expires": "2027-01-11T16:27:02.407623+00:00"
+        }
+      ],
+      "plan_activation_ids": [
+        "cp_Z87U0U0NAY"
+      ]
     },
     "8630586430": {
       "_id": 8630586430,
@@ -1122,7 +1172,50 @@
       "last_exit_code": null
     }
   },
-  "payments": [],
+  "payments": [
+    {
+      "id": "301I0Z2H",
+      "uid": 8755911692,
+      "username": "Ethical_hacker1232",
+      "method": "upi",
+      "plan": null,
+      "amount": 20,
+      "status": "approved",
+      "ts": "2026-12-22T16:24:59.481658+00:00",
+      "kind": "credit_topup",
+      "screenshot_file_id": "AgACAgUAAxkBAAIKbGsqpE1l3pu97ngNSk-4TmPKEBAfAAL0FGsbZAlQVXOHLcXg1t5PAQADAgADeQADPQQ",
+      "utr": "445677787754",
+      "created_at": "2026-12-22T16:24:59.481658+00:00",
+      "suggested_credits": 60.0,
+      "credits": 60.0,
+      "coin_rate": 3.0,
+      "coins_credited": 60.0,
+      "approved_by": 8816528707,
+      "approved_at": "2026-12-22T16:25:15.805982+00:00",
+      "updated": "2026-12-22T16:25:15.805987+00:00"
+    },
+    {
+      "id": "JGMO47WW",
+      "uid": 8755911692,
+      "username": "Ethical_hacker1232",
+      "method": "upi",
+      "plan": null,
+      "amount": 100,
+      "status": "approved",
+      "ts": "2026-12-22T16:26:02.708666+00:00",
+      "kind": "credit_topup",
+      "screenshot_file_id": "AgACAgUAAxkBAAIKbGsqpE1l3pu97ngNSk-4TmPKEBAfAAL0FGsbZAlQVXOHLcXg1t5PAQADAgADeQADPQQ",
+      "utr": "456675556449",
+      "created_at": "2026-12-22T16:26:02.708666+00:00",
+      "suggested_credits": 300.0,
+      "credits": 300.0,
+      "coin_rate": 3.0,
+      "coins_credited": 300.0,
+      "approved_by": 8816528707,
+      "approved_at": "2026-12-22T16:26:17.465693+00:00",
+      "updated": "2026-12-22T16:26:17.465701+00:00"
+    }
+  ],
   "admins": {},
   "audit": [
     {
@@ -1370,6 +1463,12 @@
       "uid": 8816528707,
       "action": "menu_photo_replace",
       "detail": "key=wallet bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:27:02.458059+00:00",
+      "uid": 8755911692,
+      "action": "plan_purchase_credits",
+      "detail": "plan=enterprise credits=350.0 id=cp_Z87U0U0NAY"
     }
   ],
   "credit_redeem_codes": {
