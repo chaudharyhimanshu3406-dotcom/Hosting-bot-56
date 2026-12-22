@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-22T16:18:07.068897+00:00",
+      "last_seen": "2026-12-22T16:21:36.563414+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 60
+        "logins": 85
       }
     },
     "7712542533": {
@@ -181,7 +181,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T13:10:57.908599+00:00",
-      "last_seen": "2026-12-22T13:11:18.137755+00:00",
+      "last_seen": "2026-12-22T16:23:57.790389+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 20.0,
@@ -211,7 +211,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 6
+        "logins": 29
       }
     },
     "8630586430": {
@@ -1304,6 +1304,72 @@
       "uid": 8157796187,
       "action": "credit_redeem_code",
       "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-22T16:19:36.923146+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=bot bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:19:46.792584+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=bots bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:19:58.293742+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=broadcast bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:20:07.925305+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=buy bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:20:19.557434+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=plans bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:20:31.391626+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=security bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:20:41.569288+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=stats bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:20:52.685705+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=support bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:21:10.051703+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=upload bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:21:27.407655+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=ticket bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:21:36.657242+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=wallet bytes=350960"
     }
   ],
   "credit_redeem_codes": {
