@@ -1363,6 +1363,33 @@
         "bots_uploaded": 0,
         "logins": 4
       }
+    },
+    "5788268046": {
+      "_id": 5788268046,
+      "name": "BD",
+      "username": "bdmafia122",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-23T03:58:36.590643+00:00",
+      "last_seen": "2026-12-23T03:59:57.059126+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 2
+      }
     }
   },
   "bots": {
