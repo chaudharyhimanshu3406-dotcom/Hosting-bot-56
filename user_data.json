@@ -7,7 +7,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:51:55.419078+00:00",
-      "last_seen": "2026-12-22T13:01:01.502058+00:00",
+      "last_seen": "2026-12-23T11:18:39.285468+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -24,7 +24,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 3,
-        "logins": 36
+        "logins": 41
       }
     },
     "8816528707": {
@@ -1675,31 +1675,6 @@
     }
   },
   "bots": {
-    "1e738604ad1f6d3d": {
-      "_id": "1e738604ad1f6d3d",
-      "owner": 9254474315,
-      "name": "premiumhostingbot",
-      "dir": "/app/sandbox/9254474315_1e738604ad1f6d3d",
-      "created": "2026-12-22T12:57:15.470091+00:00",
-      "enc_files": [
-        {
-          "key_id": "348dm63URgCcGVPdiNWo4A",
-          "enc_path": "/app/storage/encfiles/9254474315/1797944235_premiumhostingbot_py.enc",
-          "filename": "premiumhostingbot.py",
-          "rel_path": "premiumhostingbot.py"
-        }
-      ],
-      "env": {},
-      "status": "crashed",
-      "cron": {},
-      "gh_synced_at": 0,
-      "approval_status": "approved",
-      "approval_reason": "",
-      "last_started": "2026-12-22T13:01:02.183692+00:00",
-      "last_error": "════════════════ START 2026-12-22T13:01:02.121963+00:00 ════════════════\n  File \"/app/sandbox/9254474315_1e738604ad1f6d3d/premiumhostingbot.py\", line 1776\n    upt, SystemExit):\n                   ^\nSyntaxError: unmatched ')'",
-      "last_exit_code": 1,
-      "last_exit_at": "2026-12-22T13:01:02.233063+00:00"
-    },
     "95c2635fb341f2c8": {
       "_id": "95c2635fb341f2c8",
       "owner": 7678294644,
