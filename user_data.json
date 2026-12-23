@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-23T07:50:43.459981+00:00",
+      "last_seen": "2026-12-23T07:58:48.682935+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 1,
-        "logins": 172
+        "logins": 173
       }
     },
     "7712542533": {
@@ -181,7 +181,7 @@
       "plan": "enterprise",
       "plan_expires": "2027-01-11T16:27:02.407623+00:00",
       "joined": "2026-12-22T13:10:57.908599+00:00",
-      "last_seen": "2026-12-23T07:58:37.704553+00:00",
+      "last_seen": "2026-12-23T08:00:57.210347+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 30.0,
@@ -244,7 +244,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 74
+        "logins": 79
       },
       "plan_started": "2026-12-22T16:27:02.407623+00:00",
       "last_expiry_warn": -1,
@@ -1703,43 +1703,6 @@
       "last_error": "   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 127.9/127.9 kB 246.2 MB/s eta 0:00:00\nDownloading h11-0.16.0-py3-none-any.whl (37 kB)\nDownloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)\n   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 152.3 MB/s eta 0:00:00\nInstalling collected packages: typing_extensions, idna, h11, certifi, httpcore, anyio, httpx, python-telegram-bot\nSuccessfully installed anyio-4.16.0 certifi-2026.11.20 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 idna-3.22 python-telegram-bot-22.8 typing_extensions-4.16.0\n[✓] auto-install done (rc=0)\nBOT_TOKEN সেট করা নেই। Environment variable-এ আপনার Telegram Bot Token দিন।",
       "last_exit_code": 1,
       "last_exit_at": "2026-12-23T04:47:30.900691+00:00"
-    },
-    "653ea603871ceb1d": {
-      "_id": "653ea603871ceb1d",
-      "owner": 8755911692,
-      "name": "premium-emoji",
-      "dir": "/app/sandbox/8755911692_653ea603871ceb1d",
-      "created": "2026-12-23T07:58:38.437185+00:00",
-      "enc_files": [
-        {
-          "key_id": "w6qcejaEDdCIUhQZ9ExbvQ",
-          "enc_path": "/app/storage/encfiles/8755911692/1798012718_emoji_json.enc",
-          "filename": "emoji.json",
-          "rel_path": "emoji.json"
-        },
-        {
-          "key_id": "n3wSAamDk-3NIx9xcb44SQ",
-          "enc_path": "/app/storage/encfiles/8755911692/1798012720_emoji_main_py.enc",
-          "filename": "emoji_main.py",
-          "rel_path": "emoji_main.py"
-        },
-        {
-          "key_id": "VzUHZuvNLFXRixS2OK7hcA",
-          "enc_path": "/app/storage/encfiles/8755911692/1798012721_requirements_txt.enc",
-          "filename": "requirements.txt",
-          "rel_path": "requirements.txt"
-        }
-      ],
-      "env": {},
-      "status": "pending_approval",
-      "cron": {},
-      "security_scan": {
-        "verdict": "SUSPICIOUS",
-        "risk_score": 30,
-        "summary": "File type 'emoji.json' allow nahi hai."
-      },
-      "gh_synced_at": 0,
-      "approval_status": "pending"
     }
   },
   "payments": [
@@ -2171,6 +2134,12 @@
       "uid": 8755911692,
       "action": "bot_delete",
       "detail": "bot=880143d45b3be6b2; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-23T07:58:48.729793+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=653ea603871ceb1d"
     }
   ],
   "credit_redeem_codes": {
