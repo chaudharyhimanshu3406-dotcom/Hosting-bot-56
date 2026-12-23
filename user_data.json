@@ -1457,6 +1457,86 @@
         "bots_uploaded": 0,
         "logins": 3
       }
+    },
+    "720231231": {
+      "_id": 720231231,
+      "name": "johny",
+      "username": "johnykv999",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-23T06:26:02.817583+00:00",
+      "last_seen": "2026-12-23T06:26:38.912085+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-23T06:26:14.913168+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:720231231",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:720231231"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 11
+      }
+    },
+    "7524448410": {
+      "_id": 7524448410,
+      "name": "Rajiv",
+      "username": "Khan12_bhai123",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-23T06:26:35.379975+00:00",
+      "last_seen": "2026-12-23T06:27:24.817643+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-23T06:26:44.757254+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:7524448410",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:7524448410"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 13
+      }
     }
   },
   "bots": {
@@ -1922,13 +2002,25 @@
       "uid": 9020527130,
       "action": "credit_redeem_code",
       "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-23T06:26:14.942385+00:00",
+      "uid": 720231231,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-23T06:26:44.779178+00:00",
+      "uid": 7524448410,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
     }
   ],
   "credit_redeem_codes": {
     "CREDIT262D7074": {
       "credits": 20.0,
       "max_uses": 100,
-      "uses": 17,
+      "uses": 19,
       "per_user_limit": 1,
       "used_by": {
         "8162692393": 1,
@@ -1947,7 +2039,9 @@
         "6116640154": 1,
         "8157796187": 1,
         "8523918665": 1,
-        "9020527130": 1
+        "9020527130": 1,
+        "720231231": 1,
+        "7524448410": 1
       },
       "enabled": true,
       "expiry": "2026-12-29T13:09:23.401056+00:00",
@@ -2039,6 +2133,16 @@
           "uid": 9020527130,
           "credits": 20.0,
           "ts": "2026-12-23T05:30:49.397724+00:00"
+        },
+        {
+          "uid": 720231231,
+          "credits": 20.0,
+          "ts": "2026-12-23T06:26:14.913194+00:00"
+        },
+        {
+          "uid": 7524448410,
+          "credits": 20.0,
+          "ts": "2026-12-23T06:26:44.757280+00:00"
         }
       ]
     },
