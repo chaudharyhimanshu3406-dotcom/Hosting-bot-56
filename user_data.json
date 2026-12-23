@@ -2152,6 +2152,12 @@
       "uid": 8816528707,
       "action": "approve_bot",
       "detail": "bot=6d25e8bf40f5a58b"
+    },
+    {
+      "ts": "2026-12-23T08:12:43.224054+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=6d25e8bf40f5a58b; stop_ok=True"
     }
   ],
   "credit_redeem_codes": {
