@@ -1430,6 +1430,33 @@
         "bots_uploaded": 0,
         "logins": 12
       }
+    },
+    "5803368798": {
+      "_id": 5803368798,
+      "name": "BT Music",
+      "username": "bt_music_official",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-23T06:06:44.990601+00:00",
+      "last_seen": "2026-12-23T06:06:58.992045+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 3
+      }
     }
   },
   "bots": {
