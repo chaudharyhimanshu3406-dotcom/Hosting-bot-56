@@ -1317,7 +1317,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T20:27:44.046955+00:00",
-      "last_seen": "2026-12-22T20:28:34.195131+00:00",
+      "last_seen": "2026-12-23T04:04:23.481224+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -1334,7 +1334,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 1,
-        "logins": 3
+        "logins": 9
       }
     },
     "9166611247": {
@@ -1371,7 +1371,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-23T03:58:36.590643+00:00",
-      "last_seen": "2026-12-23T03:59:57.059126+00:00",
+      "last_seen": "2026-12-23T04:05:18.965932+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -1387,8 +1387,8 @@
       "referrals": [],
       "stats": {
         "commands": 0,
-        "bots_uploaded": 0,
-        "logins": 2
+        "bots_uploaded": 1,
+        "logins": 3
       }
     }
   },
@@ -1473,10 +1473,30 @@
       "gh_synced_at": 0,
       "approval_status": "approved",
       "approval_reason": "",
-      "last_started": "2026-12-23T01:24:50.950073+00:00",
-      "last_error": "  File \"/opt/venv/lib/python3.11/site-packages/telebot/util.py\", line 100, in run\n    task(*args, **kwargs)\n  File \"/opt/venv/lib/python3.11/site-packages/telebot/__init__.py\", line 12233, in _run_middlewares_and_handler\n    result = handler['function'](message)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/sandbox/8660068736_f5f558be9c0c0cff/Hosting_1AM-FIX.py\", line 226, in start_command\n  File \"/app/sandbox/8660068736_f5f558be9c0c0cff/Hosting_1AM-FIX.py\", line 195, in control_buttons\nTypeError: ReplyKeyboardMarkup.__init__() got multiple values for argument 'resize_keyboard'",
+      "last_started": "2026-12-23T04:04:19.624959+00:00",
+      "last_error": "             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/sandbox/8660068736_f5f558be9c0c0cff/Hosting_1AM-FIX.py\", line 226, in start_command\n    bot.send_message(uid, welcome, reply_markup=control_buttons())\n                                                ^^^^^^^^^^^^^^^^^\n  File \"/app/sandbox/8660068736_f5f558be9c0c0cff/Hosting_1AM-FIX.py\", line 195, in control_buttons\n    return ReplyKeyboardMarkup(\n           ^^^^^^^^^^^^^^^^^^^^\nTypeError: ReplyKeyboardMarkup.__init__() got multiple values for argument 'resize_keyboard'",
       "last_exit_code": 1,
-      "last_exit_at": "2026-12-23T03:51:50.677862+00:00"
+      "last_exit_at": "2026-12-23T04:04:20.326139+00:00"
+    },
+    "67cffebb3942849a": {
+      "_id": "67cffebb3942849a",
+      "owner": 5788268046,
+      "name": "money_manager_bot_updated",
+      "dir": "/app/sandbox/5788268046_67cffebb3942849a",
+      "created": "2026-12-23T04:05:19.566934+00:00",
+      "enc_files": [
+        {
+          "key_id": "F_xZjCvyknxu7SNzOJbVTA",
+          "enc_path": "/app/storage/encfiles/5788268046/1797998720_money_manager_bot_updated_py.enc",
+          "filename": "money_manager_bot_updated.py",
+          "rel_path": "money_manager_bot_updated.py"
+        }
+      ],
+      "env": {},
+      "status": "pending_approval",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "pending"
     }
   },
   "payments": [
@@ -2020,6 +2040,14 @@
       "filename": "Hosting_1AM-FIX.py",
       "verdict": "SAFE",
       "risk_score": 20,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-23T04:05:20.269440+00:00",
+      "uid": "5788268046",
+      "filename": "money_manager_bot_updated.py",
+      "verdict": "SAFE",
+      "risk_score": 15,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
     }
   ],
