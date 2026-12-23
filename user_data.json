@@ -1290,7 +1290,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T18:29:58.394151+00:00",
-      "last_seen": "2026-12-23T08:45:45.482780+00:00",
+      "last_seen": "2026-12-23T08:59:02.406273+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -1307,7 +1307,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 3,
-        "logins": 52
+        "logins": 60
       }
     },
     "8660068736": {
@@ -1789,9 +1789,10 @@
       "gh_synced_at": 0,
       "approval_status": "approved",
       "approval_reason": "",
-      "last_started": "2026-12-23T08:38:41.076060+00:00",
+      "last_started": "2026-12-23T08:59:18.032746+00:00",
       "last_error": "",
-      "last_exit_code": null
+      "last_exit_code": null,
+      "last_exit_at": "2026-12-23T08:55:54.844065+00:00"
     }
   },
   "payments": [
