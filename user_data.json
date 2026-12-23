@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-23T07:25:41.796937+00:00",
+      "last_seen": "2026-12-23T07:33:07.150457+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 1,
-        "logins": 150
+        "logins": 168
       }
     },
     "7712542533": {
@@ -2110,6 +2110,12 @@
       "uid": 8816528707,
       "action": "plan_toggle",
       "detail": "lifetime enabled=False"
+    },
+    {
+      "ts": "2026-12-23T07:33:26.601388+00:00",
+      "uid": 8816528707,
+      "action": "broadcast_sent",
+      "detail": "sent=45 fail=2"
     }
   ],
   "credit_redeem_codes": {
