@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-23T07:33:07.150457+00:00",
+      "last_seen": "2026-12-23T07:34:18.162105+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 1,
-        "logins": 168
+        "logins": 171
       }
     },
     "7712542533": {
@@ -888,12 +888,12 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T14:01:27.366951+00:00",
-      "last_seen": "2026-12-22T14:01:27.366974+00:00",
+      "last_seen": "2026-12-23T07:36:08.876314+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
       "kyc": false,
-      "verified": false,
+      "verified": true,
       "verified_at": null,
       "ref_by": null,
       "ref_count": 0,
@@ -905,7 +905,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 1
+        "logins": 13
       }
     },
     "8285357142": {
@@ -1317,7 +1317,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T20:27:44.046955+00:00",
-      "last_seen": "2026-12-23T04:04:23.481224+00:00",
+      "last_seen": "2026-12-23T07:34:11.264391+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -1334,7 +1334,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 1,
-        "logins": 9
+        "logins": 18
       }
     },
     "9166611247": {
@@ -2113,6 +2113,12 @@
     },
     {
       "ts": "2026-12-23T07:33:26.601388+00:00",
+      "uid": 8816528707,
+      "action": "broadcast_sent",
+      "detail": "sent=45 fail=2"
+    },
+    {
+      "ts": "2026-12-23T07:34:32.396800+00:00",
       "uid": 8816528707,
       "action": "broadcast_sent",
       "detail": "sent=45 fail=2"
