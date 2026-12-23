@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-23T07:23:56.450081+00:00",
+      "last_seen": "2026-12-23T07:25:41.796937+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 1,
-        "logins": 124
+        "logins": 150
       }
     },
     "7712542533": {
@@ -181,7 +181,7 @@
       "plan": "enterprise",
       "plan_expires": "2027-01-11T16:27:02.407623+00:00",
       "joined": "2026-12-22T13:10:57.908599+00:00",
-      "last_seen": "2026-12-22T16:27:30.540280+00:00",
+      "last_seen": "2026-12-23T07:26:05.515624+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 30.0,
@@ -244,7 +244,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 57
+        "logins": 60
       },
       "plan_started": "2026-12-22T16:27:02.407623+00:00",
       "last_expiry_warn": -1,
@@ -2068,6 +2068,48 @@
       "uid": 7524448410,
       "action": "credit_redeem_code",
       "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-23T07:24:03.061364+00:00",
+      "uid": 8816528707,
+      "action": "bot_delete",
+      "detail": "bot=63653b110fc5bc40; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-23T07:24:04.679172+00:00",
+      "uid": 8816528707,
+      "action": "bot_delete",
+      "detail": "bot=63653b110fc5bc40; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-23T07:24:34.282244+00:00",
+      "uid": 8816528707,
+      "action": "plan_edit",
+      "detail": "starter price_coins=150.0"
+    },
+    {
+      "ts": "2026-12-23T07:24:48.786168+00:00",
+      "uid": 8816528707,
+      "action": "plan_edit",
+      "detail": "basic price_coins=250.0"
+    },
+    {
+      "ts": "2026-12-23T07:25:07.504057+00:00",
+      "uid": 8816528707,
+      "action": "plan_edit",
+      "detail": "pro price_coins=300.0"
+    },
+    {
+      "ts": "2026-12-23T07:25:21.870156+00:00",
+      "uid": 8816528707,
+      "action": "plan_edit",
+      "detail": "enterprise price_coins=600.0"
+    },
+    {
+      "ts": "2026-12-23T07:25:36.044217+00:00",
+      "uid": 8816528707,
+      "action": "plan_toggle",
+      "detail": "lifetime enabled=False"
     }
   ],
   "credit_redeem_codes": {
