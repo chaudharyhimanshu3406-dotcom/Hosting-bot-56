@@ -1441,14 +1441,15 @@
         }
       ],
       "env": {},
-      "status": "running",
+      "status": "crashed",
       "cron": {},
       "gh_synced_at": 0,
       "approval_status": "approved",
       "approval_reason": "",
       "last_started": "2026-12-23T01:24:50.950073+00:00",
-      "last_error": "",
-      "last_exit_code": null
+      "last_error": "  File \"/opt/venv/lib/python3.11/site-packages/telebot/util.py\", line 100, in run\n    task(*args, **kwargs)\n  File \"/opt/venv/lib/python3.11/site-packages/telebot/__init__.py\", line 12233, in _run_middlewares_and_handler\n    result = handler['function'](message)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/sandbox/8660068736_f5f558be9c0c0cff/Hosting_1AM-FIX.py\", line 226, in start_command\n  File \"/app/sandbox/8660068736_f5f558be9c0c0cff/Hosting_1AM-FIX.py\", line 195, in control_buttons\nTypeError: ReplyKeyboardMarkup.__init__() got multiple values for argument 'resize_keyboard'",
+      "last_exit_code": 1,
+      "last_exit_at": "2026-12-23T03:51:50.677862+00:00"
     }
   },
   "payments": [
