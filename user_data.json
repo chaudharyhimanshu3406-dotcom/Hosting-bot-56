@@ -7,7 +7,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:51:55.419078+00:00",
-      "last_seen": "2026-12-23T11:18:39.285468+00:00",
+      "last_seen": "2026-12-23T11:20:48.492989+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -24,7 +24,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 3,
-        "logins": 41
+        "logins": 58
       }
     },
     "8816528707": {
@@ -2262,6 +2262,12 @@
       "uid": 8665008403,
       "action": "bot_download",
       "detail": "bot=b8985b7c9798668a"
+    },
+    {
+      "ts": "2026-12-23T11:18:43.465790+00:00",
+      "uid": 9254474315,
+      "action": "bot_delete",
+      "detail": "bot=1e738604ad1f6d3d; stop_ok=True"
     }
   ],
   "credit_redeem_codes": {
