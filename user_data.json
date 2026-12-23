@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-23T04:48:19.774053+00:00",
+      "last_seen": "2026-12-23T07:23:19.666371+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 117
+        "logins": 120
       }
     },
     "7712542533": {
@@ -2297,6 +2297,14 @@
       "verdict": "SAFE",
       "risk_score": 15,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-23T07:23:20.717405+00:00",
+      "uid": "8816528707",
+      "filename": "README.md",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 30,
+      "summary": "File type 'readme.md' allow nahi hai."
     }
   ],
   "referral_claims": {},
