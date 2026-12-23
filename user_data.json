@@ -1537,6 +1537,33 @@
         "bots_uploaded": 0,
         "logins": 13
       }
+    },
+    "9056011052": {
+      "_id": 9056011052,
+      "name": "I 🫂",
+      "username": "keshav_v1",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-23T06:57:12.834019+00:00",
+      "last_seen": "2026-12-23T06:57:12.834184+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
     }
   },
   "bots": {
