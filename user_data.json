@@ -1726,6 +1726,33 @@
         "bots_uploaded": 0,
         "logins": 1
       }
+    },
+    "9202371756": {
+      "_id": 9202371756,
+      "name": "Sachin",
+      "username": "sk_broth",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-23T21:18:18.908827+00:00",
+      "last_seen": "2026-12-23T21:18:18.908853+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
     }
   },
   "bots": {
