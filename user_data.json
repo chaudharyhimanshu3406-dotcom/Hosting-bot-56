@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-23T11:21:40.121216+00:00",
+      "last_seen": "2026-12-23T12:52:11.100813+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 1,
-        "logins": 180
+        "logins": 182
       }
     },
     "7712542533": {
@@ -2326,6 +2326,12 @@
       "uid": 8816528707,
       "action": "approve_bot",
       "detail": "bot=b7d7579c302da429"
+    },
+    {
+      "ts": "2026-12-23T12:52:17.324014+00:00",
+      "uid": 8816528707,
+      "action": "owner_backup_sent",
+      "detail": "size=10219024 file=himanshu_bothost_complete_backup_20261223_125203.zip"
     }
   ],
   "credit_redeem_codes": {
