@@ -7,7 +7,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:51:55.419078+00:00",
-      "last_seen": "2026-12-23T11:20:48.492989+00:00",
+      "last_seen": "2026-12-23T11:21:35.948535+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -23,8 +23,8 @@
       "referrals": [],
       "stats": {
         "commands": 0,
-        "bots_uploaded": 3,
-        "logins": 58
+        "bots_uploaded": 4,
+        "logins": 64
       }
     },
     "8816528707": {
@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-23T08:38:30.908115+00:00",
+      "last_seen": "2026-12-23T11:21:40.121216+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 1,
-        "logins": 177
+        "logins": 180
       }
     },
     "7712542533": {
@@ -1795,6 +1795,31 @@
       "last_error": "",
       "last_exit_code": null,
       "last_exit_at": "2026-12-23T08:55:54.844065+00:00"
+    },
+    "b7d7579c302da429": {
+      "_id": "b7d7579c302da429",
+      "owner": 9254474315,
+      "name": "uffsell",
+      "dir": "/app/sandbox/9254474315_b7d7579c302da429",
+      "created": "2026-12-23T11:20:58.662177+00:00",
+      "enc_files": [
+        {
+          "key_id": "MJ61Rjg-ayYYViG1WHyIyw",
+          "enc_path": "/app/storage/encfiles/9254474315/1798024860_uffsell_py.enc",
+          "filename": "uffsell.py",
+          "rel_path": "uffsell.py"
+        }
+      ],
+      "env": {},
+      "status": "stopped",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-23T11:21:33.748081+00:00",
+      "last_error": "════════════════ START 2026-12-23T11:21:32.803657+00:00 ════════════════",
+      "last_exit_code": -15,
+      "last_exit_at": "2026-12-23T11:21:36.677988+00:00"
     }
   },
   "payments": [
@@ -2268,6 +2293,12 @@
       "uid": 9254474315,
       "action": "bot_delete",
       "detail": "bot=1e738604ad1f6d3d; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-23T11:21:06.687217+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=b7d7579c302da429"
     }
   ],
   "credit_redeem_codes": {
@@ -2537,6 +2568,14 @@
       "verdict": "SUSPICIOUS",
       "risk_score": 30,
       "summary": "File type 'requirements.txt' allow nahi hai."
+    },
+    {
+      "ts": "2026-12-23T11:20:59.849669+00:00",
+      "uid": "9254474315",
+      "filename": "uffsell.py",
+      "verdict": "SAFE",
+      "risk_score": 15,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
     }
   ],
   "referral_claims": {},
