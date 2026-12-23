@@ -459,7 +459,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T13:12:58.709085+00:00",
-      "last_seen": "2026-12-22T13:13:58.494460+00:00",
+      "last_seen": "2026-12-23T07:40:33.547558+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 20.0,
@@ -489,7 +489,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 8
+        "logins": 12
       }
     },
     "8220633425": {
