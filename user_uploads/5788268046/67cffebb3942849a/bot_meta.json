@@ -1,0 +1,18 @@
+{
+  "bot_id": "67cffebb3942849a",
+  "owner": 5788268046,
+  "name": "money_manager_bot_updated",
+  "enc_files": [
+    {
+      "key_id": "F_xZjCvyknxu7SNzOJbVTA",
+      "enc_path": "/app/storage/encfiles/5788268046/1797998720_money_manager_bot_updated_py.enc",
+      "filename": "money_manager_bot_updated.py",
+      "rel_path": "money_manager_bot_updated.py"
+    }
+  ],
+  "env": {},
+  "cron": {},
+  "status": "crashed",
+  "created": "2026-12-23T04:05:19.566934+00:00",
+  "synced": "2026-12-24T13:52:30.643136+00:00"
+}
