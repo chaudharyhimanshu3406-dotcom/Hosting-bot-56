@@ -1,0 +1,18 @@
+{
+  "bot_id": "83df174d3890892c",
+  "owner": 8418284588,
+  "name": "AfzalOcintBot",
+  "enc_files": [
+    {
+      "key_id": "Em5XL6AdgDV3QnWR9kPJfw",
+      "enc_path": "/app/storage/encfiles/8418284588/1798109954_AfzalOcintBot_py.enc",
+      "filename": "AfzalOcintBot.py",
+      "rel_path": "AfzalOcintBot.py"
+    }
+  ],
+  "env": {},
+  "cron": {},
+  "status": "running",
+  "created": "2026-12-24T10:59:13.854648+00:00",
+  "synced": "2026-12-24T13:53:02.093387+00:00"
+}
