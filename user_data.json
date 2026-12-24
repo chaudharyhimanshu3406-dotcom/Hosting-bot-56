@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-24T09:55:54.444724+00:00",
+      "last_seen": "2026-12-24T10:57:36.345068+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 1,
-        "logins": 193
+        "logins": 194
       }
     },
     "7712542533": {
@@ -1861,6 +1861,33 @@
         "bots_uploaded": 0,
         "logins": 1
       }
+    },
+    "8418284588": {
+      "_id": 8418284588,
+      "name": "LUCI_ERAA",
+      "username": "Luci_7",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-24T10:57:12.343241+00:00",
+      "last_seen": "2026-12-24T10:59:13.168511+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 2,
+        "logins": 12
+      }
     }
   },
   "bots": {
@@ -2085,6 +2112,46 @@
       "last_started": "2026-12-24T09:11:32.146375+00:00",
       "last_error": "",
       "last_exit_code": null
+    },
+    "7dbc30df4f9f0bbc": {
+      "_id": "7dbc30df4f9f0bbc",
+      "owner": 8418284588,
+      "name": "dataleakerosint",
+      "dir": "/app/sandbox/8418284588_7dbc30df4f9f0bbc",
+      "created": "2026-12-24T10:59:13.787174+00:00",
+      "enc_files": [
+        {
+          "key_id": "xGC6Fit6XrLCNC4Aia7WDQ",
+          "enc_path": "/app/storage/encfiles/8418284588/1798109954_dataleakerosint_py.enc",
+          "filename": "dataleakerosint.py",
+          "rel_path": "dataleakerosint.py"
+        }
+      ],
+      "env": {},
+      "status": "pending_approval",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "pending"
+    },
+    "83df174d3890892c": {
+      "_id": "83df174d3890892c",
+      "owner": 8418284588,
+      "name": "AfzalOcintBot",
+      "dir": "/app/sandbox/8418284588_83df174d3890892c",
+      "created": "2026-12-24T10:59:13.854648+00:00",
+      "enc_files": [
+        {
+          "key_id": "Em5XL6AdgDV3QnWR9kPJfw",
+          "enc_path": "/app/storage/encfiles/8418284588/1798109954_AfzalOcintBot_py.enc",
+          "filename": "AfzalOcintBot.py",
+          "rel_path": "AfzalOcintBot.py"
+        }
+      ],
+      "env": {},
+      "status": "pending_approval",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "pending"
     }
   },
   "payments": [
@@ -2909,6 +2976,22 @@
       "verdict": "SUSPICIOUS",
       "risk_score": 30,
       "summary": "File type 'requirements.txt' allow nahi hai."
+    },
+    {
+      "ts": "2026-12-24T10:59:14.015625+00:00",
+      "uid": "8418284588",
+      "filename": "dataleakerosint.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-24T10:59:14.288179+00:00",
+      "uid": "8418284588",
+      "filename": "AfzalOcintBot.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
     }
   ],
   "referral_claims": {},
