@@ -1922,7 +1922,7 @@
       "gh_synced_at": 1798120341,
       "approval_status": "approved",
       "approval_reason": "",
-      "last_started": "2026-12-22T13:13:25.093999+00:00",
+      "last_started": "2026-12-24T15:43:43.471889+00:00",
       "last_error": "",
       "last_exit_code": null
     },
@@ -2007,7 +2007,7 @@
       "gh_synced_at": 1798120363,
       "approval_status": "approved",
       "approval_reason": "",
-      "last_started": "2026-12-23T08:59:18.032746+00:00",
+      "last_started": "2026-12-24T15:43:58.173605+00:00",
       "last_error": "",
       "last_exit_code": null,
       "last_exit_at": "2026-12-23T08:55:54.844065+00:00"
@@ -2049,7 +2049,7 @@
       "gh_synced_at": 1798120372,
       "approval_status": "approved",
       "approval_reason": "",
-      "last_started": "2026-12-23T14:27:50.417860+00:00",
+      "last_started": "2026-12-24T15:44:00.805805+00:00",
       "last_error": "",
       "last_exit_code": null
     },
@@ -2113,14 +2113,15 @@
         }
       ],
       "env": {},
-      "status": "running",
+      "status": "crashed",
       "cron": {},
       "gh_synced_at": 1798120387,
       "approval_status": "approved",
       "approval_reason": "",
-      "last_started": "2026-12-24T11:06:06.760941+00:00",
-      "last_error": "",
-      "last_exit_code": null
+      "last_started": "2026-12-24T15:44:01.276314+00:00",
+      "last_error": "    await action_cb()\n  File \"/opt/venv/lib/python3.11/site-packages/telegram/ext/_application.py\", line 489, in initialize\n    await self.bot.initialize()\n  File \"/opt/venv/lib/python3.11/site-packages/telegram/ext/_extbot.py\", line 324, in initialize\n    await super().initialize()\n  File \"/opt/venv/lib/python3.11/site-packages/telegram/_bot.py\", line 868, in initialize\n    raise InvalidToken(f\"The token `{self._token}` was rejected by the server.\") from exc\ntelegram.error.InvalidToken: The token `9038293216:AAGURuRclWZ5FS6LQS1yQ6nZAE4ygM_JAKI` was rejected by the server.",
+      "last_exit_code": 1,
+      "last_exit_at": "2026-12-24T15:44:06.076433+00:00"
     },
     "8dc56232f2baf203": {
       "_id": "8dc56232f2baf203",
@@ -2142,7 +2143,7 @@
       "gh_synced_at": 1798120394,
       "approval_status": "approved",
       "approval_reason": "",
-      "last_started": "2026-12-24T13:48:35.628020+00:00",
+      "last_started": "2026-12-24T15:44:01.661022+00:00",
       "last_error": "",
       "last_exit_code": null
     },
@@ -2164,7 +2165,7 @@
       "status": "running",
       "cron": {},
       "gh_synced_at": 0,
-      "last_started": "2026-12-24T15:01:58.583508+00:00",
+      "last_started": "2026-12-24T15:44:02.092441+00:00",
       "last_error": "",
       "last_exit_code": null
     }
