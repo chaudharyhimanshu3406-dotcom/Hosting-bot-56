@@ -1888,6 +1888,33 @@
         "bots_uploaded": 2,
         "logins": 12
       }
+    },
+    "8709893303": {
+      "_id": 8709893303,
+      "name": "𝘼𝙃𝙈𝙀𝘿 ᥊ ᴅᴇᴠ",
+      "username": "ahmadxdev1",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-24T22:53:04.023267+00:00",
+      "last_seen": "2026-12-24T22:54:01.077993+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 4
+      }
     }
   },
   "bots": {
