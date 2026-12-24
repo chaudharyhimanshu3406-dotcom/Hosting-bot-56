@@ -1,0 +1,24 @@
+{
+  "bot_id": "b8985b7c9798668a",
+  "owner": 8665008403,
+  "name": "Download",
+  "enc_files": [
+    {
+      "key_id": "bJBEHS2uwlyCBs1Fb4fd4w",
+      "enc_path": "/app/storage/encfiles/8665008403/1798015014_bot_py.enc",
+      "filename": "bot.py",
+      "rel_path": "bot.py"
+    },
+    {
+      "key_id": "N24GkOzCeaoabXLYlzKLeQ",
+      "enc_path": "/app/storage/encfiles/8665008403/1798015015_requirements_txt.enc",
+      "filename": "requirements.txt",
+      "rel_path": "requirements.txt"
+    }
+  ],
+  "env": {},
+  "cron": {},
+  "status": "running",
+  "created": "2026-12-23T08:36:53.524712+00:00",
+  "synced": "2026-12-24T13:52:38.853300+00:00"
+}
