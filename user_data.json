@@ -2121,31 +2121,6 @@
       "last_started": "2026-12-24T11:06:06.760941+00:00",
       "last_error": "",
       "last_exit_code": null
-    },
-    "a371462a6d248899": {
-      "_id": "a371462a6d248899",
-      "owner": 8755911692,
-      "name": "bot_fixed",
-      "dir": "/app/sandbox/8755911692_a371462a6d248899",
-      "created": "2026-12-24T13:28:14.646969+00:00",
-      "enc_files": [
-        {
-          "key_id": "MFPE0cFClP2z1xUrRJUZ4A",
-          "enc_path": "/app/storage/encfiles/8755911692/1798118895_bot_fixed_py.enc",
-          "filename": "bot_fixed.py",
-          "rel_path": "bot_fixed.py"
-        }
-      ],
-      "env": {},
-      "status": "stopped",
-      "cron": {},
-      "gh_synced_at": 0,
-      "approval_status": "approved",
-      "approval_reason": "",
-      "last_started": "2026-12-24T13:28:22.658512+00:00",
-      "last_error": "============================================================\n2026-12-24 13:28:27,317 - __main__ - INFO - File /app/sandbox/8755911692_a371462a6d248899/bot_data/knownusers.json not found, creating with default value.\n2026-12-24 13:28:27,318 - __main__ - INFO - Added new user 8816528707 to known users list (1 total).\n2026-12-24 13:28:42,014 - __main__ - INFO - File /app/sandbox/8755911692_a371462a6d248899/bot_data/scheduledfiles.json not found, creating with default value.\n2026-12-24 13:29:20,423 - __main__ - INFO - File /app/sandbox/8755911692_a371462a6d248899/bot_data/vip_users.json not found, creating with default value.\n2026-12-24 13:29:36,137 - __main__ - INFO - Added new user 8755911692 to known users list (2 total).\n2026-12-24 13:31:07,318 - __main__ - INFO - Admin 8816528707 added VIP for 8755911692 to 2026-12-29 13:31:07 UTC\n2026-12-24 13:31:33,454 - __main__ - INFO - File /app/sandbox/8755911692_a371462a6d248899/bot_data/githubconfigs.json not found, creating with default value.",
-      "last_exit_code": -15,
-      "last_exit_at": "2026-12-24T13:48:04.090536+00:00"
     }
   },
   "payments": [
