@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-24T12:56:53.397000+00:00",
+      "last_seen": "2026-12-24T13:12:48.000458+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 1,
-        "logins": 201
+        "logins": 202
       }
     },
     "7712542533": {
@@ -181,7 +181,7 @@
       "plan": "enterprise",
       "plan_expires": "2027-01-11T16:27:02.407623+00:00",
       "joined": "2026-12-22T13:10:57.908599+00:00",
-      "last_seen": "2026-12-24T13:12:41.056461+00:00",
+      "last_seen": "2026-12-24T13:14:24.777032+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 30.0,
@@ -243,8 +243,8 @@
       "referrals": [],
       "stats": {
         "commands": 0,
-        "bots_uploaded": 10,
-        "logins": 146
+        "bots_uploaded": 11,
+        "logins": 151
       },
       "plan_started": "2026-12-22T16:27:02.407623+00:00",
       "last_expiry_warn": -1,
@@ -2702,6 +2702,12 @@
       "uid": 8755911692,
       "action": "bot_delete",
       "detail": "bot=8ff8569e2034ab81; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-24T13:12:48.087366+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=ff5642aace2a8169"
     }
   ],
   "credit_redeem_codes": {
@@ -3056,6 +3062,14 @@
       "ts": "2026-12-24T12:56:45.804279+00:00",
       "uid": "8755911692",
       "filename": "bot_fixed_menu_fixed.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-24T13:12:42.155907+00:00",
+      "uid": "8755911692",
+      "filename": "bot_fixed.py",
       "verdict": "SAFE",
       "risk_score": 25,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
