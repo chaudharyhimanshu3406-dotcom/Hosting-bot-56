@@ -1834,6 +1834,33 @@
         "bots_uploaded": 0,
         "logins": 2
       }
+    },
+    "9255492819": {
+      "_id": 9255492819,
+      "name": "乂 AYAAN CODER 乂",
+      "username": "",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-24T09:01:50.064570+00:00",
+      "last_seen": "2026-12-24T09:01:50.064595+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
     }
   },
   "bots": {
