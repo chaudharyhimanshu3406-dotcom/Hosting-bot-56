@@ -7,7 +7,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:51:55.419078+00:00",
-      "last_seen": "2026-12-23T11:21:35.948535+00:00",
+      "last_seen": "2026-12-24T03:01:54.197332+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -24,7 +24,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 4,
-        "logins": 64
+        "logins": 66
       }
     },
     "8816528707": {
@@ -1876,31 +1876,6 @@
       "last_error": "",
       "last_exit_code": null,
       "last_exit_at": "2026-12-23T08:55:54.844065+00:00"
-    },
-    "b7d7579c302da429": {
-      "_id": "b7d7579c302da429",
-      "owner": 9254474315,
-      "name": "uffsell",
-      "dir": "/app/sandbox/9254474315_b7d7579c302da429",
-      "created": "2026-12-23T11:20:58.662177+00:00",
-      "enc_files": [
-        {
-          "key_id": "MJ61Rjg-ayYYViG1WHyIyw",
-          "enc_path": "/app/storage/encfiles/9254474315/1798024860_uffsell_py.enc",
-          "filename": "uffsell.py",
-          "rel_path": "uffsell.py"
-        }
-      ],
-      "env": {},
-      "status": "stopped",
-      "cron": {},
-      "gh_synced_at": 0,
-      "approval_status": "approved",
-      "approval_reason": "",
-      "last_started": "2026-12-23T11:21:33.748081+00:00",
-      "last_error": "════════════════ START 2026-12-23T11:21:32.803657+00:00 ════════════════",
-      "last_exit_code": -15,
-      "last_exit_at": "2026-12-23T11:21:36.677988+00:00"
     },
     "b7a6ea1ac9aca1c0": {
       "_id": "b7a6ea1ac9aca1c0",
