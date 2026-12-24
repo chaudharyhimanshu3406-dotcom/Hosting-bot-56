@@ -1,0 +1,18 @@
+{
+  "bot_id": "251ea60f2823105d",
+  "owner": 9254474315,
+  "name": "premiumhostingbotlav",
+  "enc_files": [
+    {
+      "key_id": "Z7r17XRmyU3Ir-XUjaCGRg",
+      "enc_path": "/app/storage/encfiles/9254474315/1798081335_premiumhostingbotlav_py.enc",
+      "filename": "premiumhostingbotlav.py",
+      "rel_path": "premiumhostingbotlav.py"
+    }
+  ],
+  "env": {},
+  "cron": {},
+  "status": "crashed",
+  "created": "2026-12-24T03:02:15.176387+00:00",
+  "synced": "2026-12-24T13:52:54.857133+00:00"
+}
