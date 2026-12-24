@@ -181,7 +181,7 @@
       "plan": "enterprise",
       "plan_expires": "2027-01-11T16:27:02.407623+00:00",
       "joined": "2026-12-22T13:10:57.908599+00:00",
-      "last_seen": "2026-12-24T12:56:44.725275+00:00",
+      "last_seen": "2026-12-24T13:11:48.209684+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 30.0,
@@ -244,7 +244,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 10,
-        "logins": 136
+        "logins": 141
       },
       "plan_started": "2026-12-22T16:27:02.407623+00:00",
       "last_expiry_warn": -1,
@@ -2119,30 +2119,6 @@
       "approval_status": "approved",
       "approval_reason": "",
       "last_started": "2026-12-24T11:06:06.760941+00:00",
-      "last_error": "",
-      "last_exit_code": null
-    },
-    "8ff8569e2034ab81": {
-      "_id": "8ff8569e2034ab81",
-      "owner": 8755911692,
-      "name": "bot_fixed_menu_fixed",
-      "dir": "/app/sandbox/8755911692_8ff8569e2034ab81",
-      "created": "2026-12-24T12:56:45.405933+00:00",
-      "enc_files": [
-        {
-          "key_id": "2O3kjABRLdLJ5X1TihRG8g",
-          "enc_path": "/app/storage/encfiles/8755911692/1798117005_bot_fixed_menu_fixed_py.enc",
-          "filename": "bot_fixed_menu_fixed.py",
-          "rel_path": "bot_fixed_menu_fixed.py"
-        }
-      ],
-      "env": {},
-      "status": "running",
-      "cron": {},
-      "gh_synced_at": 0,
-      "approval_status": "approved",
-      "approval_reason": "",
-      "last_started": "2026-12-24T12:56:55.702707+00:00",
       "last_error": "",
       "last_exit_code": null
     }
