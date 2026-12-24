@@ -7,7 +7,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:51:55.419078+00:00",
-      "last_seen": "2026-12-24T03:01:54.197332+00:00",
+      "last_seen": "2026-12-24T03:04:59.166752+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -23,8 +23,8 @@
       "referrals": [],
       "stats": {
         "commands": 0,
-        "bots_uploaded": 4,
-        "logins": 66
+        "bots_uploaded": 5,
+        "logins": 77
       }
     },
     "8816528707": {
@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-23T14:27:44.294235+00:00",
+      "last_seen": "2026-12-24T03:04:42.184205+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 1,
-        "logins": 184
+        "logins": 187
       }
     },
     "7712542533": {
@@ -1917,6 +1917,31 @@
       "last_started": "2026-12-23T14:27:50.417860+00:00",
       "last_error": "",
       "last_exit_code": null
+    },
+    "251ea60f2823105d": {
+      "_id": "251ea60f2823105d",
+      "owner": 9254474315,
+      "name": "premiumhostingbotlav",
+      "dir": "/app/sandbox/9254474315_251ea60f2823105d",
+      "created": "2026-12-24T03:02:15.176387+00:00",
+      "enc_files": [
+        {
+          "key_id": "Z7r17XRmyU3Ir-XUjaCGRg",
+          "enc_path": "/app/storage/encfiles/9254474315/1798081335_premiumhostingbotlav_py.enc",
+          "filename": "premiumhostingbotlav.py",
+          "rel_path": "premiumhostingbotlav.py"
+        }
+      ],
+      "env": {},
+      "status": "crashed",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-24T03:05:00.476649+00:00",
+      "last_error": "════════════════ START 2026-12-24T03:04:59.992391+00:00 ════════════════\n  File \"/app/sandbox/9254474315_251ea60f2823105d/premiumhostingbotlav.py\", line 1776\n    upt, SystemExit):\n                   ^\nSyntaxError: unmatched ')'",
+      "last_exit_code": 1,
+      "last_exit_at": "2026-12-24T03:05:00.534317+00:00"
     }
   },
   "payments": [
@@ -2414,6 +2439,18 @@
       "uid": 8816528707,
       "action": "approve_bot",
       "detail": "bot=b7a6ea1ac9aca1c0"
+    },
+    {
+      "ts": "2026-12-24T03:01:59.984083+00:00",
+      "uid": 9254474315,
+      "action": "bot_delete",
+      "detail": "bot=b7d7579c302da429; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-24T03:04:30.572007+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=251ea60f2823105d"
     }
   ],
   "credit_redeem_codes": {
@@ -2707,6 +2744,14 @@
       "verdict": "SUSPICIOUS",
       "risk_score": 30,
       "summary": "File type 'readme.txt' allow nahi hai."
+    },
+    {
+      "ts": "2026-12-24T03:02:15.589448+00:00",
+      "uid": "9254474315",
+      "filename": "premiumhostingbotlav.py",
+      "verdict": "SAFE",
+      "risk_score": 15,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
     }
   ],
   "referral_claims": {},
