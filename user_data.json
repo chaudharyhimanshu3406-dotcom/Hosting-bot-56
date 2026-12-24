@@ -7,7 +7,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:51:55.419078+00:00",
-      "last_seen": "2026-12-24T03:04:59.166752+00:00",
+      "last_seen": "2026-12-24T03:06:57.247274+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -24,7 +24,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 5,
-        "logins": 77
+        "logins": 81
       }
     },
     "8816528707": {
@@ -1938,10 +1938,10 @@
       "gh_synced_at": 0,
       "approval_status": "approved",
       "approval_reason": "",
-      "last_started": "2026-12-24T03:05:00.476649+00:00",
-      "last_error": "════════════════ START 2026-12-24T03:04:59.992391+00:00 ════════════════\n  File \"/app/sandbox/9254474315_251ea60f2823105d/premiumhostingbotlav.py\", line 1776\n    upt, SystemExit):\n                   ^\nSyntaxError: unmatched ')'",
+      "last_started": "2026-12-24T03:06:38.650216+00:00",
+      "last_error": "════════════════ START 2026-12-24T03:06:38.252230+00:00 ════════════════\n  File \"/app/sandbox/9254474315_251ea60f2823105d/premiumhostingbotlav.py\", line 1776\n    upt, SystemExit):\n                   ^\nSyntaxError: unmatched ')'",
       "last_exit_code": 1,
-      "last_exit_at": "2026-12-24T03:05:00.534317+00:00"
+      "last_exit_at": "2026-12-24T03:06:38.683158+00:00"
     }
   },
   "payments": [
