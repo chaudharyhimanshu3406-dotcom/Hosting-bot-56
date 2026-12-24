@@ -181,7 +181,7 @@
       "plan": "enterprise",
       "plan_expires": "2027-01-11T16:27:02.407623+00:00",
       "joined": "2026-12-22T13:10:57.908599+00:00",
-      "last_seen": "2026-12-24T12:37:25.600735+00:00",
+      "last_seen": "2026-12-24T12:56:23.292764+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 30.0,
@@ -244,7 +244,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 9,
-        "logins": 129
+        "logins": 134
       },
       "plan_started": "2026-12-22T16:27:02.407623+00:00",
       "last_expiry_warn": -1,
@@ -2121,30 +2121,6 @@
       "last_started": "2026-12-24T11:06:06.760941+00:00",
       "last_error": "",
       "last_exit_code": null
-    },
-    "3b077e296c7d0fdd": {
-      "_id": "3b077e296c7d0fdd",
-      "owner": 8755911692,
-      "name": "jwtautoupdatebot_fixed",
-      "dir": "/app/sandbox/8755911692_3b077e296c7d0fdd",
-      "created": "2026-12-24T12:36:37.464231+00:00",
-      "enc_files": [
-        {
-          "key_id": "W7QiGLW6vsMULRIfa9X3SA",
-          "enc_path": "/app/storage/encfiles/8755911692/1798115798_jwtautoupdatebot_fixed_py.enc",
-          "filename": "jwtautoupdatebot_fixed.py",
-          "rel_path": "jwtautoupdatebot_fixed.py"
-        }
-      ],
-      "env": {},
-      "status": "running",
-      "cron": {},
-      "gh_synced_at": 0,
-      "approval_status": "approved",
-      "approval_reason": "",
-      "last_started": "2026-12-24T12:36:45.876927+00:00",
-      "last_error": "",
-      "last_exit_code": null
     }
   },
   "payments": [
@@ -2702,6 +2678,12 @@
       "uid": 8816528707,
       "action": "approve_bot",
       "detail": "bot=3b077e296c7d0fdd"
+    },
+    {
+      "ts": "2026-12-24T12:52:48.330694+00:00",
+      "uid": 8816528707,
+      "action": "owner_backup_sent",
+      "detail": "size=10165960 file=himanshu_bothost_complete_backup_20261224_125232.zip"
     }
   ],
   "credit_redeem_codes": {
