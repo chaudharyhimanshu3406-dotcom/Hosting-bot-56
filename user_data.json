@@ -181,7 +181,7 @@
       "plan": "enterprise",
       "plan_expires": "2027-01-11T16:27:02.407623+00:00",
       "joined": "2026-12-22T13:10:57.908599+00:00",
-      "last_seen": "2026-12-24T13:28:14.021456+00:00",
+      "last_seen": "2026-12-24T13:48:03.805593+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 30.0,
@@ -244,7 +244,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 13,
-        "logins": 162
+        "logins": 167
       },
       "plan_started": "2026-12-22T16:27:02.407623+00:00",
       "last_expiry_warn": -1,
@@ -2137,14 +2137,15 @@
         }
       ],
       "env": {},
-      "status": "running",
+      "status": "stopped",
       "cron": {},
       "gh_synced_at": 0,
       "approval_status": "approved",
       "approval_reason": "",
       "last_started": "2026-12-24T13:28:22.658512+00:00",
-      "last_error": "",
-      "last_exit_code": null
+      "last_error": "============================================================\n2026-12-24 13:28:27,317 - __main__ - INFO - File /app/sandbox/8755911692_a371462a6d248899/bot_data/knownusers.json not found, creating with default value.\n2026-12-24 13:28:27,318 - __main__ - INFO - Added new user 8816528707 to known users list (1 total).\n2026-12-24 13:28:42,014 - __main__ - INFO - File /app/sandbox/8755911692_a371462a6d248899/bot_data/scheduledfiles.json not found, creating with default value.\n2026-12-24 13:29:20,423 - __main__ - INFO - File /app/sandbox/8755911692_a371462a6d248899/bot_data/vip_users.json not found, creating with default value.\n2026-12-24 13:29:36,137 - __main__ - INFO - Added new user 8755911692 to known users list (2 total).\n2026-12-24 13:31:07,318 - __main__ - INFO - Admin 8816528707 added VIP for 8755911692 to 2026-12-29 13:31:07 UTC\n2026-12-24 13:31:33,454 - __main__ - INFO - File /app/sandbox/8755911692_a371462a6d248899/bot_data/githubconfigs.json not found, creating with default value.",
+      "last_exit_code": -15,
+      "last_exit_at": "2026-12-24T13:48:04.090536+00:00"
     }
   },
   "payments": [
