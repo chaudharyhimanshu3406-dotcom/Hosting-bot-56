@@ -1,0 +1,18 @@
+{
+  "bot_id": "f5f558be9c0c0cff",
+  "owner": 8660068736,
+  "name": "Hosting_1AM-FIX",
+  "enc_files": [
+    {
+      "key_id": "rkrIqQ3gZmm1lYHNLL779w",
+      "enc_path": "/app/storage/encfiles/8660068736/1797971315_Hosting_1AM-FIX_py.enc",
+      "filename": "Hosting_1AM-FIX.py",
+      "rel_path": "Hosting_1AM-FIX.py"
+    }
+  ],
+  "env": {},
+  "cron": {},
+  "status": "crashed",
+  "created": "2026-12-22T20:28:34.580225+00:00",
+  "synced": "2026-12-24T13:52:23.787544+00:00"
+}
