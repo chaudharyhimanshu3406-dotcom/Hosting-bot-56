@@ -1675,7 +1675,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-23T08:39:34.007679+00:00",
-      "last_seen": "2026-12-25T08:55:56.070705+00:00",
+      "last_seen": "2026-12-25T08:58:52.156297+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -1691,8 +1691,8 @@
       "referrals": [],
       "stats": {
         "commands": 0,
-        "bots_uploaded": 1,
-        "logins": 26
+        "bots_uploaded": 2,
+        "logins": 32
       }
     },
     "9252094720": {
@@ -2334,6 +2334,26 @@
       "last_started": "2026-12-25T07:39:15.255250+00:00",
       "last_error": "",
       "last_exit_code": null
+    },
+    "01f56fde99c486e8": {
+      "_id": "01f56fde99c486e8",
+      "owner": 6341103048,
+      "name": "bot_updated",
+      "dir": "/app/sandbox/6341103048_01f56fde99c486e8",
+      "created": "2026-12-25T08:56:10.351715+00:00",
+      "enc_files": [
+        {
+          "key_id": "eHjN-V4dY9J6xFHrDBINhQ",
+          "enc_path": "/app/storage/encfiles/6341103048/1798188971_bot_updated_py.enc",
+          "filename": "bot_updated.py",
+          "rel_path": "bot_updated.py"
+        }
+      ],
+      "env": {},
+      "status": "pending_approval",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "pending"
     }
   },
   "payments": [
@@ -3077,6 +3097,12 @@
       "uid": 6341103048,
       "action": "bot_download",
       "detail": "bot=7a43e7d9f6dd2d86"
+    },
+    {
+      "ts": "2026-12-25T08:56:01.979228+00:00",
+      "uid": 6341103048,
+      "action": "bot_delete",
+      "detail": "bot=7a43e7d9f6dd2d86; stop_ok=True"
     }
   ],
   "credit_redeem_codes": {
@@ -3541,6 +3567,14 @@
       "ts": "2026-12-25T07:38:47.185031+00:00",
       "uid": "8755911692",
       "filename": "auto-like-bot.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T08:56:10.862651+00:00",
+      "uid": "6341103048",
+      "filename": "bot_updated.py",
       "verdict": "SAFE",
       "risk_score": 25,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
