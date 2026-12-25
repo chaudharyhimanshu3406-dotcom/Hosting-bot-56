@@ -3838,6 +3838,85 @@ def gh_uptime_backup_loop() -> None:
             traceback.print_exc()
 
 
+
+def _restore_local_database_if_empty() -> Optional[Dict[str, Any]]:
+    """Recover the existing local/legacy database before creating a fresh one.
+
+    Never overwrites a populated DB. Checks legacy JSON locations first, then
+    known local latest.tar.gz backup locations. Only database JSON members are
+    read from archives; archive paths are never extracted to disk.
+    """
+    try:
+        if DB_FILE.exists():
+            current = json.loads(DB_FILE.read_text(encoding="utf-8") or "{}")
+            if isinstance(current, dict) and (current.get("users") or current.get("bots")):
+                return {"ok": False, "skip": True, "reason": "current database already has data"}
+    except Exception as exc:
+        print(f"[local_restore] current DB unreadable; preserving it: {exc}", flush=True)
+        return {"ok": False, "error": "current database unreadable; not overwriting"}
+
+    json_candidates = [
+        BASE_DIR / "user_data.json",
+        _STORAGE_ROOT / "user_data.json",
+        DIRS["data"] / "user_data.json",
+        BASE_DIR / "storage" / "data" / "user_data.json",
+    ]
+    for candidate in json_candidates:
+        if not candidate.is_file() or candidate.resolve() == DB_FILE.resolve():
+            continue
+        try:
+            payload = json.loads(candidate.read_text(encoding="utf-8"))
+            if isinstance(payload, dict) and (payload.get("users") or payload.get("bots")):
+                _validate_database(payload)
+                _atomic_write(DB_FILE, _ensure_db_defaults(payload))
+                _cache_invalidate(DB_FILE)
+                print(f"[local_restore] recovered database from {candidate}", flush=True)
+                return {"ok": True, "source": str(candidate),
+                        "users": len(payload.get("users", {})),
+                        "bots": len(payload.get("bots", {}))}
+        except Exception as exc:
+            print(f"[local_restore] skipped {candidate}: {exc}", flush=True)
+
+    archive_candidates = [
+        BASE_DIR / "backups" / "latest.tar.gz",
+        BASE_DIR / "app" / "backups" / "latest.tar.gz",
+        _STORAGE_ROOT / "backups" / "latest.tar.gz",
+        Path("/app/backups/latest.tar.gz"),
+    ]
+    wanted_names = {
+        "storage/data/panel_db.json", "storage/data/user_data.json",
+        "storage/user_data.json", "user_data.json",
+        "data/panel_db.json", "panel_db.json",
+    }
+    for archive in archive_candidates:
+        if not archive.is_file():
+            continue
+        try:
+            with tarfile.open(archive, "r:gz") as tf:
+                members = [m for m in tf.getmembers()
+                           if m.isfile() and Path(m.name).as_posix().lstrip("./") in wanted_names]
+                # Prefer the canonical panel DB, then legacy user_data.json.
+                members.sort(key=lambda m: (
+                    0 if m.name.endswith("panel_db.json") else 1, len(m.name)))
+                for member in members:
+                    stream = tf.extractfile(member)
+                    if stream is None:
+                        continue
+                    payload = json.loads(stream.read().decode("utf-8"))
+                    if isinstance(payload, dict) and (payload.get("users") or payload.get("bots")):
+                        _validate_database(payload)
+                        _atomic_write(DB_FILE, _ensure_db_defaults(payload))
+                        _cache_invalidate(DB_FILE)
+                        print(f"[local_restore] recovered database from {archive}:{member.name}",
+                              flush=True)
+                        return {"ok": True, "source": f"{archive}:{member.name}",
+                                "users": len(payload.get("users", {})),
+                                "bots": len(payload.get("bots", {}))}
+        except Exception as exc:
+            print(f"[local_restore] archive skipped {archive}: {exc}", flush=True)
+    return None
+
+
 def gh_auto_restore_on_boot() -> Optional[Dict[str, Any]]:
     """Restore from GitHub on boot ONLY when local storage is empty.
 
@@ -16990,7 +17069,15 @@ def main() -> int:
     gh_load_config()
     GH["autoEnabled"] = bool(get_setting("github_auto_enabled", True))
     _load_required_channels()
-    # Restore from GitHub on boot
+    # Recover an existing local/legacy backup first; never replace populated data.
+    try:
+        local_res = _restore_local_database_if_empty()
+        if local_res and local_res.get("ok"):
+            print(f"[boot] restored local database: {local_res.get('users', 0)} users, "
+                  f"{local_res.get('bots', 0)} bots", flush=True)
+    except Exception as _local_exc:
+        print(f"[boot] local database recovery skipped: {_local_exc}", flush=True)
+    # Restore from GitHub only if local storage is still empty.
     try:
         res = gh_auto_restore_on_boot()
         if res and res.get("ok"):
