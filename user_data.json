@@ -1675,7 +1675,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-23T08:39:34.007679+00:00",
-      "last_seen": "2026-12-25T08:55:26.922929+00:00",
+      "last_seen": "2026-12-25T08:55:56.070705+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -1692,7 +1692,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 1,
-        "logins": 19
+        "logins": 26
       }
     },
     "9252094720": {
@@ -2273,30 +2273,6 @@
       "approval_status": "approved",
       "approval_reason": "",
       "last_started": "2026-12-25T02:33:44.913850+00:00",
-      "last_error": "",
-      "last_exit_code": null
-    },
-    "7a43e7d9f6dd2d86": {
-      "_id": "7a43e7d9f6dd2d86",
-      "owner": 6341103048,
-      "name": "bot",
-      "dir": "/app/sandbox/6341103048_7a43e7d9f6dd2d86",
-      "created": "2026-12-25T03:13:16.592811+00:00",
-      "enc_files": [
-        {
-          "key_id": "v9wk-QJ1As4z5nMlz8fa9g",
-          "enc_path": "/app/storage/encfiles/6341103048/1798168397_bot_py.enc",
-          "filename": "bot.py",
-          "rel_path": "bot.py"
-        }
-      ],
-      "env": {},
-      "status": "running",
-      "cron": {},
-      "gh_synced_at": 0,
-      "approval_status": "approved",
-      "approval_reason": "",
-      "last_started": "2026-12-25T03:15:31.080076+00:00",
       "last_error": "",
       "last_exit_code": null
     },
