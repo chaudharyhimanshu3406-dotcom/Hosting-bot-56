@@ -568,7 +568,7 @@ except (TypeError, ValueError):
     KEEPALIVE_PORT = 10000
 
 BRAND       = "HIMANSHU BOTHOST"
-BRAND_VER   = "v5.0"
+BRAND_VER   = "v6.0"
 BRAND_TAG   = f"{BRAND} {BRAND_VER}"
 SUPPORT_USR = "@himanshu_Developer1"
 SUPPORT_URL = "https://t.me/himanshu_Developer1"
@@ -1952,6 +1952,37 @@ def show_text(
     """Send/edit a plain-text message with the same delete-after-send
     safety as show_menu."""
     text = _html_safe_truncate(text, 4096)
+
+    # Callback-driven screens are menus/panels: keep them visually consistent
+    # by showing the matching generated banner instead of a plain text page.
+    if call is not None:
+        data = (getattr(call, "data", "") or "").lower()
+        if data.startswith(("menu_wallet", "wallet_")):
+            banner_key = "wallet"
+        elif data.startswith(("menu_help", "help_")):
+            banner_key = "help"
+        elif data.startswith(("menu_ticket", "ticket_")):
+            banner_key = "ticket"
+        elif data.startswith(("menu_plan", "plan_", "adm_pcfg_", "adm_set_plans")):
+            banner_key = "plans"
+        elif data.startswith(("menu_bot", "bot_", "bots_")):
+            banner_key = "bot"
+        elif data.startswith(("gh_", "adm_gh")):
+            banner_key = "github"
+        elif data.startswith(("menu_admin", "adm_", "admin_")):
+            banner_key = "admin"
+        elif data.startswith(("menu_profile", "profile_")):
+            banner_key = "profile"
+        elif data.startswith(("menu_referral", "referral_")):
+            banner_key = "referral"
+        elif data.startswith(("menu_support", "support_")):
+            banner_key = "support"
+        else:
+            banner_key = "main"
+        markup = kb if kb is not None else types.InlineKeyboardMarkup()
+        show_menu(chat_id, PHOTOS.get(banner_key, PHOTOS.get("admin", "")),
+                  text, markup, call=call)
+        return
 
     if call and call.message:
         _cancel_loading(call.message.chat.id, call.message.message_id)
@@ -4074,7 +4105,7 @@ def get_or_create_user(u: types.User, ref: Optional[int] = None) -> Tuple[Dict[s
         if is_new:
             db["users"][key] = {
                 "_id": u.id, "name": u.first_name or "", "username": u.username or "",
-                "plan": "free", "plan_expires": None,
+                "plan": "free", "plan_expires": (now_utc() + timedelta(days=7)).isoformat(),
                 "joined": ts_iso(), "last_seen": ts_iso(),
                 "banned": False, "ban_reason": "",
                 "wallet": 0, "kyc": False,
@@ -4192,19 +4223,114 @@ def user_max_bots(u: Dict[str, Any]) -> int:
     if override is not None and user_plan_active(u):
         try: base = max(0, int(override))
         except (TypeError, ValueError): pass
+    if plan == "free" and not user_plan_active(u):
+        return 0
     return base + int(u.get("bot_slots_bonus", 0))
 
 
 def user_plan_active(u: Dict[str, Any]) -> bool:
-    if u.get("plan") == "free" or u.get("plan_lifetime"):
+    if u.get("plan_lifetime"):
         return True
     exp = u.get("plan_expires")
+    if u.get("plan") == "free" and not exp:
+        return False
     if not exp:
         return False
     try:
         return datetime.fromisoformat(str(exp).replace("Z", "+00:00")) > now_utc()
     except Exception:
         return False
+
+
+def initialize_free_slot_expiry() -> int:
+    """On the first updated boot, give every existing free user the same 7-day window."""
+    with _db_lock:
+        d = db_load()
+        meta = d.setdefault("meta", {})
+        if meta.get("free_slot_expiry_v1_initialized"):
+            return 0
+        now = now_utc()
+        shared_expiry = (now + timedelta(days=7)).isoformat()
+        changed = 0
+        for u in d.get("users", {}).values():
+            if not isinstance(u, dict) or u.get("plan") != "free":
+                continue
+            u["plan_expires"] = shared_expiry
+            u["free_slot_reminded"] = False
+            u["free_slot_expired"] = False
+            u.pop("plan_lifetime", None)
+            changed += 1
+        meta["free_slot_expiry_v1_initialized"] = True
+        meta["free_slot_expiry_v1_initialized_at"] = now.isoformat()
+        db_save(d)
+        return changed
+
+
+def _expire_free_slots() -> int:
+    """Expire free slots on wall-clock time, stop hosted bots, preserve all files."""
+    now = now_utc()
+    users = db_load_ro().get("users", {})
+    due = []
+    for uid, u in users.items():
+        if not isinstance(u, dict) or u.get("plan") != "free" or u.get("free_slot_expired"):
+            continue
+        exp = pcore.parse_dt(u.get("plan_expires"))
+        if exp and exp <= now:
+            due.append(int(uid))
+    expired = 0
+    for uid in due:
+        stopped = _stop_user_bots_for_expiry(uid)
+        with _db_lock:
+            d = db_load()
+            u = d.get("users", {}).get(str(uid))
+            if not u or u.get("plan") != "free" or u.get("free_slot_expired"):
+                continue
+            exp = pcore.parse_dt(u.get("plan_expires"))
+            if not exp or exp > now_utc():
+                continue
+            u["free_slot_expired"] = True
+            u["free_slot_expired_at"] = ts_iso()
+            u["bot_slots_bonus"] = 0
+            db_save(d)
+        try:
+            bot.send_message(uid,
+                f"<b>{G['warn']} Free slot expired</b>\\n\\n"
+                f"Your 7-day Free Slot has expired. Your bots have been stopped. "
+                f"Your uploaded files and data are safe.\\n"
+                f"Use Referral, Buy Credits, or Buy Plan to continue hosting.{FOOTER}")
+        except Exception:
+            pass
+        audit(0, "free_slot_expired", f"uid={uid} bots_stopped={stopped}")
+        expired += 1
+    return expired
+
+
+def _send_free_slot_reminders() -> int:
+    """Send a single reminder around 24 hours before each free-slot expiry."""
+    now = now_utc()
+    due = []
+    with _db_lock:
+        d = db_load()
+        for uid, u in d.get("users", {}).items():
+            if not isinstance(u, dict) or u.get("plan") != "free" or u.get("free_slot_expired"):
+                continue
+            exp = pcore.parse_dt(u.get("plan_expires"))
+            if exp and now < exp <= now + timedelta(hours=24) and not u.get("free_slot_reminded"):
+                u["free_slot_reminded"] = True
+                due.append((int(uid), exp))
+        if due:
+            db_save(d)
+    sent = 0
+    for uid, exp in due:
+        try:
+            bot.send_message(uid,
+                f"<b>{G['warn']} Free Slot ending soon</b>\\n\\n"
+                f"Your Free Slot expires within 24 hours, on <b>{fmt_ts(exp.isoformat())}</b>.\\n"
+                f"Refer friends, buy Credits, or purchase a Hosting Plan to keep hosting.{FOOTER}")
+            sent += 1
+        except Exception:
+            pass
+    return sent
 
 
 def downgrade_expired_users() -> None:
@@ -4414,7 +4540,9 @@ def grant_plan(uid: int, plan: str, days: Optional[float] = None, notify: bool =
         info: Dict[str, Any] = {"mode": "fresh"}
         if plan == "free":
             u["plan"] = "free"
-            u["plan_expires"] = None
+            u["plan_expires"] = (now_utc() + timedelta(days=7)).isoformat()
+            u["free_slot_reminded"] = False
+            u["free_slot_expired"] = False
             u.pop("plan_lifetime", None)
         else:
             use_days = days if days is not None else pl.get("days", 30)
@@ -6766,7 +6894,7 @@ def render_adm_gh_repos(call: types.CallbackQuery, force: bool = False) -> None:
             kb.add(Btn(f"{icon} {short}", callback_data=f"adm_ghrepo_{name[:40]}", style="primary"))
         kb.add(Btn(f"{G['back']}  Gʜ Bʀᴏᴡꜱᴇʀ", callback_data="adm_gh_browser", style="primary"))
         try:
-            bot.send_message(call.from_user.id, cap, reply_markup=kb, parse_mode="HTML")
+            show_menu(call.from_user.id, PHOTOS.get("github", PHOTOS["admin"]), cap, kb)
         except Exception:
             pass
     threading.Thread(target=_bg, daemon=True).start()
@@ -6817,7 +6945,7 @@ def render_adm_gh_files(call: types.CallbackQuery, repo: str, path: str = "") ->
             kb.add(Btn(f"{icon} {esc(it.get('name','?'))[:28]}", callback_data=f"adm_ghfile_{i}", style="primary"))
         kb.add(Btn(f"{G['back']}  Rᴇᴘᴏꜱ", callback_data="adm_gh_repos", style="primary"))
         try:
-            bot.send_message(call.from_user.id, cap, reply_markup=kb, parse_mode="HTML")
+            show_menu(call.from_user.id, PHOTOS.get("github", PHOTOS["admin"]), cap, kb)
         except Exception:
             pass
     threading.Thread(target=_bg, daemon=True).start()
@@ -6881,7 +7009,7 @@ def render_adm_gh_file_view(call: types.CallbackQuery, repo: str, path: str) -> 
         )
         kb.add(Btn(f"{G['back']}  Gʜ Bʀᴏᴡꜱᴇʀ", callback_data="adm_gh_browser", style="primary"))
         try:
-            bot.send_message(call.from_user.id, cap, reply_markup=kb, parse_mode="HTML")
+            show_menu(call.from_user.id, PHOTOS.get("github", PHOTOS["admin"]), cap, kb)
         except Exception:
             pass
     threading.Thread(target=_bg, daemon=True).start()
@@ -14304,7 +14432,7 @@ def render_adm_broadcast(call: types.CallbackQuery) -> None:
     cap = (
         f"<b>{G['broadcast']} {sc('Broadcast')}</b>\n"
         f"{G['div_eq']}\n"
-        f"{sc('Send message text now')}.\n"
+        f"{sc('Send text, photo, video, animation, sticker, document, voice, audio, or any Telegram message')}.\n"
         f"Prefix <code>plan:pro</code> \u2014 only pro users.\n"
         f"Prefix <code>at:YYYY-MM-DD HH:MM</code> \u2014 schedule.{FOOTER}"
     )
@@ -15657,22 +15785,17 @@ def _handle_giveplan_cmd(m: types.Message) -> None:
 def _handle_broadcast(m: types.Message) -> None:
     if not is_admin(m.from_user.id):
         USER_STATES.pop(m.from_user.id, None); return
-    text = (m.text or "").strip()
     USER_STATES.pop(m.from_user.id, None)
+    text = (m.text or m.caption or "").strip()
     plan_filter: Optional[str] = None
     scheduled_at: Optional[str] = None
-    if text.startswith("plan:"):
-        parts = text.split(None, 1)
-        plan_filter = parts[0][5:]
+    if m.content_type == "text" and text.startswith("plan:"):
+        parts = text.split(None, 1); plan_filter = parts[0][5:]
         text = parts[1] if len(parts) > 1 else ""
-    elif text.startswith("at:"):
-        parts = text.split(None, 1)
-        try:
-            scheduled_at = parts[0][3:].strip()
-            text = parts[1] if len(parts) > 1 else ""
-        except Exception:
-            pass
-    if not text:
+    elif m.content_type == "text" and text.startswith("at:"):
+        parts = text.split(None, 1); scheduled_at = parts[0][3:].strip()
+        text = parts[1] if len(parts) > 1 else ""
+    if m.content_type == "text" and not text:
         bot.reply_to(m, f"{G['no']} empty message"); return
     if scheduled_at:
         try:
@@ -15681,38 +15804,25 @@ def _handle_broadcast(m: types.Message) -> None:
             bot.reply_to(m, f"{G['no']} bad datetime format (use YYYY-MM-DD HH:MM)"); return
         d = db_load()
         d.setdefault("scheduled_broadcasts", []).append({
-            "text": text, "plan": plan_filter, "at": when.isoformat(), "by": m.from_user.id,
+            "text": text, "plan": plan_filter, "at": when.isoformat(),
+            "by": m.from_user.id, "chat_id": m.chat.id, "message_id": m.message_id,
         })
-        db_save(d)
-        audit(m.from_user.id, "broadcast_scheduled", f"at={scheduled_at}")
-        bot.reply_to(m, f"{G['ok']} Scheduled for {scheduled_at}")
-        return
-    bot.reply_to(m, f"\u23f3 Broadcasting\u2026")
+        db_save(d); audit(m.from_user.id, "broadcast_scheduled", f"at={scheduled_at}")
+        bot.reply_to(m, f"{G['ok']} Scheduled for {scheduled_at}"); return
+    bot.reply_to(m, f"⏳ Broadcasting {m.content_type} message to all users…")
     def _bg():
-        users = db_load()["users"]
-        sent = fail = 0
+        users = db_load()["users"]; sent = fail = 0
         for uid_str, u in users.items():
             if u.get("banned"): continue
             if plan_filter and u.get("plan") != plan_filter: continue
             try:
-                bot.send_message(int(uid_str),
-                    f"<b>\U0001f4e2 {BRAND_TAG}</b>\n{G['div']}\n{esc(text)}",
-                    parse_mode="HTML", disable_web_page_preview=True)
-                sent += 1
+                bot.copy_message(int(uid_str), m.chat.id, m.message_id); sent += 1
             except Exception: fail += 1
             time.sleep(0.05)
-        audit(m.from_user.id, "broadcast_sent", f"sent={sent} fail={fail}")
-        try: bot.send_message(m.from_user.id, f"{G['ok']} Broadcast done: {sent} sent, {fail} fail.")
+        audit(m.from_user.id, "broadcast_sent", f"type={m.content_type} sent={sent} fail={fail}")
+        try: bot.send_message(m.from_user.id, f"{G['ok']} Broadcast done: {sent} sent, {fail} failed.")
         except Exception: pass
     threading.Thread(target=_bg, daemon=True).start()
-
-
-
-
-
-
-
-
 
 
 def _handle_admin_admins(m: types.Message) -> None:
@@ -16172,6 +16282,8 @@ def on_photo(m: types.Message) -> None:
     if maintenance_block(uid): return
     st = USER_STATES.get(uid) or {}
     flow = st.get("flow", "")
+    if flow == "await_broadcast":
+        return _handle_broadcast(m)
     if flow == "await_payment_qr_upload":
         if not (is_owner(uid) or admin_can(uid, "approve_payment")):
             USER_STATES.pop(uid, None); return
@@ -16226,6 +16338,18 @@ def on_photo(m: types.Message) -> None:
     if flow == "await_topup_proof":    _handle_topup_proof(m); return
 
 
+@bot.message_handler(func=lambda m: True, content_types=["video", "animation", "sticker", "voice", "audio", "video_note"])
+def on_broadcast_media(m: types.Message) -> None:
+    """Route supported Telegram media to the admin broadcast flow."""
+    if not _is_private(m): return
+    if banned_block(m): return
+    uid = m.from_user.id
+    if not is_admin(uid): return
+    st = USER_STATES.get(uid) or {}
+    if st.get("flow") == "await_broadcast":
+        _handle_broadcast(m)
+
+
 @bot.message_handler(func=lambda m: True, content_types=["document"])
 def on_document(m: types.Message) -> None:
     if not _is_private(m): return
@@ -16237,6 +16361,8 @@ def on_document(m: types.Message) -> None:
     if not require_verified(m.chat.id, uid): return
     st = USER_STATES.get(uid) or {}
     flow = st.get("flow", "")
+    if flow == "await_broadcast":
+        return _handle_broadcast(m)
     if flow == "await_import_db":
         if not is_owner(uid): USER_STATES.pop(uid, None); return
         doc = m.document
@@ -16719,6 +16845,8 @@ def cron_runner() -> None:
     while True:
         try:
             now = time.time()
+            _expire_free_slots()
+            _send_free_slot_reminders()
             downgrade_expired_users()
             expiry_reminders()
             # Scheduled broadcasts
@@ -16738,9 +16866,12 @@ def cron_runner() -> None:
                         pf = b.get("plan")
                         if pf and u.get("plan") != pf: continue
                         try:
-                            bot.send_message(int(uid_str),
-                                f"<b>\U0001f4e2 {BRAND_TAG}</b>\n{G['div']}\n{esc(b['text'])}",
-                                parse_mode="HTML", disable_web_page_preview=True)
+                            if b.get("chat_id") and b.get("message_id"):
+                                bot.copy_message(int(uid_str), int(b["chat_id"]), int(b["message_id"]))
+                            else:
+                                bot.send_message(int(uid_str),
+                                    f"<b>\\U0001f4e2 {BRAND_TAG}</b>\\n{G['div']}\\n{esc(b['text'])}",
+                                    parse_mode="HTML", disable_web_page_preview=True)
                             sent += 1
                         except Exception: fail += 1
                         time.sleep(0.05)
@@ -16866,6 +16997,7 @@ def main() -> int:
             print(f"[boot] restored gh backup ({fmt_bytes(res.get('sizeBytes', 0))})", flush=True)
     except Exception:
         pass
+    initialize_free_slot_expiry()
     try:
         gh_restore_custom_photos()
     except Exception:
