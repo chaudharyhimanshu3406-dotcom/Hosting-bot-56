@@ -1963,12 +1963,12 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-25T02:26:13.740830+00:00",
-      "last_seen": "2026-12-25T02:26:13.740878+00:00",
+      "last_seen": "2026-12-25T02:30:21.015244+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
       "kyc": false,
-      "verified": false,
+      "verified": true,
       "verified_at": null,
       "ref_by": null,
       "ref_count": 0,
@@ -1979,8 +1979,8 @@
       "referrals": [],
       "stats": {
         "commands": 0,
-        "bots_uploaded": 0,
-        "logins": 1
+        "bots_uploaded": 1,
+        "logins": 3
       }
     }
   },
@@ -2262,6 +2262,26 @@
       "last_started": "2026-12-24T15:44:02.092441+00:00",
       "last_error": "",
       "last_exit_code": null
+    },
+    "152b26f924ee563d": {
+      "_id": "152b26f924ee563d",
+      "owner": 7471068877,
+      "name": "fbedit",
+      "dir": "/app/sandbox/7471068877_152b26f924ee563d",
+      "created": "2026-12-25T02:30:21.624378+00:00",
+      "enc_files": [
+        {
+          "key_id": "bT1vUd8avCXFuoB5-el3nA",
+          "enc_path": "/app/storage/encfiles/7471068877/1798165822_fbedit_py.enc",
+          "filename": "fbedit.py",
+          "rel_path": "fbedit.py"
+        }
+      ],
+      "env": {},
+      "status": "pending_approval",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "pending"
     }
   },
   "payments": [
@@ -3300,6 +3320,14 @@
       "verdict": "SAFE",
       "risk_score": 25,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T02:30:22.026794+00:00",
+      "uid": "7471068877",
+      "filename": "fbedit.py",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 10,
+      "summary": "🔍 File suspicious hai. Admin se manual review karwao."
     }
   ],
   "referral_claims": {},
