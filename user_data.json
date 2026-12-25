@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-25T02:33:53.227311+00:00",
+      "last_seen": "2026-12-25T03:15:41.260731+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 235
+        "logins": 238
       }
     },
     "7712542533": {
@@ -1626,7 +1626,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-23T08:39:34.007679+00:00",
-      "last_seen": "2026-12-23T08:39:34.008094+00:00",
+      "last_seen": "2026-12-25T03:13:15.980522+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -1642,8 +1642,8 @@
       "referrals": [],
       "stats": {
         "commands": 0,
-        "bots_uploaded": 0,
-        "logins": 1
+        "bots_uploaded": 1,
+        "logins": 5
       }
     },
     "9252094720": {
@@ -2284,6 +2284,30 @@
       "approval_status": "approved",
       "approval_reason": "",
       "last_started": "2026-12-25T02:33:44.913850+00:00",
+      "last_error": "",
+      "last_exit_code": null
+    },
+    "7a43e7d9f6dd2d86": {
+      "_id": "7a43e7d9f6dd2d86",
+      "owner": 6341103048,
+      "name": "bot",
+      "dir": "/app/sandbox/6341103048_7a43e7d9f6dd2d86",
+      "created": "2026-12-25T03:13:16.592811+00:00",
+      "enc_files": [
+        {
+          "key_id": "v9wk-QJ1As4z5nMlz8fa9g",
+          "enc_path": "/app/storage/encfiles/6341103048/1798168397_bot_py.enc",
+          "filename": "bot.py",
+          "rel_path": "bot.py"
+        }
+      ],
+      "env": {},
+      "status": "running",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-25T03:15:31.080076+00:00",
       "last_error": "",
       "last_exit_code": null
     }
@@ -2927,6 +2951,12 @@
       "uid": 8816528707,
       "action": "approve_bot",
       "detail": "bot=152b26f924ee563d"
+    },
+    {
+      "ts": "2026-12-25T03:15:30.670458+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=7a43e7d9f6dd2d86"
     }
   ],
   "credit_redeem_codes": {
@@ -3338,6 +3368,14 @@
       "verdict": "SUSPICIOUS",
       "risk_score": 10,
       "summary": "🔍 File suspicious hai. Admin se manual review karwao."
+    },
+    {
+      "ts": "2026-12-25T03:13:17.488728+00:00",
+      "uid": "6341103048",
+      "filename": "bot.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
     }
   ],
   "referral_claims": {},
