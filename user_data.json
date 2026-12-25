@@ -5094,6 +5094,33 @@
         "bots_uploaded": 0,
         "logins": 1
       }
+    },
+    "9237587903": {
+      "_id": 9237587903,
+      "name": "Javier",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T15:33:41.400163+00:00",
+      "joined": "2026-12-25T15:33:41.400433+00:00",
+      "last_seen": "2026-12-25T15:33:41.400442+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
     }
   },
   "bots": {
