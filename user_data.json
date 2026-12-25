@@ -352,7 +352,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T13:11:39.210088+00:00",
-      "last_seen": "2026-12-22T13:12:56.866917+00:00",
+      "last_seen": "2026-12-25T10:28:22.347883+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 20.0,
@@ -382,7 +382,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 1,
-        "logins": 12
+        "logins": 22
       }
     },
     "9060444906": {
@@ -2061,41 +2061,6 @@
     }
   },
   "bots": {
-    "95c2635fb341f2c8": {
-      "_id": "95c2635fb341f2c8",
-      "owner": 7678294644,
-      "name": "ALEXV7",
-      "dir": "/app/sandbox/7678294644_95c2635fb341f2c8",
-      "created": "2026-12-22T13:12:57.584469+00:00",
-      "enc_files": [
-        {
-          "key_id": "GKaY46VGM0OlArAghFhzHA",
-          "enc_path": "/app/storage/encfiles/7678294644/1797945178_main_py.enc",
-          "filename": "main.py",
-          "rel_path": "main.py"
-        },
-        {
-          "key_id": "nEffZNyT-K9YIqwqpVYFtA",
-          "enc_path": "/app/storage/encfiles/7678294644/1797945180_requirements_txt.enc",
-          "filename": "requirements.txt",
-          "rel_path": "requirements.txt"
-        }
-      ],
-      "env": {},
-      "status": "running",
-      "cron": {},
-      "security_scan": {
-        "verdict": "SUSPICIOUS",
-        "risk_score": 30,
-        "summary": "File type 'requirements.txt' allow nahi hai."
-      },
-      "gh_synced_at": 1798120341,
-      "approval_status": "approved",
-      "approval_reason": "",
-      "last_started": "2026-12-24T15:43:43.471889+00:00",
-      "last_error": "",
-      "last_exit_code": null
-    },
     "f5f558be9c0c0cff": {
       "_id": "f5f558be9c0c0cff",
       "owner": 8660068736,
