@@ -7,7 +7,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T13:39:59.797555+00:00",
       "joined": "2026-12-25T13:39:59.797599+00:00",
-      "last_seen": "2026-12-25T13:43:58.846639+00:00",
+      "last_seen": "2026-12-25T13:52:58.675162+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -24,11 +24,60 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 24
+        "logins": 25
+      }
+    },
+    "7678294644": {
+      "_id": 7678294644,
+      "name": "~ `𝐃ꫝмιꫀꪀ",
+      "username": "igavelovez",
+      "plan": "free",
+      "plan_expires": "2027-01-01T13:51:36.955882+00:00",
+      "joined": "2026-12-25T13:51:36.955911+00:00",
+      "last_seen": "2026-12-25T13:52:01.859044+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 1,
+        "logins": 6
       }
     }
   },
-  "bots": {},
+  "bots": {
+    "a5ab1515ba361a10": {
+      "_id": "a5ab1515ba361a10",
+      "owner": 7678294644,
+      "name": "Klaus_HOSTER",
+      "dir": "/app/sandbox/7678294644_a5ab1515ba361a10",
+      "created": "2026-12-25T13:52:02.434738+00:00",
+      "enc_files": [
+        {
+          "key_id": "8GsKeh39a0CJTCjZg6-waw",
+          "enc_path": "/app/storage/encfiles/7678294644/1798206723_Klaus_HOSTER_py.enc",
+          "filename": "Klaus_HOSTER.py",
+          "rel_path": "Klaus_HOSTER.py"
+        }
+      ],
+      "env": {},
+      "status": "stopped",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "approved",
+      "approval_reason": ""
+    }
+  },
   "payments": [],
   "admins": {},
   "audit": [
@@ -49,6 +98,12 @@
       "uid": 8816528707,
       "action": "gh_auto_toggle",
       "detail": "now=on"
+    },
+    {
+      "ts": "2026-12-25T13:52:58.734869+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=a5ab1515ba361a10"
     }
   ],
   "credit_redeem_codes": {},
@@ -57,7 +112,16 @@
   "scheduled_broadcasts": [],
   "notes": {},
   "rate_violations": {},
-  "scan_log": [],
+  "scan_log": [
+    {
+      "ts": "2026-12-25T13:52:02.821688+00:00",
+      "uid": "7678294644",
+      "filename": "Klaus_HOSTER.py",
+      "verdict": "SAFE",
+      "risk_score": 0,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    }
+  ],
   "meta": {
     "free_slot_expiry_v1_initialized": true,
     "free_slot_expiry_v1_initialized_at": "2026-12-25T13:38:55.353598+00:00"
