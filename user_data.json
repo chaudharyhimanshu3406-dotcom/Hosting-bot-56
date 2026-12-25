@@ -36,7 +36,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-25T14:22:11.928371+00:00",
+      "last_seen": "2026-12-25T14:34:40.451645+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -53,7 +53,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 339
+        "logins": 343
       },
       "free_slot_reminded": false,
       "free_slot_expired": false
@@ -907,7 +907,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:53:38.713179+00:00",
-      "last_seen": "2026-12-25T14:30:43.468839+00:00",
+      "last_seen": "2026-12-25T14:35:11.274607+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -924,7 +924,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 9
+        "logins": 12
       },
       "free_slot_reminded": false,
       "free_slot_expired": false
@@ -1409,7 +1409,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T18:29:58.394151+00:00",
-      "last_seen": "2026-12-24T05:45:28.475474+00:00",
+      "last_seen": "2026-12-25T14:32:29.125816+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -1426,7 +1426,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 3,
-        "logins": 102
+        "logins": 104
       },
       "free_slot_reminded": false,
       "free_slot_expired": false
@@ -2128,7 +2128,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-25T02:26:13.740830+00:00",
-      "last_seen": "2026-12-25T02:30:21.015244+00:00",
+      "last_seen": "2026-12-25T14:36:15.599485+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -2145,7 +2145,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 1,
-        "logins": 3
+        "logins": 7
       },
       "free_slot_reminded": false,
       "free_slot_expired": false
@@ -2285,6 +2285,33 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 1
+      }
+    },
+    "8500646695": {
+      "_id": 8500646695,
+      "name": "{REHAN} DMR",
+      "username": "REHAN_THA_BANNER",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:36:08.079407+00:00",
+      "joined": "2026-12-25T14:36:08.079439+00:00",
+      "last_seen": "2026-12-25T14:36:35.564369+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 2
       }
     }
   },
@@ -3385,6 +3412,12 @@
       "uid": 8816528707,
       "action": "grpv_add",
       "detail": "name=FREE FIRE PANEL SELLER id=@FreeFirePanelSeller3"
+    },
+    {
+      "ts": "2026-12-25T14:35:00.451304+00:00",
+      "uid": 8816528707,
+      "action": "broadcast_sent",
+      "detail": "type=text sent=61 fail=5"
     }
   ],
   "credit_redeem_codes": {
