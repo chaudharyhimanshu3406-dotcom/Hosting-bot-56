@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-25T03:26:55.087550+00:00",
+      "last_seen": "2026-12-25T03:28:19.122774+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 249
+        "logins": 254
       }
     },
     "7712542533": {
@@ -1180,13 +1180,13 @@
       "_id": 6932209742,
       "name": "𝗚𝗼𝗷𝗼 メ 𝗦𝗔𝗧𝗢𝗥𝗨 シ",
       "username": "princecoder1",
-      "plan": "enterprise",
-      "plan_expires": "2027-01-14T03:26:40.055602+00:00",
+      "plan": "pro",
+      "plan_expires": "2027-01-04T03:27:03.634242+00:00",
       "joined": "2026-12-22T16:54:36.495161+00:00",
-      "last_seen": "2026-12-25T03:26:56.999033+00:00",
+      "last_seen": "2026-12-25T03:28:52.569177+00:00",
       "banned": false,
       "ban_reason": "",
-      "wallet": 399.0,
+      "wallet": 99.0,
       "kyc": false,
       "verified": true,
       "verified_at": null,
@@ -1214,19 +1214,30 @@
           "balance": 399.0,
           "ref": "cp_6I3ZX1X8SR",
           "note": "Plan Enterprise"
+        },
+        {
+          "id": "ct00003",
+          "ts": "2026-12-25T03:27:03.633995+00:00",
+          "type": "debit",
+          "kind": "purchase",
+          "amount": 300.0,
+          "balance": 99.0,
+          "ref": "cp_25ZPTFKSNX",
+          "note": "Plan Pro"
         }
       ],
       "coin_refs": [
         "redeem_code:CREDIT6F7C63E2:6932209742",
-        "purchase:cp_6I3ZX1X8SR"
+        "purchase:cp_6I3ZX1X8SR",
+        "purchase:cp_25ZPTFKSNX"
       ],
       "referrals": [],
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 19
+        "logins": 66
       },
-      "plan_started": "2026-12-25T03:26:40.055602+00:00",
+      "plan_started": "2026-12-25T03:27:03.634242+00:00",
       "last_expiry_warn": -1,
       "expiry_reminded_for": null,
       "purchase_history": [
@@ -1238,10 +1249,20 @@
           "purchase_id": "cp_6I3ZX1X8SR",
           "mode": "fresh",
           "expires": "2027-01-14T03:26:40.055602+00:00"
+        },
+        {
+          "type": "plan_purchase_credits",
+          "ts": "2026-12-25T03:27:03.634611+00:00",
+          "plan": "pro",
+          "credits": 300.0,
+          "purchase_id": "cp_25ZPTFKSNX",
+          "mode": "replaced",
+          "expires": "2027-01-04T03:27:03.634242+00:00"
         }
       ],
       "plan_activation_ids": [
-        "cp_6I3ZX1X8SR"
+        "cp_6I3ZX1X8SR",
+        "cp_25ZPTFKSNX"
       ]
     },
     "8523918665": {
@@ -2969,6 +2990,18 @@
       "uid": 6932209742,
       "action": "plan_purchase_credits",
       "detail": "plan=enterprise credits=600.0 id=cp_6I3ZX1X8SR"
+    },
+    {
+      "ts": "2026-12-25T03:27:00.976238+00:00",
+      "uid": 8816528707,
+      "action": "bot_delete",
+      "detail": "bot=10abd409ecbc0ed1; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T03:27:03.674584+00:00",
+      "uid": 6932209742,
+      "action": "plan_purchase_credits",
+      "detail": "plan=pro credits=300.0 id=cp_25ZPTFKSNX"
     }
   ],
   "credit_redeem_codes": {
