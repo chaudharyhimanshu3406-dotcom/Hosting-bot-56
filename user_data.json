@@ -3281,6 +3281,12 @@
       "uid": 8816528707,
       "action": "approve_bot",
       "detail": "bot=7283d07e08690e5f"
+    },
+    {
+      "ts": "2026-12-25T12:52:59.149278+00:00",
+      "uid": 8816528707,
+      "action": "owner_backup_sent",
+      "detail": "size=10495572 file=himanshu_bothost_complete_backup_20261225_125246.zip"
     }
   ],
   "credit_redeem_codes": {
