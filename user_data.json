@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-25T09:02:48.908634+00:00",
+      "last_seen": "2026-12-25T10:12:55.214021+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 261
+        "logins": 262
       }
     },
     "7712542533": {
@@ -181,7 +181,7 @@
       "plan": "enterprise",
       "plan_expires": "2027-01-11T16:27:02.407623+00:00",
       "joined": "2026-12-22T13:10:57.908599+00:00",
-      "last_seen": "2026-12-25T10:12:27.197757+00:00",
+      "last_seen": "2026-12-25T10:12:48.578692+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 30.0,
@@ -243,8 +243,8 @@
       "referrals": [],
       "stats": {
         "commands": 0,
-        "bots_uploaded": 20,
-        "logins": 226
+        "bots_uploaded": 21,
+        "logins": 228
       },
       "plan_started": "2026-12-22T16:27:02.407623+00:00",
       "last_expiry_warn": -1,
@@ -2299,6 +2299,30 @@
       "last_started": "2026-12-25T09:02:50.631828+00:00",
       "last_error": "",
       "last_exit_code": null
+    },
+    "e4c8f69edcf26ec5": {
+      "_id": "e4c8f69edcf26ec5",
+      "owner": 8755911692,
+      "name": "bot_ff",
+      "dir": "/app/sandbox/8755911692_e4c8f69edcf26ec5",
+      "created": "2026-12-25T10:12:49.156304+00:00",
+      "enc_files": [
+        {
+          "key_id": "pUpGO1Cp4cEt2WGlaie2cg",
+          "enc_path": "/app/storage/encfiles/8755911692/1798193569_bot_ff_py.enc",
+          "filename": "bot_ff.py",
+          "rel_path": "bot_ff.py"
+        }
+      ],
+      "env": {},
+      "status": "running",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-25T10:12:58.340781+00:00",
+      "last_error": "",
+      "last_exit_code": null
     }
   },
   "payments": [
@@ -3060,6 +3084,18 @@
       "uid": 8755911692,
       "action": "bot_delete",
       "detail": "bot=a2b3717318e2327b; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T10:12:35.609138+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=1a10215790b8a9e1; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T10:12:55.317652+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=e4c8f69edcf26ec5"
     }
   ],
   "credit_redeem_codes": {
@@ -3532,6 +3568,14 @@
       "ts": "2026-12-25T08:56:10.862651+00:00",
       "uid": "6341103048",
       "filename": "bot_updated.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T10:12:49.518061+00:00",
+      "uid": "8755911692",
+      "filename": "bot_ff.py",
       "verdict": "SAFE",
       "risk_score": 25,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
