@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-25T12:15:37.269699+00:00",
+      "last_seen": "2026-12-25T12:43:40.167382+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 273
+        "logins": 276
       }
     },
     "7712542533": {
@@ -2120,7 +2120,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-25T12:41:39.760974+00:00",
-      "last_seen": "2026-12-25T12:42:47.277593+00:00",
+      "last_seen": "2026-12-25T12:47:07.296769+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -2137,7 +2137,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 1,
-        "logins": 3
+        "logins": 13
       }
     }
   },
@@ -2442,26 +2442,6 @@
       "last_started": "2026-12-25T11:27:48.142361+00:00",
       "last_error": "",
       "last_exit_code": null
-    },
-    "d3ac7fc38861bf6f": {
-      "_id": "d3ac7fc38861bf6f",
-      "owner": 8749590472,
-      "name": "4_5956292454620600994",
-      "dir": "/app/sandbox/8749590472_d3ac7fc38861bf6f",
-      "created": "2026-12-25T12:42:47.342451+00:00",
-      "enc_files": [
-        {
-          "key_id": "gw0rpx7f3bEgjPkMWZYBEQ",
-          "enc_path": "/app/storage/encfiles/8749590472/1798202567_4_5956292454620600994_py.enc",
-          "filename": "4_5956292454620600994.py",
-          "rel_path": "4_5956292454620600994.py"
-        }
-      ],
-      "env": {},
-      "status": "pending_approval",
-      "cron": {},
-      "gh_synced_at": 0,
-      "approval_status": "pending"
     }
   },
   "payments": [
@@ -3259,6 +3239,12 @@
       "uid": 8816528707,
       "action": "approve_bot",
       "detail": "bot=a519de3f8b908d3c"
+    },
+    {
+      "ts": "2026-12-25T12:43:03.687865+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=d3ac7fc38861bf6f"
     }
   ],
   "credit_redeem_codes": {
