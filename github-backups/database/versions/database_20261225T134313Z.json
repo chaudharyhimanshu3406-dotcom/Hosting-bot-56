@@ -1,0 +1,68 @@
+{
+  "users": {
+    "8816528707": {
+      "_id": 8816528707,
+      "name": "Himanshu_Developer",
+      "username": "himanshu_Developer1",
+      "plan": "free",
+      "plan_expires": "2027-01-01T13:39:59.797555+00:00",
+      "joined": "2026-12-25T13:39:59.797599+00:00",
+      "last_seen": "2026-12-25T13:43:05.587701+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 20
+      }
+    }
+  },
+  "bots": {},
+  "payments": [],
+  "admins": {},
+  "audit": [
+    {
+      "ts": "2026-12-25T13:38:56.439571+00:00",
+      "uid": 8816528707,
+      "action": "owner_backup_sent",
+      "detail": "size=4618563 file=himanshu_bothost_complete_backup_20261225_133855.zip"
+    },
+    {
+      "ts": "2026-12-25T13:42:59.901615+00:00",
+      "uid": 8816528707,
+      "action": "gh_auto_toggle",
+      "detail": "now=off"
+    },
+    {
+      "ts": "2026-12-25T13:43:04.001020+00:00",
+      "uid": 8816528707,
+      "action": "gh_auto_toggle",
+      "detail": "now=on"
+    }
+  ],
+  "credit_redeem_codes": {},
+  "coupons": {},
+  "tickets": {},
+  "scheduled_broadcasts": [],
+  "notes": {},
+  "rate_violations": {},
+  "scan_log": [],
+  "meta": {
+    "free_slot_expiry_v1_initialized": true,
+    "free_slot_expiry_v1_initialized_at": "2026-12-25T13:38:55.353598+00:00"
+  },
+  "referral_claims": {},
+  "trial_used_ids": [],
+  "_schema_version": 2
+}
