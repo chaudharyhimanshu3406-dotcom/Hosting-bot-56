@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-25T10:55:59.971380+00:00",
+      "last_seen": "2026-12-25T11:04:36.181200+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 265
+        "logins": 268
       }
     },
     "7712542533": {
@@ -2058,6 +2058,33 @@
         "bots_uploaded": 0,
         "logins": 3
       }
+    },
+    "7957134969": {
+      "_id": 7957134969,
+      "name": "𝐙𝐘𝐍𝐄𝐗 𝐓𝐑𝐀𝐃𝐄𝐑",
+      "username": "ZynexTrader",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-25T11:02:09.400920+00:00",
+      "last_seen": "2026-12-25T11:04:09.423321+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 1,
+        "logins": 4
+      }
     }
   },
   "bots": {
@@ -2312,6 +2339,31 @@
       "last_started": "2026-12-25T10:55:59.797030+00:00",
       "last_error": "",
       "last_exit_code": null
+    },
+    "a03c4cb167cf432d": {
+      "_id": "a03c4cb167cf432d",
+      "owner": 7957134969,
+      "name": "refferal",
+      "dir": "/app/sandbox/7957134969_a03c4cb167cf432d",
+      "created": "2026-12-25T11:04:10.977325+00:00",
+      "enc_files": [
+        {
+          "key_id": "e6W9llu-PqtkeIdsVfib2Q",
+          "enc_path": "/app/storage/encfiles/7957134969/1798196651_refferal_py.enc",
+          "filename": "refferal.py",
+          "rel_path": "refferal.py"
+        }
+      ],
+      "env": {},
+      "status": "crashed",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-25T11:04:33.064081+00:00",
+      "last_error": "    await action_cb()\n  File \"/opt/venv/lib/python3.11/site-packages/telegram/ext/_application.py\", line 489, in initialize\n    await self.bot.initialize()\n  File \"/opt/venv/lib/python3.11/site-packages/telegram/ext/_extbot.py\", line 324, in initialize\n    await super().initialize()\n  File \"/opt/venv/lib/python3.11/site-packages/telegram/_bot.py\", line 868, in initialize\n    raise InvalidToken(f\"The token `{self._token}` was rejected by the server.\") from exc\ntelegram.error.InvalidToken: The token `8671273403:AAE3glIRIJuJNrw1xUTQ-aU1nNFjAkYe8es` was rejected by the server.",
+      "last_exit_code": 1,
+      "last_exit_at": "2026-12-25T11:04:37.545591+00:00"
     }
   },
   "payments": [
@@ -3097,6 +3149,12 @@
       "uid": 8816528707,
       "action": "approve_bot",
       "detail": "bot=4fba85cca1ff3ee6"
+    },
+    {
+      "ts": "2026-12-25T11:04:31.024611+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=a03c4cb167cf432d"
     }
   ],
   "credit_redeem_codes": {
@@ -3587,6 +3645,14 @@
       "filename": "Klaus_HOSTER.py",
       "verdict": "SAFE",
       "risk_score": 0,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T11:04:11.708513+00:00",
+      "uid": "7957134969",
+      "filename": "refferal.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
     }
   ],
