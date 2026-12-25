@@ -181,7 +181,7 @@
       "plan": "enterprise",
       "plan_expires": "2027-01-11T16:27:02.407623+00:00",
       "joined": "2026-12-22T13:10:57.908599+00:00",
-      "last_seen": "2026-12-25T07:38:46.251298+00:00",
+      "last_seen": "2026-12-25T10:12:14.732197+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 30.0,
@@ -244,7 +244,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 20,
-        "logins": 218
+        "logins": 223
       },
       "plan_started": "2026-12-22T16:27:02.407623+00:00",
       "last_expiry_warn": -1,
@@ -2308,30 +2308,6 @@
       "approval_status": "approved",
       "approval_reason": "",
       "last_started": "2026-12-25T07:28:32.712466+00:00",
-      "last_error": "",
-      "last_exit_code": null
-    },
-    "a2b3717318e2327b": {
-      "_id": "a2b3717318e2327b",
-      "owner": 8755911692,
-      "name": "auto-like-bot",
-      "dir": "/app/sandbox/8755911692_a2b3717318e2327b",
-      "created": "2026-12-25T07:38:46.832986+00:00",
-      "enc_files": [
-        {
-          "key_id": "SxGRrx16nfjwdi9j7msp0A",
-          "enc_path": "/app/storage/encfiles/8755911692/1798184327_auto-like-bot_py.enc",
-          "filename": "auto-like-bot.py",
-          "rel_path": "auto-like-bot.py"
-        }
-      ],
-      "env": {},
-      "status": "running",
-      "cron": {},
-      "gh_synced_at": 0,
-      "approval_status": "approved",
-      "approval_reason": "",
-      "last_started": "2026-12-25T07:39:15.255250+00:00",
       "last_error": "",
       "last_exit_code": null
     },
