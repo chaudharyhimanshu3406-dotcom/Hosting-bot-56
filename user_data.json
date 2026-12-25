@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-25T06:00:28.101466+00:00",
+      "last_seen": "2026-12-25T06:18:16.007914+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 255
+        "logins": 257
       }
     },
     "7712542533": {
@@ -181,7 +181,7 @@
       "plan": "enterprise",
       "plan_expires": "2027-01-11T16:27:02.407623+00:00",
       "joined": "2026-12-22T13:10:57.908599+00:00",
-      "last_seen": "2026-12-25T06:14:14.893341+00:00",
+      "last_seen": "2026-12-25T06:18:04.425893+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 30.0,
@@ -243,8 +243,8 @@
       "referrals": [],
       "stats": {
         "commands": 0,
-        "bots_uploaded": 15,
-        "logins": 185
+        "bots_uploaded": 17,
+        "logins": 191
       },
       "plan_started": "2026-12-22T16:27:02.407623+00:00",
       "last_expiry_warn": -1,
@@ -2313,6 +2313,54 @@
       "last_started": "2026-12-25T03:15:31.080076+00:00",
       "last_error": "",
       "last_exit_code": null
+    },
+    "d4e8204dd134dc2f": {
+      "_id": "d4e8204dd134dc2f",
+      "owner": 8755911692,
+      "name": "auto-like-bot",
+      "dir": "/app/sandbox/8755911692_d4e8204dd134dc2f",
+      "created": "2026-12-25T06:14:37.011443+00:00",
+      "enc_files": [
+        {
+          "key_id": "3s4pkWOtp7fREiL_l6Pw0Q",
+          "enc_path": "/app/storage/encfiles/8755911692/1798179277_auto-like-bot_py.enc",
+          "filename": "auto-like-bot.py",
+          "rel_path": "auto-like-bot.py"
+        }
+      ],
+      "env": {},
+      "status": "running",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-25T06:14:49.020745+00:00",
+      "last_error": "",
+      "last_exit_code": null
+    },
+    "0de8a8bbe96f7c92": {
+      "_id": "0de8a8bbe96f7c92",
+      "owner": 8755911692,
+      "name": "bot_fixed",
+      "dir": "/app/sandbox/8755911692_0de8a8bbe96f7c92",
+      "created": "2026-12-25T06:18:04.531845+00:00",
+      "enc_files": [
+        {
+          "key_id": "xP2sVdqlfEyXqm8vugEaFg",
+          "enc_path": "/app/storage/encfiles/8755911692/1798179485_bot_fixed_py.enc",
+          "filename": "bot_fixed.py",
+          "rel_path": "bot_fixed.py"
+        }
+      ],
+      "env": {},
+      "status": "running",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-25T06:18:18.605250+00:00",
+      "last_error": "",
+      "last_exit_code": null
     }
   },
   "payments": [
@@ -2990,6 +3038,24 @@
       "uid": 8816528707,
       "action": "approve_bot",
       "detail": "bot=a8d92bd25f11d47f"
+    },
+    {
+      "ts": "2026-12-25T06:14:20.315685+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=a8d92bd25f11d47f; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T06:14:46.023817+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=d4e8204dd134dc2f"
+    },
+    {
+      "ts": "2026-12-25T06:18:16.063398+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=0de8a8bbe96f7c92"
     }
   ],
   "credit_redeem_codes": {
@@ -3414,6 +3480,22 @@
       "ts": "2026-12-25T05:59:39.704295+00:00",
       "uid": "8755911692",
       "filename": "auto-like-bot-src-fixed.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T06:14:37.456855+00:00",
+      "uid": "8755911692",
+      "filename": "auto-like-bot.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T06:18:05.409832+00:00",
+      "uid": "8755911692",
+      "filename": "bot_fixed.py",
       "verdict": "SAFE",
       "risk_score": 25,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
