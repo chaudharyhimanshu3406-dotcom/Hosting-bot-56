@@ -5067,6 +5067,33 @@
         "bots_uploaded": 0,
         "logins": 1
       }
+    },
+    "7275943377": {
+      "_id": 7275943377,
+      "name": "꧁𓆩『𝑴𝒖𝒛𝒂𝒎𝒎𝒊𝒍 ❖『𝑪𝒐𝒅𝒆𝒓』𓆪꧂ 𝐃ᴍʀ",
+      "username": "immuzammil",
+      "plan": "free",
+      "plan_expires": "2027-01-01T15:28:04.140704+00:00",
+      "joined": "2026-12-25T15:28:04.140911+00:00",
+      "last_seen": "2026-12-25T15:28:04.140917+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
     }
   },
   "bots": {
