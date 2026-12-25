@@ -368,7 +368,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:11:39.210088+00:00",
-      "last_seen": "2026-12-25T10:28:51.676681+00:00",
+      "last_seen": "2026-12-25T14:40:38.939358+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 20.0,
@@ -398,7 +398,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 23
+        "logins": 27
       },
       "free_slot_reminded": false,
       "free_slot_expired": false
@@ -2267,7 +2267,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T14:20:31.071433+00:00",
       "joined": "2026-12-25T14:20:31.071465+00:00",
-      "last_seen": "2026-12-25T14:20:31.071468+00:00",
+      "last_seen": "2026-12-25T14:41:44.467425+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -2284,7 +2284,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 1
+        "logins": 11
       }
     },
     "8500646695": {
@@ -2312,6 +2312,87 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 2
+      }
+    },
+    "9262957046": {
+      "_id": 9262957046,
+      "name": "‌N‌‌‌‌‌",
+      "username": "Sggfghnhdij",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:41:50.583895+00:00",
+      "joined": "2026-12-25T14:41:50.583961+00:00",
+      "last_seen": "2026-12-25T14:41:50.583966+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9176657783": {
+      "_id": 9176657783,
+      "name": "‌‌Ali hossin",
+      "username": "Alihossin8Razaye",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:41:52.387361+00:00",
+      "joined": "2026-12-25T14:41:52.387397+00:00",
+      "last_seen": "2026-12-25T14:41:52.387406+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9083747413": {
+      "_id": 9083747413,
+      "name": "‌‌Space",
+      "username": "xti6p184",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:41:59.162708+00:00",
+      "joined": "2026-12-25T14:41:59.162749+00:00",
+      "last_seen": "2026-12-25T14:41:59.162752+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
       }
     }
   },
