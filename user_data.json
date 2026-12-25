@@ -2066,7 +2066,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-25T11:02:09.400920+00:00",
-      "last_seen": "2026-12-25T11:04:09.423321+00:00",
+      "last_seen": "2026-12-25T11:08:23.790385+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -2083,7 +2083,34 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 1,
-        "logins": 4
+        "logins": 11
+      }
+    },
+    "8828173740": {
+      "_id": 8828173740,
+      "name": "𝐌",
+      "username": "exotp12",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-25T11:08:35.509958+00:00",
+      "last_seen": "2026-12-25T11:10:27.414768+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 1,
+        "logins": 6
       }
     }
   },
@@ -2364,6 +2391,26 @@
       "last_error": "    await action_cb()\n  File \"/opt/venv/lib/python3.11/site-packages/telegram/ext/_application.py\", line 489, in initialize\n    await self.bot.initialize()\n  File \"/opt/venv/lib/python3.11/site-packages/telegram/ext/_extbot.py\", line 324, in initialize\n    await super().initialize()\n  File \"/opt/venv/lib/python3.11/site-packages/telegram/_bot.py\", line 868, in initialize\n    raise InvalidToken(f\"The token `{self._token}` was rejected by the server.\") from exc\ntelegram.error.InvalidToken: The token `8671273403:AAE3glIRIJuJNrw1xUTQ-aU1nNFjAkYe8es` was rejected by the server.",
       "last_exit_code": 1,
       "last_exit_at": "2026-12-25T11:04:37.545591+00:00"
+    },
+    "a519de3f8b908d3c": {
+      "_id": "a519de3f8b908d3c",
+      "owner": 8828173740,
+      "name": "bot",
+      "dir": "/app/sandbox/8828173740_a519de3f8b908d3c",
+      "created": "2026-12-25T11:10:27.549739+00:00",
+      "enc_files": [
+        {
+          "key_id": "21ZHRcTVG2hrMUc3fSGaWw",
+          "enc_path": "/app/storage/encfiles/8828173740/1798197028_bot_py.enc",
+          "filename": "bot.py",
+          "rel_path": "bot.py"
+        }
+      ],
+      "env": {},
+      "status": "pending_approval",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "pending"
     }
   },
   "payments": [
@@ -3651,6 +3698,14 @@
       "ts": "2026-12-25T11:04:11.708513+00:00",
       "uid": "7957134969",
       "filename": "refferal.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T11:10:27.890263+00:00",
+      "uid": "8828173740",
+      "filename": "bot.py",
       "verdict": "SAFE",
       "risk_score": 25,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
