@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-25T03:28:19.122774+00:00",
+      "last_seen": "2026-12-25T06:00:28.101466+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 254
+        "logins": 255
       }
     },
     "7712542533": {
@@ -181,7 +181,7 @@
       "plan": "enterprise",
       "plan_expires": "2027-01-11T16:27:02.407623+00:00",
       "joined": "2026-12-22T13:10:57.908599+00:00",
-      "last_seen": "2026-12-25T05:49:32.143328+00:00",
+      "last_seen": "2026-12-25T06:00:19.664485+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 30.0,
@@ -243,8 +243,8 @@
       "referrals": [],
       "stats": {
         "commands": 0,
-        "bots_uploaded": 14,
-        "logins": 175
+        "bots_uploaded": 15,
+        "logins": 180
       },
       "plan_started": "2026-12-22T16:27:02.407623+00:00",
       "last_expiry_warn": -1,
@@ -2313,6 +2313,30 @@
       "last_started": "2026-12-25T03:15:31.080076+00:00",
       "last_error": "",
       "last_exit_code": null
+    },
+    "a8d92bd25f11d47f": {
+      "_id": "a8d92bd25f11d47f",
+      "owner": 8755911692,
+      "name": "auto-like-bot-src-fixed",
+      "dir": "/app/sandbox/8755911692_a8d92bd25f11d47f",
+      "created": "2026-12-25T05:59:39.245394+00:00",
+      "enc_files": [
+        {
+          "key_id": "8j8ceKt6efSt3TlGi8j-Ow",
+          "enc_path": "/app/storage/encfiles/8755911692/1798178379_auto-like-bot-src-fixed_py.enc",
+          "filename": "auto-like-bot-src-fixed.py",
+          "rel_path": "auto-like-bot-src-fixed.py"
+        }
+      ],
+      "env": {},
+      "status": "running",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-25T06:00:31.611037+00:00",
+      "last_error": "",
+      "last_exit_code": null
     }
   },
   "payments": [
@@ -2984,6 +3008,12 @@
       "uid": 8755911692,
       "action": "bot_delete",
       "detail": "bot=8dc56232f2baf203; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T06:00:28.180102+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=a8d92bd25f11d47f"
     }
   ],
   "credit_redeem_codes": {
@@ -3400,6 +3430,14 @@
       "ts": "2026-12-25T03:13:17.488728+00:00",
       "uid": "6341103048",
       "filename": "bot.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T05:59:39.704295+00:00",
+      "uid": "8755911692",
+      "filename": "auto-like-bot-src-fixed.py",
       "verdict": "SAFE",
       "risk_score": 25,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
