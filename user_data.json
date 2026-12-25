@@ -7,7 +7,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T13:39:59.797555+00:00",
       "joined": "2026-12-25T13:39:59.797599+00:00",
-      "last_seen": "2026-12-25T13:52:58.675162+00:00",
+      "last_seen": "2026-12-25T13:53:11.193916+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -24,7 +24,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 25
+        "logins": 27
       }
     },
     "7678294644": {
@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T13:51:36.955882+00:00",
       "joined": "2026-12-25T13:51:36.955911+00:00",
-      "last_seen": "2026-12-25T13:52:01.859044+00:00",
+      "last_seen": "2026-12-25T13:54:05.896341+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 1,
-        "logins": 6
+        "logins": 15
       }
     }
   },
@@ -71,11 +71,14 @@
         }
       ],
       "env": {},
-      "status": "stopped",
+      "status": "running",
       "cron": {},
       "gh_synced_at": 0,
       "approval_status": "approved",
-      "approval_reason": ""
+      "approval_reason": "",
+      "last_started": "2026-12-25T13:53:06.753417+00:00",
+      "last_error": "",
+      "last_exit_code": null
     }
   },
   "payments": [],
