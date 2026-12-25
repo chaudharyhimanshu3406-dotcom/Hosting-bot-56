@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-25T03:15:41.260731+00:00",
+      "last_seen": "2026-12-25T03:26:55.087550+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 238
+        "logins": 249
       }
     },
     "7712542533": {
@@ -1180,13 +1180,13 @@
       "_id": 6932209742,
       "name": "𝗚𝗼𝗷𝗼 メ 𝗦𝗔𝗧𝗢𝗥𝗨 シ",
       "username": "princecoder1",
-      "plan": "free",
-      "plan_expires": null,
+      "plan": "enterprise",
+      "plan_expires": "2027-01-14T03:26:40.055602+00:00",
       "joined": "2026-12-22T16:54:36.495161+00:00",
-      "last_seen": "2026-12-22T16:54:48.690560+00:00",
+      "last_seen": "2026-12-25T03:26:56.999033+00:00",
       "banned": false,
       "ban_reason": "",
-      "wallet": 999.0,
+      "wallet": 399.0,
       "kyc": false,
       "verified": true,
       "verified_at": null,
@@ -1204,17 +1204,45 @@
           "balance": 999.0,
           "ref": "CREDIT6F7C63E2:6932209742",
           "note": "Redeem code CREDIT6F7C63E2"
+        },
+        {
+          "id": "ct00002",
+          "ts": "2026-12-25T03:26:40.055241+00:00",
+          "type": "debit",
+          "kind": "purchase",
+          "amount": 600.0,
+          "balance": 399.0,
+          "ref": "cp_6I3ZX1X8SR",
+          "note": "Plan Enterprise"
         }
       ],
       "coin_refs": [
-        "redeem_code:CREDIT6F7C63E2:6932209742"
+        "redeem_code:CREDIT6F7C63E2:6932209742",
+        "purchase:cp_6I3ZX1X8SR"
       ],
       "referrals": [],
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 6
-      }
+        "logins": 19
+      },
+      "plan_started": "2026-12-25T03:26:40.055602+00:00",
+      "last_expiry_warn": -1,
+      "expiry_reminded_for": null,
+      "purchase_history": [
+        {
+          "type": "plan_purchase_credits",
+          "ts": "2026-12-25T03:26:40.055724+00:00",
+          "plan": "enterprise",
+          "credits": 600.0,
+          "purchase_id": "cp_6I3ZX1X8SR",
+          "mode": "fresh",
+          "expires": "2027-01-14T03:26:40.055602+00:00"
+        }
+      ],
+      "plan_activation_ids": [
+        "cp_6I3ZX1X8SR"
+      ]
     },
     "8523918665": {
       "_id": 8523918665,
@@ -2241,28 +2269,6 @@
       "last_error": "",
       "last_exit_code": null
     },
-    "10abd409ecbc0ed1": {
-      "_id": "10abd409ecbc0ed1",
-      "owner": 8816528707,
-      "name": "AfzalOcintBot",
-      "dir": "/app/sandbox/8816528707_10abd409ecbc0ed1",
-      "created": "2026-12-24T15:01:51.596186+00:00",
-      "enc_files": [
-        {
-          "key_id": "Jdafc6383A2c7VJEZ5HHuA",
-          "enc_path": "/app/storage/encfiles/8816528707/1798124512_AfzalOcintBot_py.enc",
-          "filename": "AfzalOcintBot.py",
-          "rel_path": "AfzalOcintBot.py"
-        }
-      ],
-      "env": {},
-      "status": "running",
-      "cron": {},
-      "gh_synced_at": 0,
-      "last_started": "2026-12-24T15:44:02.092441+00:00",
-      "last_error": "",
-      "last_exit_code": null
-    },
     "152b26f924ee563d": {
       "_id": "152b26f924ee563d",
       "owner": 7471068877,
@@ -2957,6 +2963,12 @@
       "uid": 8816528707,
       "action": "approve_bot",
       "detail": "bot=7a43e7d9f6dd2d86"
+    },
+    {
+      "ts": "2026-12-25T03:26:40.081670+00:00",
+      "uid": 6932209742,
+      "action": "plan_purchase_credits",
+      "detail": "plan=enterprise credits=600.0 id=cp_6I3ZX1X8SR"
     }
   ],
   "credit_redeem_codes": {
