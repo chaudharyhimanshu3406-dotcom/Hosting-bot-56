@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-25T06:18:16.007914+00:00",
+      "last_seen": "2026-12-25T07:09:40.323540+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 257
+        "logins": 258
       }
     },
     "7712542533": {
@@ -181,7 +181,7 @@
       "plan": "enterprise",
       "plan_expires": "2027-01-11T16:27:02.407623+00:00",
       "joined": "2026-12-22T13:10:57.908599+00:00",
-      "last_seen": "2026-12-25T07:09:11.637862+00:00",
+      "last_seen": "2026-12-25T07:09:28.764760+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 30.0,
@@ -243,8 +243,8 @@
       "referrals": [],
       "stats": {
         "commands": 0,
-        "bots_uploaded": 17,
-        "logins": 204
+        "bots_uploaded": 18,
+        "logins": 205
       },
       "plan_started": "2026-12-22T16:27:02.407623+00:00",
       "last_expiry_warn": -1,
@@ -2272,6 +2272,41 @@
       "last_started": "2026-12-25T03:15:31.080076+00:00",
       "last_error": "",
       "last_exit_code": null
+    },
+    "9a2f0f7bc143b91d": {
+      "_id": "9a2f0f7bc143b91d",
+      "owner": 8755911692,
+      "name": "BOT",
+      "dir": "/app/sandbox/8755911692_9a2f0f7bc143b91d",
+      "created": "2026-12-25T07:09:29.147534+00:00",
+      "enc_files": [
+        {
+          "key_id": "maFCQfCmsNPPEDFUQ835sQ",
+          "enc_path": "/app/storage/encfiles/8755911692/1798182569_app_py.enc",
+          "filename": "app.py",
+          "rel_path": "app.py"
+        },
+        {
+          "key_id": "KaFtahpUVdfGefKc3YQPcA",
+          "enc_path": "/app/storage/encfiles/8755911692/1798182570_requirements_txt.enc",
+          "filename": "requirements.txt",
+          "rel_path": "requirements.txt"
+        }
+      ],
+      "env": {},
+      "status": "running",
+      "cron": {},
+      "security_scan": {
+        "verdict": "SUSPICIOUS",
+        "risk_score": 30,
+        "summary": "File type 'requirements.txt' allow nahi hai."
+      },
+      "gh_synced_at": 0,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-25T07:09:51.676430+00:00",
+      "last_error": "",
+      "last_exit_code": null
     }
   },
   "payments": [
@@ -2985,6 +3020,12 @@
       "uid": 8755911692,
       "action": "bot_delete",
       "detail": "bot=b7a6ea1ac9aca1c0; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T07:09:40.397819+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=9a2f0f7bc143b91d"
     }
   ],
   "credit_redeem_codes": {
@@ -3428,6 +3469,14 @@
       "verdict": "SAFE",
       "risk_score": 25,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T07:09:29.379568+00:00",
+      "uid": "8755911692",
+      "filename": "requirements.txt",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 30,
+      "summary": "File type 'requirements.txt' allow nahi hai."
     }
   ],
   "referral_claims": {},
