@@ -5,7 +5,7 @@
       "name": "—͟͞𝐌𝐫 𝐋stgp 𒈞",
       "username": "lstgp",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T12:51:55.419078+00:00",
       "last_seen": "2026-12-25T02:21:24.475024+00:00",
       "banned": false,
@@ -25,16 +25,18 @@
         "commands": 0,
         "bots_uploaded": 5,
         "logins": 82
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8816528707": {
       "_id": 8816528707,
       "name": "Himanshu_Developer",
       "username": "himanshu_Developer1",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-25T10:55:59.971380+00:00",
+      "last_seen": "2026-12-25T14:06:49.874729+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,15 +53,17 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 265
-      }
+        "logins": 283
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "7712542533": {
       "_id": 7712542533,
       "name": "Uzair",
       "username": "uzaircoder9090",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:10:10.638549+00:00",
       "last_seen": "2026-12-22T13:11:13.780843+00:00",
       "banned": false,
@@ -92,14 +96,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 18
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8162692393": {
       "_id": 8162692393,
       "name": "Tanveer",
       "username": "Tanveerm786",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:10:11.461197+00:00",
       "last_seen": "2026-12-23T06:44:22.504079+00:00",
       "banned": false,
@@ -132,14 +138,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 18
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8894581637": {
       "_id": 8894581637,
       "name": "𝓛𝓾𝓬𝓴𝔂",
       "username": "CODEXLUCKY",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:10:21.786347+00:00",
       "last_seen": "2026-12-22T13:11:18.009780+00:00",
       "banned": false,
@@ -172,7 +180,9 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 7
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8755911692": {
       "_id": 8755911692,
@@ -269,7 +279,7 @@
       "name": "𝐈𝐑𝐅𝐀𝐍 𝐀𝐍𝐒𝐀𝐑𝐈",
       "username": "",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:11:02.063527+00:00",
       "last_seen": "2026-12-22T13:11:31.196859+00:00",
       "banned": false,
@@ -289,14 +299,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 3
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "9271092037": {
       "_id": 9271092037,
       "name": "𝙿𝚁𝙾𝙵𝙴𝚂𝚂𝙾𝚁 ⸙",
       "username": "",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:11:20.208311+00:00",
       "last_seen": "2026-12-22T13:11:24.977790+00:00",
       "banned": false,
@@ -316,14 +328,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 3
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "7200378102": {
       "_id": 7200378102,
       "name": "𝐄𝐕𝐎𝐒 𝐗 𝐌𝐎𝐃𝐒",
       "username": "",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:11:37.372947+00:00",
       "last_seen": "2026-12-22T13:11:40.966239+00:00",
       "banned": false,
@@ -343,14 +357,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 2
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "7678294644": {
       "_id": 7678294644,
       "name": "~ `𝐃ꫝмιꫀꪀ",
       "username": "igavelovez",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:11:39.210088+00:00",
       "last_seen": "2026-12-25T10:28:51.676681+00:00",
       "banned": false,
@@ -383,14 +399,16 @@
         "commands": 0,
         "bots_uploaded": 2,
         "logins": 23
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "9060444906": {
       "_id": 9060444906,
       "name": "𝓐𝓻𝓾𝓷𝓿𝓪𝓻𝓶𝓪 ☠️",
       "username": "arunpapaji",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:11:46.211622+00:00",
       "last_seen": "2026-12-22T13:13:11.262829+00:00",
       "banned": false,
@@ -423,14 +441,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 21
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "6647864450": {
       "_id": 6647864450,
       "name": "Zexx⚜️",
       "username": "zexx9999",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:12:38.638876+00:00",
       "last_seen": "2026-12-22T13:12:38.638906+00:00",
       "banned": false,
@@ -450,14 +470,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 1
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8360502242": {
       "_id": 8360502242,
       "name": "VILLAIN",
       "username": "VILLAINxCODER",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:12:58.709085+00:00",
       "last_seen": "2026-12-23T07:40:33.547558+00:00",
       "banned": false,
@@ -490,14 +512,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 12
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8220633425": {
       "_id": 8220633425,
       "name": "bgmi",
       "username": "",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:13:51.312020+00:00",
       "last_seen": "2026-12-22T13:14:47.454742+00:00",
       "banned": false,
@@ -517,14 +541,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 3
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "7759745190": {
       "_id": 7759745190,
       "name": "𝐌𝐄𝐑𝐀𝐙 𝐘𝐓 </> 【🇮🇹】",
       "username": "MERAZ_OWNER",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:17:36.021011+00:00",
       "last_seen": "2026-12-22T13:17:36.021031+00:00",
       "banned": false,
@@ -544,14 +570,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 1
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8990955935": {
       "_id": 8990955935,
       "name": "Amit",
       "username": "Amitfft",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:20:17.811661+00:00",
       "last_seen": "2026-12-22T13:20:26.241005+00:00",
       "banned": false,
@@ -584,14 +612,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 3
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "5092430349": {
       "_id": 5092430349,
       "name": "Yash",
       "username": "Yash_pnelffff",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:20:51.481083+00:00",
       "last_seen": "2026-12-22T13:20:51.481130+00:00",
       "banned": false,
@@ -611,14 +641,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 1
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "6176154481": {
       "_id": 6176154481,
       "name": "𝙊𝙩𝙝𝙢𝙖𝙣𝙚𝙚 🐺",
       "username": "otman_2",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:21:33.489979+00:00",
       "last_seen": "2026-12-22T13:23:21.371460+00:00",
       "banned": false,
@@ -638,14 +670,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 14
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8181720032": {
       "_id": 8181720032,
       "name": "Sumit",
       "username": "sumit_kumar251",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:23:10.053246+00:00",
       "last_seen": "2026-12-22T13:25:13.127283+00:00",
       "banned": false,
@@ -678,14 +712,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 18
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8716831311": {
       "_id": 8716831311,
       "name": "Ansh",
       "username": "",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:24:24.902545+00:00",
       "last_seen": "2026-12-22T13:26:37.892871+00:00",
       "banned": false,
@@ -718,14 +754,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 19
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8339430916": {
       "_id": 8339430916,
       "name": "Krishna",
       "username": "",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:26:00.520991+00:00",
       "last_seen": "2026-12-22T13:26:00.521013+00:00",
       "banned": false,
@@ -745,14 +783,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 1
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8757343374": {
       "_id": 8757343374,
       "name": "Azhar",
       "username": "",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:33:57.118413+00:00",
       "last_seen": "2026-12-22T13:36:21.955958+00:00",
       "banned": false,
@@ -772,14 +812,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 3
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8616717312": {
       "_id": 8616717312,
       "name": "Kartik Gupta",
       "username": "Deepak102030j",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:40:25.132375+00:00",
       "last_seen": "2026-12-22T13:41:14.329223+00:00",
       "banned": false,
@@ -812,14 +854,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 10
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "7777242287": {
       "_id": 7777242287,
       "name": "farhan",
       "username": "Mdfarhan_55",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:50:09.469474+00:00",
       "last_seen": "2026-12-23T08:10:32.073307+00:00",
       "banned": false,
@@ -852,14 +896,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 17
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "7134049299": {
       "_id": 7134049299,
       "name": "ABHASH[🇮🇳]",
       "username": "Abhasff",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:53:38.713179+00:00",
       "last_seen": "2026-12-22T13:54:21.330765+00:00",
       "banned": false,
@@ -879,14 +925,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 7
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "6530679448": {
       "_id": 6530679448,
       "name": "unknown",
       "username": "VIPDEVS",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T14:01:27.366951+00:00",
       "last_seen": "2026-12-23T07:36:08.876314+00:00",
       "banned": false,
@@ -906,14 +954,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 13
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8285357142": {
       "_id": 8285357142,
       "name": "pvt",
       "username": "",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T14:13:15.468157+00:00",
       "last_seen": "2026-12-22T14:13:39.663555+00:00",
       "banned": false,
@@ -933,14 +983,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 5
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "7598931348": {
       "_id": 7598931348,
       "name": "Ꮶɪʟʟᴇʀ ꕶʜᴀʀᴍᴀ (ꕶɪʟᴇɴᴛ)",
       "username": "SIL3NT_KILLER",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T14:15:17.418272+00:00",
       "last_seen": "2026-12-22T14:18:18.632113+00:00",
       "banned": false,
@@ -973,14 +1025,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 21
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "9113989281": {
       "_id": 9113989281,
       "name": "тιтαη",
       "username": "G0zog",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T14:56:13.678234+00:00",
       "last_seen": "2026-12-22T14:56:13.678409+00:00",
       "banned": false,
@@ -1000,14 +1054,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 1
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "6116640154": {
       "_id": 6116640154,
       "name": "Prince",
       "username": "Prince_0xo",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T14:58:07.390257+00:00",
       "last_seen": "2026-12-25T07:54:01.943369+00:00",
       "banned": false,
@@ -1040,14 +1096,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 8
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8157796187": {
       "_id": 8157796187,
       "name": "𒅒⃝ㅤᎠʙꜱ ʜᴇʀᴇㅤᜰ",
       "username": "dev_boy_sam",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T15:48:01.932153+00:00",
       "last_seen": "2026-12-22T15:49:21.202602+00:00",
       "banned": false,
@@ -1080,14 +1138,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 13
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "6899171322": {
       "_id": 6899171322,
       "name": "Admin",
       "username": "MetaEsportsofficial",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T15:56:10.419723+00:00",
       "last_seen": "2026-12-22T15:56:10.419828+00:00",
       "banned": false,
@@ -1107,14 +1167,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 1
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8903528805": {
       "_id": 8903528805,
       "name": "CODEX",
       "username": "Plokywh",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T16:34:48.650725+00:00",
       "last_seen": "2026-12-22T16:35:28.087037+00:00",
       "banned": false,
@@ -1134,14 +1196,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 8
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8771273114": {
       "_id": 8771273114,
       "name": "LOVE",
       "username": "kazutoraNexx",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T16:51:59.406337+00:00",
       "last_seen": "2026-12-24T15:35:06.220491+00:00",
       "banned": false,
@@ -1174,7 +1238,9 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 10
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "6932209742": {
       "_id": 6932209742,
@@ -1270,7 +1336,7 @@
       "name": "Shivam",
       "username": "",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T16:57:57.286905+00:00",
       "last_seen": "2026-12-22T16:59:00.662091+00:00",
       "banned": false,
@@ -1303,14 +1369,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 11
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "9092149086": {
       "_id": 9092149086,
       "name": "RIYAN ROY",
       "username": "",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T17:03:32.410884+00:00",
       "last_seen": "2026-12-22T17:03:32.410908+00:00",
       "banned": false,
@@ -1330,14 +1398,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 1
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8665008403": {
       "_id": 8665008403,
       "name": "@Nasim_Owner",
       "username": "Nasim_Owner",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T18:29:58.394151+00:00",
       "last_seen": "2026-12-24T05:45:28.475474+00:00",
       "banned": false,
@@ -1357,14 +1427,16 @@
         "commands": 0,
         "bots_uploaded": 3,
         "logins": 102
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8660068736": {
       "_id": 8660068736,
       "name": "𝗥𝐈𝗠𝐔𝗥𝐔 ꪶ",
       "username": "",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T20:27:44.046955+00:00",
       "last_seen": "2026-12-23T07:34:11.264391+00:00",
       "banned": false,
@@ -1384,14 +1456,16 @@
         "commands": 0,
         "bots_uploaded": 1,
         "logins": 18
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "9166611247": {
       "_id": 9166611247,
       "name": "𝐀𝐗𝐀",
       "username": "",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T20:50:24.816790+00:00",
       "last_seen": "2026-12-22T20:50:50.277712+00:00",
       "banned": false,
@@ -1411,14 +1485,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 4
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "5788268046": {
       "_id": 5788268046,
       "name": "BD",
       "username": "bdmafia122",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-23T03:58:36.590643+00:00",
       "last_seen": "2026-12-23T04:05:18.965932+00:00",
       "banned": false,
@@ -1438,14 +1514,16 @@
         "commands": 0,
         "bots_uploaded": 1,
         "logins": 3
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "9020527130": {
       "_id": 9020527130,
       "name": "Nahid",
       "username": "",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-23T05:30:37.139837+00:00",
       "last_seen": "2026-12-23T05:31:53.101414+00:00",
       "banned": false,
@@ -1478,14 +1556,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 12
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "5803368798": {
       "_id": 5803368798,
       "name": "BT Music",
       "username": "bt_music_official",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-23T06:06:44.990601+00:00",
       "last_seen": "2026-12-23T06:06:58.992045+00:00",
       "banned": false,
@@ -1505,14 +1585,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 3
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "720231231": {
       "_id": 720231231,
       "name": "johny",
       "username": "johnykv999",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-23T06:26:02.817583+00:00",
       "last_seen": "2026-12-23T16:48:26.844993+00:00",
       "banned": false,
@@ -1545,14 +1627,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 17
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "7524448410": {
       "_id": 7524448410,
       "name": "Rajiv",
       "username": "Khan12_bhai123",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-23T06:26:35.379975+00:00",
       "last_seen": "2026-12-23T06:27:24.817643+00:00",
       "banned": false,
@@ -1585,14 +1669,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 13
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "9056011052": {
       "_id": 9056011052,
       "name": "I 🫂",
       "username": "keshav_v1",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-23T06:57:12.834019+00:00",
       "last_seen": "2026-12-23T06:57:12.834184+00:00",
       "banned": false,
@@ -1612,14 +1698,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 1
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "9020023044": {
       "_id": 9020023044,
       "name": "Dhiru",
       "username": "",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-23T07:14:08.516793+00:00",
       "last_seen": "2026-12-23T07:14:08.516817+00:00",
       "banned": false,
@@ -1639,14 +1727,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 1
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "7113329580": {
       "_id": 7113329580,
       "name": "FREE FIRE VIP LIKE",
       "username": "EVOLEGENDLIVE",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-23T08:23:12.596943+00:00",
       "last_seen": "2026-12-23T08:23:12.596967+00:00",
       "banned": false,
@@ -1666,14 +1756,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 1
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "6341103048": {
       "_id": 6341103048,
       "name": "£Apex warriors£",
       "username": "Aplove0001",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-23T08:39:34.007679+00:00",
       "last_seen": "2026-12-25T08:58:52.156297+00:00",
       "banned": false,
@@ -1693,14 +1785,16 @@
         "commands": 0,
         "bots_uploaded": 2,
         "logins": 32
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "9252094720": {
       "_id": 9252094720,
       "name": "Ashabul",
       "username": "",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-23T09:12:40.885187+00:00",
       "last_seen": "2026-12-23T09:14:04.718377+00:00",
       "banned": false,
@@ -1720,14 +1814,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 4
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8411301641": {
       "_id": 8411301641,
       "name": "Aryan",
       "username": "Aryandhillon00",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-23T12:12:14.188303+00:00",
       "last_seen": "2026-12-23T12:12:26.676324+00:00",
       "banned": false,
@@ -1747,14 +1843,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 4
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "7232557999": {
       "_id": 7232557999,
       "name": "Kuldeep",
       "username": "Guri0012",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-23T15:34:12.336605+00:00",
       "last_seen": "2026-12-23T15:34:12.336627+00:00",
       "banned": false,
@@ -1774,14 +1872,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 1
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "9202371756": {
       "_id": 9202371756,
       "name": "Sachin",
       "username": "sk_broth",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-23T21:18:18.908827+00:00",
       "last_seen": "2026-12-23T21:18:18.908853+00:00",
       "banned": false,
@@ -1801,14 +1901,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 1
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "9225258307": {
       "_id": 9225258307,
       "name": "Harsh",
       "username": "toxicxjaat",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-24T07:27:22.070691+00:00",
       "last_seen": "2026-12-24T07:27:22.070715+00:00",
       "banned": false,
@@ -1828,14 +1930,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 1
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8954262372": {
       "_id": 8954262372,
       "name": "𝗩𝗼𝘅𝘇𝘂 𝗥𝗲𝘅",
       "username": "Voxzu_rex",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-24T07:45:53.207304+00:00",
       "last_seen": "2026-12-24T07:45:53.207346+00:00",
       "banned": false,
@@ -1855,14 +1959,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 1
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8403143291": {
       "_id": 8403143291,
       "name": "Mooñ",
       "username": "",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-24T08:18:58.901333+00:00",
       "last_seen": "2026-12-24T08:19:31.248157+00:00",
       "banned": false,
@@ -1882,14 +1988,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 2
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "9255492819": {
       "_id": 9255492819,
       "name": "乂 AYAAN CODER 乂",
       "username": "",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-24T09:01:50.064570+00:00",
       "last_seen": "2026-12-24T09:01:50.064595+00:00",
       "banned": false,
@@ -1909,14 +2017,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 1
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8418284588": {
       "_id": 8418284588,
       "name": "LUCI_ERAA",
       "username": "Luci_7",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-24T10:57:12.343241+00:00",
       "last_seen": "2026-12-24T10:59:13.168511+00:00",
       "banned": false,
@@ -1936,14 +2046,16 @@
         "commands": 0,
         "bots_uploaded": 2,
         "logins": 12
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8709893303": {
       "_id": 8709893303,
       "name": "𝘼𝙃𝙈𝙀𝘿 ᥊ ᴅᴇᴠ",
       "username": "ahmadxdev1",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-24T22:53:04.023267+00:00",
       "last_seen": "2026-12-24T23:00:24.441887+00:00",
       "banned": false,
@@ -1976,14 +2088,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 30
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "6696768102": {
       "_id": 6696768102,
       "name": "Nuvex mg",
       "username": "Nuvexmg",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-25T01:10:52.298552+00:00",
       "last_seen": "2026-12-25T01:11:11.192721+00:00",
       "banned": false,
@@ -2003,14 +2117,16 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 4
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "7471068877": {
       "_id": 7471068877,
       "name": "×͜× Ɱrr Aᴍɪᴛ",
       "username": "Amitkum9404",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-25T02:26:13.740830+00:00",
       "last_seen": "2026-12-25T02:30:21.015244+00:00",
       "banned": false,
@@ -2030,14 +2146,16 @@
         "commands": 0,
         "bots_uploaded": 1,
         "logins": 3
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     },
     "8692811690": {
       "_id": 8692811690,
       "name": "ℙℝ𝕆𝕄𝕆 𝕂𝕀ℕ𝔾... ❤️",
       "username": "DANISH_X_AURA",
       "plan": "free",
-      "plan_expires": null,
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-25T07:56:21.891196+00:00",
       "last_seen": "2026-12-25T07:56:48.035146+00:00",
       "banned": false,
@@ -2057,7 +2175,9 @@
         "commands": 0,
         "bots_uploaded": 0,
         "logins": 3
-      }
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
     }
   },
   "bots": {
@@ -3097,6 +3217,12 @@
       "uid": 8816528707,
       "action": "approve_bot",
       "detail": "bot=4fba85cca1ff3ee6"
+    },
+    {
+      "ts": "2026-12-25T14:03:53.028824+00:00",
+      "uid": 8816528707,
+      "action": "owner_backup_sent",
+      "detail": "size=4631368 file=himanshu_bothost_complete_backup_20261225_140351.zip"
     }
   ],
   "credit_redeem_codes": {
@@ -3592,5 +3718,9 @@
   ],
   "referral_claims": {},
   "trial_used_ids": [],
-  "_schema_version": 2
+  "_schema_version": 2,
+  "meta": {
+    "free_slot_expiry_v1_initialized": true,
+    "free_slot_expiry_v1_initialized_at": "2026-12-25T14:03:51.816618+00:00"
+  }
 }
