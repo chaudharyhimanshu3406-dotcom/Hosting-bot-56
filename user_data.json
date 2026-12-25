@@ -2031,6 +2031,33 @@
         "bots_uploaded": 1,
         "logins": 3
       }
+    },
+    "8692811690": {
+      "_id": 8692811690,
+      "name": "ℙℝ𝕆𝕄𝕆 𝕂𝕀ℕ𝔾... ❤️",
+      "username": "DANISH_X_AURA",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-25T07:56:21.891196+00:00",
+      "last_seen": "2026-12-25T07:56:48.035146+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 3
+      }
     }
   },
   "bots": {
