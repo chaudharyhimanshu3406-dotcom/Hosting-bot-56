@@ -7,7 +7,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T13:39:59.797555+00:00",
       "joined": "2026-12-25T13:39:59.797599+00:00",
-      "last_seen": "2026-12-25T13:42:51.121271+00:00",
+      "last_seen": "2026-12-25T13:43:58.846639+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -24,7 +24,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 17
+        "logins": 24
       }
     }
   },
@@ -37,6 +37,18 @@
       "uid": 8816528707,
       "action": "owner_backup_sent",
       "detail": "size=4618563 file=himanshu_bothost_complete_backup_20261225_133855.zip"
+    },
+    {
+      "ts": "2026-12-25T13:42:59.901615+00:00",
+      "uid": 8816528707,
+      "action": "gh_auto_toggle",
+      "detail": "now=off"
+    },
+    {
+      "ts": "2026-12-25T13:43:04.001020+00:00",
+      "uid": 8816528707,
+      "action": "gh_auto_toggle",
+      "detail": "now=on"
     }
   ],
   "credit_redeem_codes": {},
