@@ -352,7 +352,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T13:11:39.210088+00:00",
-      "last_seen": "2026-12-25T10:28:22.347883+00:00",
+      "last_seen": "2026-12-25T10:28:51.676681+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 20.0,
@@ -381,8 +381,8 @@
       "referrals": [],
       "stats": {
         "commands": 0,
-        "bots_uploaded": 1,
-        "logins": 22
+        "bots_uploaded": 2,
+        "logins": 23
       }
     },
     "9060444906": {
@@ -2288,6 +2288,26 @@
       "last_started": "2026-12-25T10:12:58.340781+00:00",
       "last_error": "",
       "last_exit_code": null
+    },
+    "4fba85cca1ff3ee6": {
+      "_id": "4fba85cca1ff3ee6",
+      "owner": 7678294644,
+      "name": "Klaus_HOSTER",
+      "dir": "/app/sandbox/7678294644_4fba85cca1ff3ee6",
+      "created": "2026-12-25T10:28:52.273173+00:00",
+      "enc_files": [
+        {
+          "key_id": "aFtfgsEbRFdlLjvXlCAgcA",
+          "enc_path": "/app/storage/encfiles/7678294644/1798194533_Klaus_HOSTER_py.enc",
+          "filename": "Klaus_HOSTER.py",
+          "rel_path": "Klaus_HOSTER.py"
+        }
+      ],
+      "env": {},
+      "status": "pending_approval",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "pending"
     }
   },
   "payments": [
@@ -3061,6 +3081,12 @@
       "uid": 8816528707,
       "action": "approve_bot",
       "detail": "bot=e4c8f69edcf26ec5"
+    },
+    {
+      "ts": "2026-12-25T10:28:29.524074+00:00",
+      "uid": 7678294644,
+      "action": "bot_delete",
+      "detail": "bot=95c2635fb341f2c8; stop_ok=True"
     }
   ],
   "credit_redeem_codes": {
@@ -3543,6 +3569,14 @@
       "filename": "bot_ff.py",
       "verdict": "SAFE",
       "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T10:28:52.930831+00:00",
+      "uid": "7678294644",
+      "filename": "Klaus_HOSTER.py",
+      "verdict": "SAFE",
+      "risk_score": 0,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
     }
   ],
