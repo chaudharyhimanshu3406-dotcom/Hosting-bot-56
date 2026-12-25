@@ -481,7 +481,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:12:58.709085+00:00",
-      "last_seen": "2026-12-23T07:40:33.547558+00:00",
+      "last_seen": "2026-12-25T14:55:15.011559+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 20.0,
@@ -511,7 +511,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 12
+        "logins": 14
       },
       "free_slot_reminded": false,
       "free_slot_expired": false
@@ -2294,7 +2294,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T14:36:08.079407+00:00",
       "joined": "2026-12-25T14:36:08.079439+00:00",
-      "last_seen": "2026-12-25T14:51:09.448508+00:00",
+      "last_seen": "2026-12-25T14:53:31.812169+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -2311,7 +2311,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 1,
-        "logins": 6
+        "logins": 7
       }
     },
     "9262957046": {
@@ -5337,7 +5337,7 @@
         }
       ],
       "env": {},
-      "status": "running",
+      "status": "stopped",
       "cron": {},
       "security_scan": {
         "verdict": "SUSPICIOUS",
@@ -5348,8 +5348,9 @@
       "approval_status": "approved",
       "approval_reason": "",
       "last_started": "2026-12-25T14:50:37.000910+00:00",
-      "last_error": "",
-      "last_exit_code": null
+      "last_error": "2026-12-25 14:53:19,405 INFO HTTP Request: POST https://api.telegram.org/bot9244392335:AAGYR0gLdGgP-ig7OpOb2_ytysB193Xrzp0/sendMessage \"HTTP/1.1 200 OK\"\n2026-12-25 14:53:19,414 INFO HTTP Request: POST https://api.telegram.org/bot9244392335:AAGYR0gLdGgP-ig7OpOb2_ytysB193Xrzp0/getUpdates \"HTTP/1.1 200 OK\"\n2026-12-25 14:53:19,614 INFO HTTP Request: POST https://api.telegram.org/bot9244392335:AAGYR0gLdGgP-ig7OpOb2_ytysB193Xrzp0/sendMessage \"HTTP/1.1 429 Too Many Requests\"\n2026-12-25 14:53:19,619 ERROR Send text error: Flood control exceeded. Retry in 40 seconds\n2026-12-25 14:53:20,038 INFO HTTP Request: POST https://api.telegram.org/bot9244392335:AAGYR0gLdGgP-ig7OpOb2_ytysB193Xrzp0/sendDocument \"HTTP/1.1 429 Too Many Requests\"\n2026-12-25 14:53:22,885 INFO HTTP Request: POST https://api.telegram.org/bot9244392335:AAGYR0gLdGgP-ig7OpOb2_ytysB193Xrzp0/getUpdates \"HTTP/1.1 200 OK\"\n2026-12-25 14:53:32,498 INFO HTTP Request: POST https://api.telegram.org/bot9244392335:AAGYR0gLdGgP-ig7OpOb2_ytysB193Xrzp0/getUpdates \"HTTP/1.1 200 OK\"\n2026-12-25 14:53:32,499 INFO Application is stopping. This might take a moment.",
+      "last_exit_code": -9,
+      "last_exit_at": "2026-12-25T14:53:35.485206+00:00"
     }
   },
   "payments": [
