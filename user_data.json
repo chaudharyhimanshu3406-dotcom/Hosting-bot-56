@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-25T13:27:17.768978+00:00",
+      "last_seen": "2026-12-25T10:55:59.971380+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 284
+        "logins": 265
       }
     },
     "7712542533": {
@@ -181,7 +181,7 @@
       "plan": "enterprise",
       "plan_expires": "2027-01-11T16:27:02.407623+00:00",
       "joined": "2026-12-22T13:10:57.908599+00:00",
-      "last_seen": "2026-12-25T12:11:57.860113+00:00",
+      "last_seen": "2026-12-25T10:12:48.578692+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 30.0,
@@ -244,7 +244,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 21,
-        "logins": 229
+        "logins": 228
       },
       "plan_started": "2026-12-22T16:27:02.407623+00:00",
       "last_expiry_warn": -1,
@@ -352,7 +352,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T13:11:39.210088+00:00",
-      "last_seen": "2026-12-25T11:48:19.357054+00:00",
+      "last_seen": "2026-12-25T10:28:51.676681+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 20.0,
@@ -382,7 +382,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 27
+        "logins": 23
       }
     },
     "9060444906": {
@@ -1675,7 +1675,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-23T08:39:34.007679+00:00",
-      "last_seen": "2026-12-25T11:46:26.497233+00:00",
+      "last_seen": "2026-12-25T08:58:52.156297+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -1692,7 +1692,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 34
+        "logins": 32
       }
     },
     "9252094720": {
@@ -2058,87 +2058,6 @@
         "bots_uploaded": 0,
         "logins": 3
       }
-    },
-    "7957134969": {
-      "_id": 7957134969,
-      "name": "𝐙𝐘𝐍𝐄𝐗 𝐓𝐑𝐀𝐃𝐄𝐑",
-      "username": "ZynexTrader",
-      "plan": "free",
-      "plan_expires": null,
-      "joined": "2026-12-25T11:02:09.400920+00:00",
-      "last_seen": "2026-12-25T11:08:23.790385+00:00",
-      "banned": false,
-      "ban_reason": "",
-      "wallet": 0,
-      "kyc": false,
-      "verified": true,
-      "verified_at": null,
-      "ref_by": null,
-      "ref_count": 0,
-      "ref_credit": 0,
-      "bot_slots_bonus": 0,
-      "coin_history": [],
-      "coin_refs": [],
-      "referrals": [],
-      "stats": {
-        "commands": 0,
-        "bots_uploaded": 1,
-        "logins": 11
-      }
-    },
-    "8828173740": {
-      "_id": 8828173740,
-      "name": "𝐌",
-      "username": "exotp12",
-      "plan": "free",
-      "plan_expires": null,
-      "joined": "2026-12-25T11:08:35.509958+00:00",
-      "last_seen": "2026-12-25T11:10:27.414768+00:00",
-      "banned": false,
-      "ban_reason": "",
-      "wallet": 0,
-      "kyc": false,
-      "verified": true,
-      "verified_at": null,
-      "ref_by": null,
-      "ref_count": 0,
-      "ref_credit": 0,
-      "bot_slots_bonus": 0,
-      "coin_history": [],
-      "coin_refs": [],
-      "referrals": [],
-      "stats": {
-        "commands": 0,
-        "bots_uploaded": 1,
-        "logins": 6
-      }
-    },
-    "8749590472": {
-      "_id": 8749590472,
-      "name": "<𝗠𝗥 𝗨𝗡𝗞𝗡𝗢𝗪𝗡/>",
-      "username": "UnknownMudassir",
-      "plan": "free",
-      "plan_expires": null,
-      "joined": "2026-12-25T12:41:39.760974+00:00",
-      "last_seen": "2026-12-25T12:47:20.032611+00:00",
-      "banned": false,
-      "ban_reason": "",
-      "wallet": 0,
-      "kyc": false,
-      "verified": true,
-      "verified_at": null,
-      "ref_by": null,
-      "ref_count": 0,
-      "ref_credit": 0,
-      "bot_slots_bonus": 0,
-      "coin_history": [],
-      "coin_refs": [],
-      "referrals": [],
-      "stats": {
-        "commands": 0,
-        "bots_uploaded": 2,
-        "logins": 16
-      }
     }
   },
   "bots": {
@@ -2223,7 +2142,7 @@
       "gh_synced_at": 1798120363,
       "approval_status": "approved",
       "approval_reason": "",
-      "last_started": "2026-12-25T13:26:55.075912+00:00",
+      "last_started": "2026-12-24T15:43:58.173605+00:00",
       "last_error": "",
       "last_exit_code": null,
       "last_exit_at": "2026-12-23T08:55:54.844065+00:00"
@@ -2318,7 +2237,7 @@
       "gh_synced_at": 0,
       "approval_status": "approved",
       "approval_reason": "",
-      "last_started": "2026-12-25T13:26:55.756188+00:00",
+      "last_started": "2026-12-25T02:33:44.913850+00:00",
       "last_error": "",
       "last_exit_code": null
     },
@@ -2342,7 +2261,7 @@
       "gh_synced_at": 0,
       "approval_status": "approved",
       "approval_reason": "",
-      "last_started": "2026-12-25T13:26:56.114206+00:00",
+      "last_started": "2026-12-25T09:02:50.631828+00:00",
       "last_error": "",
       "last_exit_code": null
     },
@@ -2366,7 +2285,7 @@
       "gh_synced_at": 0,
       "approval_status": "approved",
       "approval_reason": "",
-      "last_started": "2026-12-25T13:26:56.468596+00:00",
+      "last_started": "2026-12-25T10:12:58.340781+00:00",
       "last_error": "",
       "last_exit_code": null
     },
@@ -2390,80 +2309,7 @@
       "gh_synced_at": 0,
       "approval_status": "approved",
       "approval_reason": "",
-      "last_started": "2026-12-25T13:26:57.137391+00:00",
-      "last_error": "",
-      "last_exit_code": null
-    },
-    "a03c4cb167cf432d": {
-      "_id": "a03c4cb167cf432d",
-      "owner": 7957134969,
-      "name": "refferal",
-      "dir": "/app/sandbox/7957134969_a03c4cb167cf432d",
-      "created": "2026-12-25T11:04:10.977325+00:00",
-      "enc_files": [
-        {
-          "key_id": "e6W9llu-PqtkeIdsVfib2Q",
-          "enc_path": "/app/storage/encfiles/7957134969/1798196651_refferal_py.enc",
-          "filename": "refferal.py",
-          "rel_path": "refferal.py"
-        }
-      ],
-      "env": {},
-      "status": "crashed",
-      "cron": {},
-      "gh_synced_at": 0,
-      "approval_status": "approved",
-      "approval_reason": "",
-      "last_started": "2026-12-25T11:04:33.064081+00:00",
-      "last_error": "    await action_cb()\n  File \"/opt/venv/lib/python3.11/site-packages/telegram/ext/_application.py\", line 489, in initialize\n    await self.bot.initialize()\n  File \"/opt/venv/lib/python3.11/site-packages/telegram/ext/_extbot.py\", line 324, in initialize\n    await super().initialize()\n  File \"/opt/venv/lib/python3.11/site-packages/telegram/_bot.py\", line 868, in initialize\n    raise InvalidToken(f\"The token `{self._token}` was rejected by the server.\") from exc\ntelegram.error.InvalidToken: The token `8671273403:AAE3glIRIJuJNrw1xUTQ-aU1nNFjAkYe8es` was rejected by the server.",
-      "last_exit_code": 1,
-      "last_exit_at": "2026-12-25T11:04:37.545591+00:00"
-    },
-    "a519de3f8b908d3c": {
-      "_id": "a519de3f8b908d3c",
-      "owner": 8828173740,
-      "name": "bot",
-      "dir": "/app/sandbox/8828173740_a519de3f8b908d3c",
-      "created": "2026-12-25T11:10:27.549739+00:00",
-      "enc_files": [
-        {
-          "key_id": "21ZHRcTVG2hrMUc3fSGaWw",
-          "enc_path": "/app/storage/encfiles/8828173740/1798197028_bot_py.enc",
-          "filename": "bot.py",
-          "rel_path": "bot.py"
-        }
-      ],
-      "env": {},
-      "status": "running",
-      "cron": {},
-      "gh_synced_at": 0,
-      "approval_status": "approved",
-      "approval_reason": "",
-      "last_started": "2026-12-25T13:26:57.475614+00:00",
-      "last_error": "",
-      "last_exit_code": null
-    },
-    "7283d07e08690e5f": {
-      "_id": "7283d07e08690e5f",
-      "owner": 8749590472,
-      "name": "4_5956292454620600994",
-      "dir": "/app/sandbox/8749590472_7283d07e08690e5f",
-      "created": "2026-12-25T12:47:20.094915+00:00",
-      "enc_files": [
-        {
-          "key_id": "otjmL3L0mgKaTTjrfq9HcA",
-          "enc_path": "/app/storage/encfiles/8749590472/1798202840_4_5956292454620600994_py.enc",
-          "filename": "4_5956292454620600994.py",
-          "rel_path": "4_5956292454620600994.py"
-        }
-      ],
-      "env": {},
-      "status": "running",
-      "cron": {},
-      "gh_synced_at": 0,
-      "approval_status": "approved",
-      "approval_reason": "",
-      "last_started": "2026-12-25T13:26:57.859555+00:00",
+      "last_started": "2026-12-25T10:55:59.797030+00:00",
       "last_error": "",
       "last_exit_code": null
     }
@@ -3251,42 +3097,6 @@
       "uid": 8816528707,
       "action": "approve_bot",
       "detail": "bot=4fba85cca1ff3ee6"
-    },
-    {
-      "ts": "2026-12-25T11:04:31.024611+00:00",
-      "uid": 8816528707,
-      "action": "approve_bot",
-      "detail": "bot=a03c4cb167cf432d"
-    },
-    {
-      "ts": "2026-12-25T11:27:46.277709+00:00",
-      "uid": 8816528707,
-      "action": "approve_bot",
-      "detail": "bot=a519de3f8b908d3c"
-    },
-    {
-      "ts": "2026-12-25T12:43:03.687865+00:00",
-      "uid": 8816528707,
-      "action": "approve_bot",
-      "detail": "bot=d3ac7fc38861bf6f"
-    },
-    {
-      "ts": "2026-12-25T12:47:12.382145+00:00",
-      "uid": 8749590472,
-      "action": "bot_delete",
-      "detail": "bot=d3ac7fc38861bf6f; stop_ok=True"
-    },
-    {
-      "ts": "2026-12-25T12:48:29.316042+00:00",
-      "uid": 8816528707,
-      "action": "approve_bot",
-      "detail": "bot=7283d07e08690e5f"
-    },
-    {
-      "ts": "2026-12-25T12:52:59.149278+00:00",
-      "uid": 8816528707,
-      "action": "owner_backup_sent",
-      "detail": "size=10495572 file=himanshu_bothost_complete_backup_20261225_125246.zip"
     }
   ],
   "credit_redeem_codes": {
@@ -3777,38 +3587,6 @@
       "filename": "Klaus_HOSTER.py",
       "verdict": "SAFE",
       "risk_score": 0,
-      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
-    },
-    {
-      "ts": "2026-12-25T11:04:11.708513+00:00",
-      "uid": "7957134969",
-      "filename": "refferal.py",
-      "verdict": "SAFE",
-      "risk_score": 25,
-      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
-    },
-    {
-      "ts": "2026-12-25T11:10:27.890263+00:00",
-      "uid": "8828173740",
-      "filename": "bot.py",
-      "verdict": "SAFE",
-      "risk_score": 25,
-      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
-    },
-    {
-      "ts": "2026-12-25T12:42:47.566803+00:00",
-      "uid": "8749590472",
-      "filename": "4_5956292454620600994.py",
-      "verdict": "SAFE",
-      "risk_score": 15,
-      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
-    },
-    {
-      "ts": "2026-12-25T12:47:20.362677+00:00",
-      "uid": "8749590472",
-      "filename": "4_5956292454620600994.py",
-      "verdict": "SAFE",
-      "risk_score": 15,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
     }
   ],
