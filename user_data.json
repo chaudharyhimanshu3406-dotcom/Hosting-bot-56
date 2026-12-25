@@ -2112,6 +2112,33 @@
         "bots_uploaded": 1,
         "logins": 6
       }
+    },
+    "8749590472": {
+      "_id": 8749590472,
+      "name": "<𝗠𝗥 𝗨𝗡𝗞𝗡𝗢𝗪𝗡/>",
+      "username": "UnknownMudassir",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-25T12:41:39.760974+00:00",
+      "last_seen": "2026-12-25T12:42:47.277593+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 1,
+        "logins": 3
+      }
     }
   },
   "bots": {
@@ -2415,6 +2442,26 @@
       "last_started": "2026-12-25T11:27:48.142361+00:00",
       "last_error": "",
       "last_exit_code": null
+    },
+    "d3ac7fc38861bf6f": {
+      "_id": "d3ac7fc38861bf6f",
+      "owner": 8749590472,
+      "name": "4_5956292454620600994",
+      "dir": "/app/sandbox/8749590472_d3ac7fc38861bf6f",
+      "created": "2026-12-25T12:42:47.342451+00:00",
+      "enc_files": [
+        {
+          "key_id": "gw0rpx7f3bEgjPkMWZYBEQ",
+          "enc_path": "/app/storage/encfiles/8749590472/1798202567_4_5956292454620600994_py.enc",
+          "filename": "4_5956292454620600994.py",
+          "rel_path": "4_5956292454620600994.py"
+        }
+      ],
+      "env": {},
+      "status": "pending_approval",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "pending"
     }
   },
   "payments": [
@@ -3718,6 +3765,14 @@
       "filename": "bot.py",
       "verdict": "SAFE",
       "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T12:42:47.566803+00:00",
+      "uid": "8749590472",
+      "filename": "4_5956292454620600994.py",
+      "verdict": "SAFE",
+      "risk_score": 15,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
     }
   ],
