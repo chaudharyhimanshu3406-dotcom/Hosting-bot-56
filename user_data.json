@@ -368,7 +368,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:11:39.210088+00:00",
-      "last_seen": "2026-12-25T14:40:38.939358+00:00",
+      "last_seen": "2026-12-25T15:20:10.166065+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 20.0,
@@ -398,7 +398,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 27
+        "logins": 28
       },
       "free_slot_reminded": false,
       "free_slot_expired": false
@@ -5295,30 +5295,6 @@
       "approval_status": "approved",
       "approval_reason": "",
       "last_started": "2026-12-25T10:12:58.340781+00:00",
-      "last_error": "",
-      "last_exit_code": null
-    },
-    "4fba85cca1ff3ee6": {
-      "_id": "4fba85cca1ff3ee6",
-      "owner": 7678294644,
-      "name": "Klaus_HOSTER",
-      "dir": "/app/sandbox/7678294644_4fba85cca1ff3ee6",
-      "created": "2026-12-25T10:28:52.273173+00:00",
-      "enc_files": [
-        {
-          "key_id": "aFtfgsEbRFdlLjvXlCAgcA",
-          "enc_path": "/app/storage/encfiles/7678294644/1798194533_Klaus_HOSTER_py.enc",
-          "filename": "Klaus_HOSTER.py",
-          "rel_path": "Klaus_HOSTER.py"
-        }
-      ],
-      "env": {},
-      "status": "running",
-      "cron": {},
-      "gh_synced_at": 0,
-      "approval_status": "approved",
-      "approval_reason": "",
-      "last_started": "2026-12-25T10:55:59.797030+00:00",
       "last_error": "",
       "last_exit_code": null
     },
