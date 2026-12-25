@@ -181,7 +181,7 @@
       "plan": "enterprise",
       "plan_expires": "2027-01-11T16:27:02.407623+00:00",
       "joined": "2026-12-22T13:10:57.908599+00:00",
-      "last_seen": "2026-12-25T05:49:26.084261+00:00",
+      "last_seen": "2026-12-25T05:49:32.143328+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 30.0,
@@ -244,7 +244,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 14,
-        "logins": 174
+        "logins": 175
       },
       "plan_started": "2026-12-22T16:27:02.407623+00:00",
       "last_expiry_warn": -1,
@@ -2978,6 +2978,12 @@
       "uid": 6932209742,
       "action": "plan_purchase_credits",
       "detail": "plan=pro credits=300.0 id=cp_25ZPTFKSNX"
+    },
+    {
+      "ts": "2026-12-25T05:49:33.221255+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=8dc56232f2baf203; stop_ok=True"
     }
   ],
   "credit_redeem_codes": {
