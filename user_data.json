@@ -34,7 +34,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-25T10:12:55.214021+00:00",
+      "last_seen": "2026-12-25T10:55:59.971380+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -51,7 +51,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 262
+        "logins": 265
       }
     },
     "7712542533": {
@@ -2304,10 +2304,14 @@
         }
       ],
       "env": {},
-      "status": "pending_approval",
+      "status": "running",
       "cron": {},
       "gh_synced_at": 0,
-      "approval_status": "pending"
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-25T10:55:59.797030+00:00",
+      "last_error": "",
+      "last_exit_code": null
     }
   },
   "payments": [
@@ -3087,6 +3091,12 @@
       "uid": 7678294644,
       "action": "bot_delete",
       "detail": "bot=95c2635fb341f2c8; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T10:55:50.802088+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=4fba85cca1ff3ee6"
     }
   ],
   "credit_redeem_codes": {
