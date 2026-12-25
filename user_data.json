@@ -7,7 +7,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-22T12:51:55.419078+00:00",
-      "last_seen": "2026-12-24T03:06:57.247274+00:00",
+      "last_seen": "2026-12-25T02:21:24.475024+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -24,7 +24,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 5,
-        "logins": 81
+        "logins": 82
       }
     },
     "8816528707": {
@@ -1955,6 +1955,33 @@
         "bots_uploaded": 0,
         "logins": 4
       }
+    },
+    "7471068877": {
+      "_id": 7471068877,
+      "name": "×͜× Ɱrr Aᴍɪᴛ",
+      "username": "Amitkum9404",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-25T02:26:13.740830+00:00",
+      "last_seen": "2026-12-25T02:26:13.740878+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
     }
   },
   "bots": {
@@ -2140,10 +2167,10 @@
       "gh_synced_at": 1798120380,
       "approval_status": "approved",
       "approval_reason": "",
-      "last_started": "2026-12-24T03:06:38.650216+00:00",
-      "last_error": "════════════════ START 2026-12-24T03:06:38.252230+00:00 ════════════════\n  File \"/app/sandbox/9254474315_251ea60f2823105d/premiumhostingbotlav.py\", line 1776\n    upt, SystemExit):\n                   ^\nSyntaxError: unmatched ')'",
+      "last_started": "2026-12-25T02:21:25.844050+00:00",
+      "last_error": "════════════════ START 2026-12-25T02:21:25.358405+00:00 ════════════════\n  File \"/app/sandbox/9254474315_251ea60f2823105d/premiumhostingbotlav.py\", line 1776\n    upt, SystemExit):\n                   ^\nSyntaxError: unmatched ')'",
       "last_exit_code": 1,
-      "last_exit_at": "2026-12-24T03:06:38.683158+00:00"
+      "last_exit_at": "2026-12-25T02:21:25.943716+00:00"
     },
     "7dbc30df4f9f0bbc": {
       "_id": "7dbc30df4f9f0bbc",
