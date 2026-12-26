@@ -36,7 +36,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-26T06:26:27.664061+00:00",
+      "last_seen": "2026-12-26T06:28:51.495330+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -53,7 +53,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 426
+        "logins": 430
       },
       "free_slot_reminded": false,
       "free_slot_expired": false
@@ -6420,6 +6420,12 @@
       "uid": 8816528707,
       "action": "grpv_add",
       "detail": "name=FILE WALA CHANNEL id=@bkkit5u"
+    },
+    {
+      "ts": "2026-12-26T06:28:19.708090+00:00",
+      "uid": 8816528707,
+      "action": "grpv_add",
+      "detail": "name=FREE FIRE PANEL SELLER id=@FreeFirePanelSeller3"
     }
   ],
   "credit_redeem_codes": {
