@@ -1767,7 +1767,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-23T08:39:34.007679+00:00",
-      "last_seen": "2026-12-26T06:46:35.374623+00:00",
+      "last_seen": "2026-12-26T06:46:49.361216+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -1784,7 +1784,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 4,
-        "logins": 63
+        "logins": 67
       },
       "free_slot_reminded": false,
       "free_slot_expired": false
@@ -6507,6 +6507,12 @@
       "uid": 8816528707,
       "action": "approve_bot",
       "detail": "bot=44571eeb02c807ba"
+    },
+    {
+      "ts": "2026-12-26T06:46:41.029090+00:00",
+      "uid": 6341103048,
+      "action": "bot_delete",
+      "detail": "bot=44571eeb02c807ba; stop_ok=True"
     }
   ],
   "credit_redeem_codes": {
