@@ -5229,6 +5229,33 @@
         "bots_uploaded": 0,
         "logins": 1
       }
+    },
+    "8358716096": {
+      "_id": 8358716096,
+      "name": "𓆩 𝑪𝒀𝑩𝑬𝑹 𝑽𝑰𝑳𝑳𝑨𝑰𝑵 𓆪",
+      "username": "cybervillainexe",
+      "plan": "free",
+      "plan_expires": "2027-01-02T13:12:09.618305+00:00",
+      "joined": "2026-12-26T13:12:09.618347+00:00",
+      "last_seen": "2026-12-26T13:14:42.991710+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 12
+      }
     }
   },
   "bots": {
@@ -6570,6 +6597,12 @@
       "uid": 8816528707,
       "action": "approve_bot",
       "detail": "bot=b32ce2f5126d32dc"
+    },
+    {
+      "ts": "2026-12-26T13:14:10.436847+00:00",
+      "uid": 8358716096,
+      "action": "security_reject",
+      "detail": "file=massinfo.py risk=100 verdict=DANGEROUS"
     }
   ],
   "credit_redeem_codes": {
@@ -7109,6 +7142,14 @@
       "verdict": "SAFE",
       "risk_score": 25,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-26T13:14:09.654590+00:00",
+      "uid": "8358716096",
+      "filename": "massinfo.py",
+      "verdict": "DANGEROUS",
+      "risk_score": 100,
+      "summary": "⚠️ File DANGEROUS hai! 10 threat(s) mili hain."
     }
   ],
   "referral_claims": {},
