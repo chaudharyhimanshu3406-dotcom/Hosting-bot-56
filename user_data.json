@@ -368,7 +368,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T13:11:39.210088+00:00",
-      "last_seen": "2026-12-26T13:04:46.917937+00:00",
+      "last_seen": "2026-12-26T14:01:50.464678+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 20.0,
@@ -398,7 +398,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 3,
-        "logins": 31
+        "logins": 32
       },
       "free_slot_reminded": false,
       "free_slot_expired": false
