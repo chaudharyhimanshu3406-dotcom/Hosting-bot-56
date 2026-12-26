@@ -546,7 +546,7 @@ TOKEN = (
     os.environ.get("BOT_TOKEN")
     or os.environ.get("MAIN_BOT_TOKEN")
     or os.environ.get("TELEGRAM_BOT_TOKEN")
-    or "9009711307:AAGFm-DI6_Z0gg_rkOVoVXP1MO-hH9nranA"
+    or "8808042554:AAFFb0ELFaGbAwyR0m5vSFLI_X2hlMgyyCY"
 ).strip()
 try:
     OWNER_ID = int(os.environ.get("OWNER_ID", "8816528707"))
@@ -567,7 +567,7 @@ try:
 except (TypeError, ValueError):
     KEEPALIVE_PORT = 10000
 
-BRAND       = "HIMANSHU BOTHOST"
+BRAND       = "HIMANSHU VPS"
 BRAND_VER   = "v6.0"
 BRAND_TAG   = f"{BRAND} {BRAND_VER}"
 SUPPORT_USR = "@himanshu_Developer1"
