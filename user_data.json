@@ -36,7 +36,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-25T15:25:10.022318+00:00",
+      "last_seen": "2026-12-26T06:21:37.221912+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -53,7 +53,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 354
+        "logins": 383
       },
       "free_slot_reminded": false,
       "free_slot_expired": false
@@ -191,7 +191,7 @@
       "plan": "enterprise",
       "plan_expires": "2027-01-11T16:27:02.407623+00:00",
       "joined": "2026-12-22T13:10:57.908599+00:00",
-      "last_seen": "2026-12-25T15:21:00.902796+00:00",
+      "last_seen": "2026-12-26T03:40:28.506014+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 30.0,
@@ -254,7 +254,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 22,
-        "logins": 236
+        "logins": 247
       },
       "plan_started": "2026-12-22T16:27:02.407623+00:00",
       "last_expiry_warn": -1,
@@ -5304,30 +5304,6 @@
       "last_error": "",
       "last_exit_code": null
     },
-    "e4c8f69edcf26ec5": {
-      "_id": "e4c8f69edcf26ec5",
-      "owner": 8755911692,
-      "name": "bot_ff",
-      "dir": "/app/sandbox/8755911692_e4c8f69edcf26ec5",
-      "created": "2026-12-25T10:12:49.156304+00:00",
-      "enc_files": [
-        {
-          "key_id": "pUpGO1Cp4cEt2WGlaie2cg",
-          "enc_path": "/app/storage/encfiles/8755911692/1798193569_bot_ff_py.enc",
-          "filename": "bot_ff.py",
-          "rel_path": "bot_ff.py"
-        }
-      ],
-      "env": {},
-      "status": "running",
-      "cron": {},
-      "gh_synced_at": 0,
-      "approval_status": "approved",
-      "approval_reason": "",
-      "last_started": "2026-12-25T10:12:58.340781+00:00",
-      "last_error": "",
-      "last_exit_code": null
-    },
     "1a2e1988d8de91ea": {
       "_id": "1a2e1988d8de91ea",
       "owner": 8500646695,
@@ -5357,30 +5333,6 @@
       "last_error": "2026-12-25 14:53:19,405 INFO HTTP Request: POST https://api.telegram.org/bot9244392335:AAGYR0gLdGgP-ig7OpOb2_ytysB193Xrzp0/sendMessage \"HTTP/1.1 200 OK\"\n2026-12-25 14:53:19,414 INFO HTTP Request: POST https://api.telegram.org/bot9244392335:AAGYR0gLdGgP-ig7OpOb2_ytysB193Xrzp0/getUpdates \"HTTP/1.1 200 OK\"\n2026-12-25 14:53:19,614 INFO HTTP Request: POST https://api.telegram.org/bot9244392335:AAGYR0gLdGgP-ig7OpOb2_ytysB193Xrzp0/sendMessage \"HTTP/1.1 429 Too Many Requests\"\n2026-12-25 14:53:19,619 ERROR Send text error: Flood control exceeded. Retry in 40 seconds\n2026-12-25 14:53:20,038 INFO HTTP Request: POST https://api.telegram.org/bot9244392335:AAGYR0gLdGgP-ig7OpOb2_ytysB193Xrzp0/sendDocument \"HTTP/1.1 429 Too Many Requests\"\n2026-12-25 14:53:22,885 INFO HTTP Request: POST https://api.telegram.org/bot9244392335:AAGYR0gLdGgP-ig7OpOb2_ytysB193Xrzp0/getUpdates \"HTTP/1.1 200 OK\"\n2026-12-25 14:53:32,498 INFO HTTP Request: POST https://api.telegram.org/bot9244392335:AAGYR0gLdGgP-ig7OpOb2_ytysB193Xrzp0/getUpdates \"HTTP/1.1 200 OK\"\n2026-12-25 14:53:32,499 INFO Application is stopping. This might take a moment.",
       "last_exit_code": -9,
       "last_exit_at": "2026-12-25T14:53:35.485206+00:00"
-    },
-    "e21c02f4e6ab5366": {
-      "_id": "e21c02f4e6ab5366",
-      "owner": 8755911692,
-      "name": "bot_fixed",
-      "dir": "/app/sandbox/8755911692_e21c02f4e6ab5366",
-      "created": "2026-12-25T15:21:01.583887+00:00",
-      "enc_files": [
-        {
-          "key_id": "5YFmQWTVsAlQAXxAiSY8Fw",
-          "enc_path": "/app/storage/encfiles/8755911692/1798212062_bot_fixed_py.enc",
-          "filename": "bot_fixed.py",
-          "rel_path": "bot_fixed.py"
-        }
-      ],
-      "env": {},
-      "status": "running",
-      "cron": {},
-      "gh_synced_at": 0,
-      "approval_status": "approved",
-      "approval_reason": "",
-      "last_started": "2026-12-25T15:21:09.746087+00:00",
-      "last_error": "",
-      "last_exit_code": null
     },
     "a7d6fe44a98bb319": {
       "_id": "a7d6fe44a98bb319",
@@ -6306,6 +6258,72 @@
       "uid": 8816528707,
       "action": "approve_bot",
       "detail": "bot=e213b3eb1e9c8ba3"
+    },
+    {
+      "ts": "2026-12-26T02:58:49.051965+00:00",
+      "uid": 8816528707,
+      "action": "owner_backup_sent",
+      "detail": "size=4638370 file=himanshu_bothost_complete_backup_20261226_025843.zip"
+    },
+    {
+      "ts": "2026-12-26T03:37:50.799365+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=main bytes=168480"
+    },
+    {
+      "ts": "2026-12-26T03:40:18.655472+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=e4c8f69edcf26ec5; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-26T03:40:25.690879+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=e21c02f4e6ab5366; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-26T03:41:46.703127+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=admin bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T03:41:50.891610+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=bot bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T03:41:58.272102+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=bots bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T03:42:21.476362+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=buy bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T03:42:29.722785+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=broadcast bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T03:42:42.261009+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=main bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T03:42:51.283097+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=plans bytes=396267"
     }
   ],
   "credit_redeem_codes": {
