@@ -36,7 +36,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-26T06:37:16.033534+00:00",
+      "last_seen": "2026-12-26T06:41:12.185820+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -53,7 +53,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 434
+        "logins": 441
       },
       "free_slot_reminded": false,
       "free_slot_expired": false
@@ -1767,7 +1767,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-23T08:39:34.007679+00:00",
-      "last_seen": "2026-12-26T06:38:12.194225+00:00",
+      "last_seen": "2026-12-26T06:40:59.841806+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -1783,8 +1783,8 @@
       "referrals": [],
       "stats": {
         "commands": 0,
-        "bots_uploaded": 3,
-        "logins": 47
+        "bots_uploaded": 4,
+        "logins": 54
       },
       "free_slot_reminded": false,
       "free_slot_expired": false
@@ -1999,7 +1999,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-24T09:01:50.064570+00:00",
-      "last_seen": "2026-12-25T15:03:55.811673+00:00",
+      "last_seen": "2026-12-26T06:38:52.980422+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -2016,7 +2016,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 2
+        "logins": 5
       },
       "free_slot_reminded": false,
       "free_slot_expired": false
@@ -5380,6 +5380,30 @@
       "cron": {},
       "gh_synced_at": 0,
       "approval_status": "pending"
+    },
+    "44571eeb02c807ba": {
+      "_id": "44571eeb02c807ba",
+      "owner": 6341103048,
+      "name": "bot_updated",
+      "dir": "/app/sandbox/6341103048_44571eeb02c807ba",
+      "created": "2026-12-26T06:41:00.439458+00:00",
+      "enc_files": [
+        {
+          "key_id": "aR6nabSZiMDZptOchFQ88w",
+          "enc_path": "/app/storage/encfiles/6341103048/1798267261_bot_updated_py.enc",
+          "filename": "bot_updated.py",
+          "rel_path": "bot_updated.py"
+        }
+      ],
+      "env": {},
+      "status": "running",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-26T06:41:10.224898+00:00",
+      "last_error": "",
+      "last_exit_code": null
     }
   },
   "payments": [
@@ -6429,6 +6453,30 @@
       "uid": 8816528707,
       "action": "grpv_add",
       "detail": "name=FREE FIRE PANEL SELLER id=@FreeFirePanelSeller3"
+    },
+    {
+      "ts": "2026-12-26T06:38:17.864444+00:00",
+      "uid": 6341103048,
+      "action": "bot_delete",
+      "detail": "bot=e213b3eb1e9c8ba3; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-26T06:38:56.904329+00:00",
+      "uid": 8816528707,
+      "action": "broadcast_sent",
+      "detail": "type=text sent=3 fail=169"
+    },
+    {
+      "ts": "2026-12-26T06:40:20.696506+00:00",
+      "uid": 8816528707,
+      "action": "broadcast_sent",
+      "detail": "type=text sent=5 fail=167"
+    },
+    {
+      "ts": "2026-12-26T06:41:06.188909+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=44571eeb02c807ba"
     }
   ],
   "credit_redeem_codes": {
@@ -6947,6 +6995,14 @@
     },
     {
       "ts": "2026-12-25T15:24:05.596875+00:00",
+      "uid": "6341103048",
+      "filename": "bot_updated.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-26T06:41:00.823315+00:00",
       "uid": "6341103048",
       "filename": "bot_updated.py",
       "verdict": "SAFE",
