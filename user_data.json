@@ -1767,7 +1767,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-23T08:39:34.007679+00:00",
-      "last_seen": "2026-12-26T06:40:59.841806+00:00",
+      "last_seen": "2026-12-26T06:46:35.374623+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -1784,7 +1784,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 4,
-        "logins": 54
+        "logins": 63
       },
       "free_slot_reminded": false,
       "free_slot_expired": false
@@ -5148,6 +5148,60 @@
         "bots_uploaded": 0,
         "logins": 1
       }
+    },
+    "8827125261": {
+      "_id": 8827125261,
+      "name": "Id",
+      "username": "ff_id_seller_0028",
+      "plan": "free",
+      "plan_expires": "2027-01-02T06:43:00.922152+00:00",
+      "joined": "2026-12-26T06:43:00.922187+00:00",
+      "last_seen": "2026-12-26T06:43:00.922195+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "7602326144": {
+      "_id": 7602326144,
+      "name": "PRIME ⚠️",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-02T06:45:49.548417+00:00",
+      "joined": "2026-12-26T06:45:49.548451+00:00",
+      "last_seen": "2026-12-26T06:45:49.548454+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
     }
   },
   "bots": {
@@ -5380,30 +5434,6 @@
       "cron": {},
       "gh_synced_at": 0,
       "approval_status": "pending"
-    },
-    "44571eeb02c807ba": {
-      "_id": "44571eeb02c807ba",
-      "owner": 6341103048,
-      "name": "bot_updated",
-      "dir": "/app/sandbox/6341103048_44571eeb02c807ba",
-      "created": "2026-12-26T06:41:00.439458+00:00",
-      "enc_files": [
-        {
-          "key_id": "aR6nabSZiMDZptOchFQ88w",
-          "enc_path": "/app/storage/encfiles/6341103048/1798267261_bot_updated_py.enc",
-          "filename": "bot_updated.py",
-          "rel_path": "bot_updated.py"
-        }
-      ],
-      "env": {},
-      "status": "running",
-      "cron": {},
-      "gh_synced_at": 0,
-      "approval_status": "approved",
-      "approval_reason": "",
-      "last_started": "2026-12-26T06:41:10.224898+00:00",
-      "last_error": "",
-      "last_exit_code": null
     }
   },
   "payments": [
