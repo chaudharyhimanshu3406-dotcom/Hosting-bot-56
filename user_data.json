@@ -36,7 +36,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-26T14:36:51.233971+00:00",
+      "last_seen": "2026-12-26T14:54:29.262371+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -53,7 +53,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 444
+        "logins": 445
       },
       "free_slot_reminded": false,
       "free_slot_expired": false
@@ -5310,6 +5310,33 @@
         "bots_uploaded": 0,
         "logins": 1
       }
+    },
+    "9116959470": {
+      "_id": 9116959470,
+      "name": "『 𝐌𝐄𝐎𝐖 𝐁𝐇𝐀𝐈 😎 』",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-02T14:53:35.504872+00:00",
+      "joined": "2026-12-26T14:53:35.504920+00:00",
+      "last_seen": "2026-12-26T14:54:21.369556+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 1,
+        "logins": 3
+      }
     }
   },
   "bots": {
@@ -5564,6 +5591,30 @@
       "approval_status": "approved",
       "approval_reason": "",
       "last_started": "2026-12-26T06:48:18.866899+00:00",
+      "last_error": "",
+      "last_exit_code": null
+    },
+    "3c9079e177431121": {
+      "_id": "3c9079e177431121",
+      "owner": 9116959470,
+      "name": "bot",
+      "dir": "/app/sandbox/9116959470_3c9079e177431121",
+      "created": "2026-12-26T14:54:21.791137+00:00",
+      "enc_files": [
+        {
+          "key_id": "tdqx45RCibSorj_XSHNFSg",
+          "enc_path": "/app/storage/encfiles/9116959470/1798296862_bot_py.enc",
+          "filename": "bot.py",
+          "rel_path": "bot.py"
+        }
+      ],
+      "env": {},
+      "status": "running",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-26T14:54:29.772588+00:00",
       "last_error": "",
       "last_exit_code": null
     }
@@ -6657,6 +6708,12 @@
       "uid": 8358716096,
       "action": "security_reject",
       "detail": "file=massinfo.py risk=100 verdict=DANGEROUS"
+    },
+    {
+      "ts": "2026-12-26T14:54:29.331678+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=3c9079e177431121"
     }
   ],
   "credit_redeem_codes": {
@@ -7204,6 +7261,14 @@
       "verdict": "DANGEROUS",
       "risk_score": 100,
       "summary": "⚠️ File DANGEROUS hai! 10 threat(s) mili hain."
+    },
+    {
+      "ts": "2026-12-26T14:54:22.068695+00:00",
+      "uid": "9116959470",
+      "filename": "bot.py",
+      "verdict": "SAFE",
+      "risk_score": 15,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
     }
   ],
   "referral_claims": {},
