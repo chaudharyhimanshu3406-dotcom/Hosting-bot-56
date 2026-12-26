@@ -5283,6 +5283,33 @@
         "bots_uploaded": 0,
         "logins": 1
       }
+    },
+    "8198340056": {
+      "_id": 8198340056,
+      "name": "Alisher",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-02T14:28:22.259887+00:00",
+      "joined": "2026-12-26T14:28:22.259922+00:00",
+      "last_seen": "2026-12-26T14:28:22.259926+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
     }
   },
   "bots": {
