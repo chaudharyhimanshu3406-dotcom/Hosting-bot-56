@@ -5202,6 +5202,33 @@
         "bots_uploaded": 0,
         "logins": 1
       }
+    },
+    "8746003963": {
+      "_id": 8746003963,
+      "name": "Ricky",
+      "username": "RICKY_EX11",
+      "plan": "free",
+      "plan_expires": "2027-01-02T06:56:49.083830+00:00",
+      "joined": "2026-12-26T06:56:49.083885+00:00",
+      "last_seen": "2026-12-26T06:56:49.083889+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
     }
   },
   "bots": {
