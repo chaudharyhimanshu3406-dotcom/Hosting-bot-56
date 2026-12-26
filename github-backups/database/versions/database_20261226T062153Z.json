@@ -1,0 +1,6865 @@
+{
+  "users": {
+    "9254474315": {
+      "_id": 9254474315,
+      "name": "—͟͞𝐌𝐫 𝐋stgp 𒈞",
+      "username": "lstgp",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T12:51:55.419078+00:00",
+      "last_seen": "2026-12-25T02:21:24.475024+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 5,
+        "logins": 82
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8816528707": {
+      "_id": 8816528707,
+      "name": "Himanshu_Developer",
+      "username": "himanshu_Developer1",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T12:52:27.397264+00:00",
+      "last_seen": "2026-12-26T06:21:50.760083+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 2,
+        "logins": 385
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "7712542533": {
+      "_id": 7712542533,
+      "name": "Uzair",
+      "username": "uzaircoder9090",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:10:10.638549+00:00",
+      "last_seen": "2026-12-22T13:11:13.780843+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T13:10:27.108018+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:7712542533",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:7712542533"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 18
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8162692393": {
+      "_id": 8162692393,
+      "name": "Tanveer",
+      "username": "Tanveerm786",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:10:11.461197+00:00",
+      "last_seen": "2026-12-23T06:44:22.504079+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T13:10:21.932602+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:8162692393",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:8162692393"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 18
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8894581637": {
+      "_id": 8894581637,
+      "name": "𝓛𝓾𝓬𝓴𝔂",
+      "username": "CODEXLUCKY",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:10:21.786347+00:00",
+      "last_seen": "2026-12-22T13:11:18.009780+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T13:10:52.895091+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:8894581637",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:8894581637"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 7
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8755911692": {
+      "_id": 8755911692,
+      "name": "HIMANSHU RAJ",
+      "username": "Ethical_hacker1232",
+      "plan": "enterprise",
+      "plan_expires": "2027-01-11T16:27:02.407623+00:00",
+      "joined": "2026-12-22T13:10:57.908599+00:00",
+      "last_seen": "2026-12-26T03:40:28.506014+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 30.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T13:11:03.705863+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:8755911692",
+          "note": "Redeem code CREDIT262D7074"
+        },
+        {
+          "id": "ct00002",
+          "ts": "2026-12-22T16:25:15.805889+00:00",
+          "type": "credit",
+          "kind": "topup",
+          "amount": 60.0,
+          "balance": 80.0,
+          "ref": "301I0Z2H",
+          "note": "Credit purchase #301I0Z2H (paid ₹20)"
+        },
+        {
+          "id": "ct00003",
+          "ts": "2026-12-22T16:26:17.465659+00:00",
+          "type": "credit",
+          "kind": "topup",
+          "amount": 300.0,
+          "balance": 380.0,
+          "ref": "JGMO47WW",
+          "note": "Credit purchase #JGMO47WW (paid ₹100)"
+        },
+        {
+          "id": "ct00004",
+          "ts": "2026-12-22T16:27:02.407582+00:00",
+          "type": "debit",
+          "kind": "purchase",
+          "amount": 350.0,
+          "balance": 30.0,
+          "ref": "cp_Z87U0U0NAY",
+          "note": "Plan Enterprise"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:8755911692",
+        "topup:301I0Z2H",
+        "topup:JGMO47WW",
+        "purchase:cp_Z87U0U0NAY"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 22,
+        "logins": 247
+      },
+      "plan_started": "2026-12-22T16:27:02.407623+00:00",
+      "last_expiry_warn": -1,
+      "expiry_reminded_for": null,
+      "purchase_history": [
+        {
+          "type": "plan_purchase_credits",
+          "ts": "2026-12-22T16:27:02.408487+00:00",
+          "plan": "enterprise",
+          "credits": 350.0,
+          "purchase_id": "cp_Z87U0U0NAY",
+          "mode": "fresh",
+          "expires": "2027-01-11T16:27:02.407623+00:00"
+        }
+      ],
+      "plan_activation_ids": [
+        "cp_Z87U0U0NAY"
+      ]
+    },
+    "8630586430": {
+      "_id": 8630586430,
+      "name": "𝐈𝐑𝐅𝐀𝐍 𝐀𝐍𝐒𝐀𝐑𝐈",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:11:02.063527+00:00",
+      "last_seen": "2026-12-22T13:11:31.196859+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 3
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "9271092037": {
+      "_id": 9271092037,
+      "name": "𝙿𝚁𝙾𝙵𝙴𝚂𝚂𝙾𝚁 ⸙",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:11:20.208311+00:00",
+      "last_seen": "2026-12-22T13:11:24.977790+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 3
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "7200378102": {
+      "_id": 7200378102,
+      "name": "𝐄𝐕𝐎𝐒 𝐗 𝐌𝐎𝐃𝐒",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:11:37.372947+00:00",
+      "last_seen": "2026-12-22T13:11:40.966239+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 2
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "7678294644": {
+      "_id": 7678294644,
+      "name": "~ `𝐃ꫝмιꫀꪀ",
+      "username": "igavelovez",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:11:39.210088+00:00",
+      "last_seen": "2026-12-25T15:23:47.125127+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T13:12:21.431269+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:7678294644",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:7678294644"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 3,
+        "logins": 30
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "9060444906": {
+      "_id": 9060444906,
+      "name": "𝓐𝓻𝓾𝓷𝓿𝓪𝓻𝓶𝓪 ☠️",
+      "username": "arunpapaji",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:11:46.211622+00:00",
+      "last_seen": "2026-12-22T13:13:11.262829+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T13:12:01.322771+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:9060444906",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:9060444906"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 21
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "6647864450": {
+      "_id": 6647864450,
+      "name": "Zexx⚜️",
+      "username": "zexx9999",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:12:38.638876+00:00",
+      "last_seen": "2026-12-22T13:12:38.638906+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8360502242": {
+      "_id": 8360502242,
+      "name": "VILLAIN",
+      "username": "VILLAINxCODER",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:12:58.709085+00:00",
+      "last_seen": "2026-12-25T14:55:15.011559+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T13:13:35.537647+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:8360502242",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:8360502242"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 14
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8220633425": {
+      "_id": 8220633425,
+      "name": "bgmi",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:13:51.312020+00:00",
+      "last_seen": "2026-12-22T13:14:47.454742+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 3
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "7759745190": {
+      "_id": 7759745190,
+      "name": "𝐌𝐄𝐑𝐀𝐙 𝐘𝐓 </> 【🇮🇹】",
+      "username": "MERAZ_OWNER",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:17:36.021011+00:00",
+      "last_seen": "2026-12-22T13:17:36.021031+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8990955935": {
+      "_id": 8990955935,
+      "name": "Amit",
+      "username": "Amitfft",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:20:17.811661+00:00",
+      "last_seen": "2026-12-22T13:20:26.241005+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T13:20:26.260061+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:8990955935",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:8990955935"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 3
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "5092430349": {
+      "_id": 5092430349,
+      "name": "Yash",
+      "username": "Yash_pnelffff",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:20:51.481083+00:00",
+      "last_seen": "2026-12-22T13:20:51.481130+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "6176154481": {
+      "_id": 6176154481,
+      "name": "𝙊𝙩𝙝𝙢𝙖𝙣𝙚𝙚 🐺",
+      "username": "otman_2",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:21:33.489979+00:00",
+      "last_seen": "2026-12-22T13:23:21.371460+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 14
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8181720032": {
+      "_id": 8181720032,
+      "name": "Sumit",
+      "username": "sumit_kumar251",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:23:10.053246+00:00",
+      "last_seen": "2026-12-22T13:25:13.127283+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T13:24:27.641698+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:8181720032",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:8181720032"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 18
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8716831311": {
+      "_id": 8716831311,
+      "name": "Ansh",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:24:24.902545+00:00",
+      "last_seen": "2026-12-22T13:26:37.892871+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T13:25:04.647736+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:8716831311",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:8716831311"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 19
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8339430916": {
+      "_id": 8339430916,
+      "name": "Krishna",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:26:00.520991+00:00",
+      "last_seen": "2026-12-22T13:26:00.521013+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8757343374": {
+      "_id": 8757343374,
+      "name": "Azhar",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:33:57.118413+00:00",
+      "last_seen": "2026-12-22T13:36:21.955958+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 3
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8616717312": {
+      "_id": 8616717312,
+      "name": "Kartik Gupta",
+      "username": "Deepak102030j",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:40:25.132375+00:00",
+      "last_seen": "2026-12-22T13:41:14.329223+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T13:40:43.958807+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:8616717312",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:8616717312"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 10
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "7777242287": {
+      "_id": 7777242287,
+      "name": "farhan",
+      "username": "Mdfarhan_55",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:50:09.469474+00:00",
+      "last_seen": "2026-12-23T08:10:32.073307+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T13:51:03.898889+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:7777242287",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:7777242287"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 17
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "7134049299": {
+      "_id": 7134049299,
+      "name": "ABHASH[🇮🇳]",
+      "username": "Abhasff",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T13:53:38.713179+00:00",
+      "last_seen": "2026-12-25T14:35:11.274607+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 12
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "6530679448": {
+      "_id": 6530679448,
+      "name": "unknown",
+      "username": "VIPDEVS",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T14:01:27.366951+00:00",
+      "last_seen": "2026-12-25T14:42:43.227138+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 19
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8285357142": {
+      "_id": 8285357142,
+      "name": "pvt",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T14:13:15.468157+00:00",
+      "last_seen": "2026-12-25T14:44:58.386166+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 6
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "7598931348": {
+      "_id": 7598931348,
+      "name": "Ꮶɪʟʟᴇʀ ꕶʜᴀʀᴍᴀ (ꕶɪʟᴇɴᴛ)",
+      "username": "SIL3NT_KILLER",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T14:15:17.418272+00:00",
+      "last_seen": "2026-12-22T14:18:18.632113+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T14:18:18.656776+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:7598931348",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:7598931348"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 21
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "9113989281": {
+      "_id": 9113989281,
+      "name": "тιтαη",
+      "username": "G0zog",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T14:56:13.678234+00:00",
+      "last_seen": "2026-12-22T14:56:13.678409+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "6116640154": {
+      "_id": 6116640154,
+      "name": "Prince",
+      "username": "Prince_0xo",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T14:58:07.390257+00:00",
+      "last_seen": "2026-12-25T07:54:01.943369+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T14:58:29.093020+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:6116640154",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:6116640154"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 8
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8157796187": {
+      "_id": 8157796187,
+      "name": "𒅒⃝ㅤᎠʙꜱ ʜᴇʀᴇㅤᜰ",
+      "username": "dev_boy_sam",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T15:48:01.932153+00:00",
+      "last_seen": "2026-12-25T15:04:22.308432+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T15:48:29.818799+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:8157796187",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:8157796187"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 14
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "6899171322": {
+      "_id": 6899171322,
+      "name": "Admin",
+      "username": "MetaEsportsofficial",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T15:56:10.419723+00:00",
+      "last_seen": "2026-12-22T15:56:10.419828+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8903528805": {
+      "_id": 8903528805,
+      "name": "CODEX",
+      "username": "Plokywh",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T16:34:48.650725+00:00",
+      "last_seen": "2026-12-22T16:35:28.087037+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 8
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8771273114": {
+      "_id": 8771273114,
+      "name": "LOVE",
+      "username": "kazutoraNexx",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T16:51:59.406337+00:00",
+      "last_seen": "2026-12-24T15:35:06.220491+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 999.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T16:52:20.941228+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 999.0,
+          "balance": 999.0,
+          "ref": "CREDIT6F7C63E2:8771273114",
+          "note": "Redeem code CREDIT6F7C63E2"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT6F7C63E2:8771273114"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 10
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "6932209742": {
+      "_id": 6932209742,
+      "name": "𝗚𝗼𝗷𝗼 メ 𝗦𝗔𝗧𝗢𝗥𝗨 シ",
+      "username": "princecoder1",
+      "plan": "pro",
+      "plan_expires": "2027-01-04T03:27:03.634242+00:00",
+      "joined": "2026-12-22T16:54:36.495161+00:00",
+      "last_seen": "2026-12-25T03:28:52.569177+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 99.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T16:54:48.710380+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 999.0,
+          "balance": 999.0,
+          "ref": "CREDIT6F7C63E2:6932209742",
+          "note": "Redeem code CREDIT6F7C63E2"
+        },
+        {
+          "id": "ct00002",
+          "ts": "2026-12-25T03:26:40.055241+00:00",
+          "type": "debit",
+          "kind": "purchase",
+          "amount": 600.0,
+          "balance": 399.0,
+          "ref": "cp_6I3ZX1X8SR",
+          "note": "Plan Enterprise"
+        },
+        {
+          "id": "ct00003",
+          "ts": "2026-12-25T03:27:03.633995+00:00",
+          "type": "debit",
+          "kind": "purchase",
+          "amount": 300.0,
+          "balance": 99.0,
+          "ref": "cp_25ZPTFKSNX",
+          "note": "Plan Pro"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT6F7C63E2:6932209742",
+        "purchase:cp_6I3ZX1X8SR",
+        "purchase:cp_25ZPTFKSNX"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 66
+      },
+      "plan_started": "2026-12-25T03:27:03.634242+00:00",
+      "last_expiry_warn": -1,
+      "expiry_reminded_for": null,
+      "purchase_history": [
+        {
+          "type": "plan_purchase_credits",
+          "ts": "2026-12-25T03:26:40.055724+00:00",
+          "plan": "enterprise",
+          "credits": 600.0,
+          "purchase_id": "cp_6I3ZX1X8SR",
+          "mode": "fresh",
+          "expires": "2027-01-14T03:26:40.055602+00:00"
+        },
+        {
+          "type": "plan_purchase_credits",
+          "ts": "2026-12-25T03:27:03.634611+00:00",
+          "plan": "pro",
+          "credits": 300.0,
+          "purchase_id": "cp_25ZPTFKSNX",
+          "mode": "replaced",
+          "expires": "2027-01-04T03:27:03.634242+00:00"
+        }
+      ],
+      "plan_activation_ids": [
+        "cp_6I3ZX1X8SR",
+        "cp_25ZPTFKSNX"
+      ]
+    },
+    "8523918665": {
+      "_id": 8523918665,
+      "name": "Shivam",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T16:57:57.286905+00:00",
+      "last_seen": "2026-12-22T16:59:00.662091+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-22T16:58:26.831434+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:8523918665",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:8523918665"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 11
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "9092149086": {
+      "_id": 9092149086,
+      "name": "RIYAN ROY",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T17:03:32.410884+00:00",
+      "last_seen": "2026-12-22T17:03:32.410908+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8665008403": {
+      "_id": 8665008403,
+      "name": "@Nasim_Owner",
+      "username": "Nasim_Owner",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T18:29:58.394151+00:00",
+      "last_seen": "2026-12-25T14:32:29.125816+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 3,
+        "logins": 104
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8660068736": {
+      "_id": 8660068736,
+      "name": "𝗥𝐈𝗠𝐔𝗥𝐔 ꪶ",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T20:27:44.046955+00:00",
+      "last_seen": "2026-12-23T07:34:11.264391+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 1,
+        "logins": 18
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "9166611247": {
+      "_id": 9166611247,
+      "name": "𝐀𝐗𝐀",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-22T20:50:24.816790+00:00",
+      "last_seen": "2026-12-22T20:50:50.277712+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 4
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "5788268046": {
+      "_id": 5788268046,
+      "name": "BD",
+      "username": "bdmafia122",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-23T03:58:36.590643+00:00",
+      "last_seen": "2026-12-23T04:05:18.965932+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 1,
+        "logins": 3
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "9020527130": {
+      "_id": 9020527130,
+      "name": "Nahid",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-23T05:30:37.139837+00:00",
+      "last_seen": "2026-12-23T05:31:53.101414+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-23T05:30:49.397666+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:9020527130",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:9020527130"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 12
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "5803368798": {
+      "_id": 5803368798,
+      "name": "BT Music",
+      "username": "bt_music_official",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-23T06:06:44.990601+00:00",
+      "last_seen": "2026-12-23T06:06:58.992045+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 3
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "720231231": {
+      "_id": 720231231,
+      "name": "johny",
+      "username": "johnykv999",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-23T06:26:02.817583+00:00",
+      "last_seen": "2026-12-23T16:48:26.844993+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-23T06:26:14.913168+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:720231231",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:720231231"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 17
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "7524448410": {
+      "_id": 7524448410,
+      "name": "Rajiv",
+      "username": "Khan12_bhai123",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-23T06:26:35.379975+00:00",
+      "last_seen": "2026-12-23T06:27:24.817643+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-23T06:26:44.757254+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:7524448410",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:7524448410"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 13
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "9056011052": {
+      "_id": 9056011052,
+      "name": "I 🫂",
+      "username": "keshav_v1",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-23T06:57:12.834019+00:00",
+      "last_seen": "2026-12-23T06:57:12.834184+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "9020023044": {
+      "_id": 9020023044,
+      "name": "Dhiru",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-23T07:14:08.516793+00:00",
+      "last_seen": "2026-12-23T07:14:08.516817+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "7113329580": {
+      "_id": 7113329580,
+      "name": "FREE FIRE VIP LIKE",
+      "username": "EVOLEGENDLIVE",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-23T08:23:12.596943+00:00",
+      "last_seen": "2026-12-23T08:23:12.596967+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "6341103048": {
+      "_id": 6341103048,
+      "name": "£Apex warriors£",
+      "username": "Aplove0001",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-23T08:39:34.007679+00:00",
+      "last_seen": "2026-12-25T15:24:05.101055+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 3,
+        "logins": 42
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "9252094720": {
+      "_id": 9252094720,
+      "name": "Ashabul",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-23T09:12:40.885187+00:00",
+      "last_seen": "2026-12-23T09:14:04.718377+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 4
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8411301641": {
+      "_id": 8411301641,
+      "name": "Aryan",
+      "username": "Aryandhillon00",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-23T12:12:14.188303+00:00",
+      "last_seen": "2026-12-23T12:12:26.676324+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 4
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "7232557999": {
+      "_id": 7232557999,
+      "name": "Kuldeep",
+      "username": "Guri0012",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-23T15:34:12.336605+00:00",
+      "last_seen": "2026-12-23T15:34:12.336627+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "9202371756": {
+      "_id": 9202371756,
+      "name": "Sachin",
+      "username": "sk_broth",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-23T21:18:18.908827+00:00",
+      "last_seen": "2026-12-23T21:18:18.908853+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "9225258307": {
+      "_id": 9225258307,
+      "name": "Harsh",
+      "username": "toxicxjaat",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-24T07:27:22.070691+00:00",
+      "last_seen": "2026-12-24T07:27:22.070715+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8954262372": {
+      "_id": 8954262372,
+      "name": "𝗩𝗼𝘅𝘇𝘂 𝗥𝗲𝘅",
+      "username": "Voxzu_rex",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-24T07:45:53.207304+00:00",
+      "last_seen": "2026-12-25T14:22:17.264627+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 2
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8403143291": {
+      "_id": 8403143291,
+      "name": "Mooñ",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-24T08:18:58.901333+00:00",
+      "last_seen": "2026-12-24T08:19:31.248157+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 2
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "9255492819": {
+      "_id": 9255492819,
+      "name": "乂 AYAAN CODER 乂",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-24T09:01:50.064570+00:00",
+      "last_seen": "2026-12-25T15:03:55.811673+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 2
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8418284588": {
+      "_id": 8418284588,
+      "name": "LUCI_ERAA",
+      "username": "Luci_7",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-24T10:57:12.343241+00:00",
+      "last_seen": "2026-12-24T10:59:13.168511+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 2,
+        "logins": 12
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8709893303": {
+      "_id": 8709893303,
+      "name": "𝘼𝙃𝙈𝙀𝘿 ᥊ ᴅᴇᴠ",
+      "username": "ahmadxdev1",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-24T22:53:04.023267+00:00",
+      "last_seen": "2026-12-24T23:00:24.441887+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 20.0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [
+        {
+          "id": "ct00001",
+          "ts": "2026-12-24T22:59:16.375911+00:00",
+          "type": "credit",
+          "kind": "redeem_code",
+          "amount": 20.0,
+          "balance": 20.0,
+          "ref": "CREDIT262D7074:8709893303",
+          "note": "Redeem code CREDIT262D7074"
+        }
+      ],
+      "coin_refs": [
+        "redeem_code:CREDIT262D7074:8709893303"
+      ],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 30
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "6696768102": {
+      "_id": 6696768102,
+      "name": "Nuvex mg",
+      "username": "Nuvexmg",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-25T01:10:52.298552+00:00",
+      "last_seen": "2026-12-25T01:11:11.192721+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 4
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "7471068877": {
+      "_id": 7471068877,
+      "name": "×͜× Ɱrr Aᴍɪᴛ",
+      "username": "Amitkum9404",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-25T02:26:13.740830+00:00",
+      "last_seen": "2026-12-25T14:36:15.599485+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 1,
+        "logins": 7
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8692811690": {
+      "_id": 8692811690,
+      "name": "ℙℝ𝕆𝕄𝕆 𝕂𝕀ℕ𝔾... ❤️",
+      "username": "DANISH_X_AURA",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:03:51.816618+00:00",
+      "joined": "2026-12-25T07:56:21.891196+00:00",
+      "last_seen": "2026-12-25T07:56:48.035146+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 3
+      },
+      "free_slot_reminded": false,
+      "free_slot_expired": false
+    },
+    "8008115127": {
+      "_id": 8008115127,
+      "name": "LUCKY",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:16:15.673246+00:00",
+      "joined": "2026-12-25T14:16:15.673303+00:00",
+      "last_seen": "2026-12-25T14:18:39.094987+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 24
+      }
+    },
+    "7256543094": {
+      "_id": 7256543094,
+      "name": "Insaan",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:16:35.157958+00:00",
+      "joined": "2026-12-25T14:16:35.158002+00:00",
+      "last_seen": "2026-12-25T14:16:35.158006+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9088969804": {
+      "_id": 9088969804,
+      "name": "CODEX",
+      "username": "pOkhY2027",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:17:15.906010+00:00",
+      "joined": "2026-12-25T14:17:15.906042+00:00",
+      "last_seen": "2026-12-25T14:17:15.906044+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "6452869652": {
+      "_id": 6452869652,
+      "name": "Decoded nikhil",
+      "username": "Decoxed_nxkhil0",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:20:31.071433+00:00",
+      "joined": "2026-12-25T14:20:31.071465+00:00",
+      "last_seen": "2026-12-25T14:41:44.467425+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 11
+      }
+    },
+    "8500646695": {
+      "_id": 8500646695,
+      "name": "{REHAN} DMR",
+      "username": "REHAN_THA_BANNER",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:36:08.079407+00:00",
+      "joined": "2026-12-25T14:36:08.079439+00:00",
+      "last_seen": "2026-12-25T14:53:31.812169+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 1,
+        "logins": 7
+      }
+    },
+    "9262957046": {
+      "_id": 9262957046,
+      "name": "‌N‌‌‌‌‌",
+      "username": "Sggfghnhdij",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:41:50.583895+00:00",
+      "joined": "2026-12-25T14:41:50.583961+00:00",
+      "last_seen": "2026-12-25T14:41:50.583966+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9176657783": {
+      "_id": 9176657783,
+      "name": "‌‌Ali hossin",
+      "username": "Alihossin8Razaye",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:41:52.387361+00:00",
+      "joined": "2026-12-25T14:41:52.387397+00:00",
+      "last_seen": "2026-12-25T14:41:52.387406+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9083747413": {
+      "_id": 9083747413,
+      "name": "‌‌Space",
+      "username": "xti6p184",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:41:59.162708+00:00",
+      "joined": "2026-12-25T14:41:59.162749+00:00",
+      "last_seen": "2026-12-25T14:41:59.162752+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9128603520": {
+      "_id": 9128603520,
+      "name": "‌‌Behzad‌‌",
+      "username": "Behzapd",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:18.003684+00:00",
+      "joined": "2026-12-25T14:42:18.003719+00:00",
+      "last_seen": "2026-12-25T14:42:18.003722+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9279660985": {
+      "_id": 9279660985,
+      "name": "ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ⃝ᡃ",
+      "username": "aaaa7917l0",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:20.171719+00:00",
+      "joined": "2026-12-25T14:42:20.171748+00:00",
+      "last_seen": "2026-12-25T14:42:20.171750+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9191533660": {
+      "_id": 9191533660,
+      "name": "‌‌‌,’,’‌‌‌",
+      "username": "bbbbbbhk8bbvvhss",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:24.996222+00:00",
+      "joined": "2026-12-25T14:42:24.996255+00:00",
+      "last_seen": "2026-12-25T14:42:24.996257+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9182670685": {
+      "_id": 9182670685,
+      "name": "‌‌‌‌🐾Al‌‌",
+      "username": "Mr_irajn3",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:25.255326+00:00",
+      "joined": "2026-12-25T14:42:25.255366+00:00",
+      "last_seen": "2026-12-25T14:42:25.255369+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9299457690": {
+      "_id": 9299457690,
+      "name": "‌‌‌‌‌Hamid‌‌‌‌",
+      "username": "Aamirh2amid",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:26.226053+00:00",
+      "joined": "2026-12-25T14:42:26.226094+00:00",
+      "last_seen": "2026-12-25T14:42:26.226097+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9047402541": {
+      "_id": 9047402541,
+      "name": "‌‌Aidaw‌",
+      "username": "lady_aidtaw",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:27.202161+00:00",
+      "joined": "2026-12-25T14:42:27.202208+00:00",
+      "last_seen": "2026-12-25T14:42:27.202214+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9213927473": {
+      "_id": 9213927473,
+      "name": "‌‌‌‌‌ممد‌‌‌‌",
+      "username": "Mohmm0kcod6082",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:31.055567+00:00",
+      "joined": "2026-12-25T14:42:31.055596+00:00",
+      "last_seen": "2026-12-25T14:42:31.055598+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "8869408468": {
+      "_id": 8869408468,
+      "name": "‌‌‌‌‌رضا کلهری‌‌‌‌‌",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:31.652707+00:00",
+      "joined": "2026-12-25T14:42:31.652741+00:00",
+      "last_seen": "2026-12-25T14:42:31.652750+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9037677575": {
+      "_id": 9037677575,
+      "name": "‌‌‌‌‌Hasan‌‌‌‌‌",
+      "username": "Hasanghholami",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:32.561953+00:00",
+      "joined": "2026-12-25T14:42:32.563069+00:00",
+      "last_seen": "2026-12-25T14:42:32.563081+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9239372165": {
+      "_id": 9239372165,
+      "name": "‌‌‌‌‌Alireza‌‌‌‌‌",
+      "username": "Allireza1381f",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:33.631617+00:00",
+      "joined": "2026-12-25T14:42:33.631683+00:00",
+      "last_seen": "2026-12-25T14:42:33.631688+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9151017851": {
+      "_id": 9151017851,
+      "name": "‌‌‌Mehdi‌‌‌‌‌",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:34.595640+00:00",
+      "joined": "2026-12-25T14:42:34.595679+00:00",
+      "last_seen": "2026-12-25T14:42:34.595683+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "8820113637": {
+      "_id": 8820113637,
+      "name": "‌‌REZA‌‌‌‌",
+      "username": "reza5202520",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:36.283941+00:00",
+      "joined": "2026-12-25T14:42:36.284711+00:00",
+      "last_seen": "2026-12-25T14:42:36.284720+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9121831049": {
+      "_id": 9121831049,
+      "name": "‌‌‌huşeng‌",
+      "username": "Houshang27hkh",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:39.658826+00:00",
+      "joined": "2026-12-25T14:42:39.658867+00:00",
+      "last_seen": "2026-12-25T14:42:39.658871+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "7101369720": {
+      "_id": 7101369720,
+      "name": "Rooter",
+      "username": "Rooter018",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:40.511364+00:00",
+      "joined": "2026-12-25T14:42:40.511405+00:00",
+      "last_seen": "2026-12-25T14:42:41.388893+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": 6452869652,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 2
+      }
+    },
+    "9080539151": {
+      "_id": 9080539151,
+      "name": "Mohammad Rezw‌‌‌",
+      "username": "M_h_m_7d1385",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:45.707666+00:00",
+      "joined": "2026-12-25T14:42:45.707706+00:00",
+      "last_seen": "2026-12-25T14:42:45.707710+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9227996643": {
+      "_id": 9227996643,
+      "name": "‌‌Abozar Moohammadi‌‌‌",
+      "username": "AbozarfMoohammadi",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:45.819604+00:00",
+      "joined": "2026-12-25T14:42:45.819690+00:00",
+      "last_seen": "2026-12-25T14:42:45.819695+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9123010071": {
+      "_id": 9123010071,
+      "name": "‌‌‌Mahsa.m.gh‌‌‌‌",
+      "username": "M00000001y11",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:46.874827+00:00",
+      "joined": "2026-12-25T14:42:46.874863+00:00",
+      "last_seen": "2026-12-25T14:42:46.874866+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "8559489894": {
+      "_id": 8559489894,
+      "name": "گرگە چاوشین‌‌‌‌",
+      "username": "afrmianbokane",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:48.183091+00:00",
+      "joined": "2026-12-25T14:42:48.183130+00:00",
+      "last_seen": "2026-12-25T14:42:48.183134+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9121732789": {
+      "_id": 9121732789,
+      "name": "‌,‌",
+      "username": "alirezazo5hirei1234",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:52.000775+00:00",
+      "joined": "2026-12-25T14:42:52.000804+00:00",
+      "last_seen": "2026-12-25T14:42:52.000807+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "8760670669": {
+      "_id": 8760670669,
+      "name": "‌‌Ara",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:52.545623+00:00",
+      "joined": "2026-12-25T14:42:52.545669+00:00",
+      "last_seen": "2026-12-25T14:42:52.545674+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "8918670146": {
+      "_id": 8918670146,
+      "name": "Saeed‌",
+      "username": "s_m_r_i137r0",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:53.049665+00:00",
+      "joined": "2026-12-25T14:42:53.049712+00:00",
+      "last_seen": "2026-12-25T14:42:53.049721+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9123222004": {
+      "_id": 9123222004,
+      "name": "‌‌Ayda‌‌",
+      "username": "ay_da_b0ehzadi",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:53.360615+00:00",
+      "joined": "2026-12-25T14:42:53.360967+00:00",
+      "last_seen": "2026-12-25T14:42:53.360990+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9265201706": {
+      "_id": 9265201706,
+      "name": "‌G🦭‌‌‌‌",
+      "username": "GSaadnat",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:56.383494+00:00",
+      "joined": "2026-12-25T14:42:56.383526+00:00",
+      "last_seen": "2026-12-25T14:42:56.383529+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9281572996": {
+      "_id": 9281572996,
+      "name": "‌‌‌‌نسرین",
+      "username": "noe8i_oskui",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:42:58.255095+00:00",
+      "joined": "2026-12-25T14:42:58.255136+00:00",
+      "last_seen": "2026-12-25T14:42:58.255139+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9162622430": {
+      "_id": 9162622430,
+      "name": "‌‌‌‌‌مهدی‌‌‌‌",
+      "username": "beastko_net",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:01.872868+00:00",
+      "joined": "2026-12-25T14:43:01.872911+00:00",
+      "last_seen": "2026-12-25T14:43:01.872914+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9133130483": {
+      "_id": 9133130483,
+      "name": "Ara‌‌‌‌",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:03.248115+00:00",
+      "joined": "2026-12-25T14:43:03.248164+00:00",
+      "last_seen": "2026-12-25T14:43:03.248170+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9240918959": {
+      "_id": 9240918959,
+      "name": "‌.‌‌",
+      "username": "raogh_0565",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:05.581467+00:00",
+      "joined": "2026-12-25T14:43:05.581504+00:00",
+      "last_seen": "2026-12-25T14:43:05.581507+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "8975634475": {
+      "_id": 8975634475,
+      "name": "‌Sina",
+      "username": "Si_na_s0f",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:12.454314+00:00",
+      "joined": "2026-12-25T14:43:12.454855+00:00",
+      "last_seen": "2026-12-25T14:43:12.454861+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9273839639": {
+      "_id": 9273839639,
+      "name": "‌ali‌‌‌",
+      "username": "Ali_Tallebi_sh",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:13.488933+00:00",
+      "joined": "2026-12-25T14:43:13.491196+00:00",
+      "last_seen": "2026-12-25T14:43:13.491248+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9166753744": {
+      "_id": 9166753744,
+      "name": "‌‌‌سهیل‌‌‌‌‌",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:13.538640+00:00",
+      "joined": "2026-12-25T14:43:13.538686+00:00",
+      "last_seen": "2026-12-25T14:43:13.538691+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9003451635": {
+      "_id": 9003451635,
+      "name": "‌‌‌.‌‌‌‌",
+      "username": "Sbsj7sjg",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:14.063175+00:00",
+      "joined": "2026-12-25T14:43:14.063211+00:00",
+      "last_seen": "2026-12-25T14:43:14.063214+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "8865968367": {
+      "_id": 8865968367,
+      "name": "‌‌‌‌Ahmad‌‌‌‌‌",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:14.164298+00:00",
+      "joined": "2026-12-25T14:43:14.164376+00:00",
+      "last_seen": "2026-12-25T14:43:14.164381+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9083864910": {
+      "_id": 9083864910,
+      "name": "‌‌‌‌‌>:)‌‌‌‌‌",
+      "username": "Capta1in_Amirreza",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:18.964862+00:00",
+      "joined": "2026-12-25T14:43:18.964897+00:00",
+      "last_seen": "2026-12-25T14:43:18.964901+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9204032083": {
+      "_id": 9204032083,
+      "name": "‌‌‌‌‌زکیه‌‌‌‌‌",
+      "username": "Afsdfmghh",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:20.088485+00:00",
+      "joined": "2026-12-25T14:43:20.088551+00:00",
+      "last_seen": "2026-12-25T14:43:20.088556+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9170865742": {
+      "_id": 9170865742,
+      "name": "‌‌‌‌Activate‌‌‌‌",
+      "username": "Actisvate",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:20.576502+00:00",
+      "joined": "2026-12-25T14:43:20.576538+00:00",
+      "last_seen": "2026-12-25T14:43:20.576542+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9075855850": {
+      "_id": 9075855850,
+      "name": "Hamed‌‌‌",
+      "username": "hameddesmaeili0798",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:23.387950+00:00",
+      "joined": "2026-12-25T14:43:23.388060+00:00",
+      "last_seen": "2026-12-25T14:43:23.388065+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9093066315": {
+      "_id": 9093066315,
+      "name": "‌‌‌mh‌",
+      "username": "Mojtsaba81r",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:23.986969+00:00",
+      "joined": "2026-12-25T14:43:23.987007+00:00",
+      "last_seen": "2026-12-25T14:43:23.987010+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "8766577582": {
+      "_id": 8766577582,
+      "name": "‌‌‌عباس‌‌‌",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:27.273150+00:00",
+      "joined": "2026-12-25T14:43:27.273189+00:00",
+      "last_seen": "2026-12-25T14:43:27.273193+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9217992800": {
+      "_id": 9217992800,
+      "name": "‌.‌‌‌‌",
+      "username": "Amirq_khabbaz75",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:27.897057+00:00",
+      "joined": "2026-12-25T14:43:27.897090+00:00",
+      "last_seen": "2026-12-25T14:43:27.897093+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9155088632": {
+      "_id": 9155088632,
+      "name": "‌‌‌‌shah5611‌‌",
+      "username": "shah50611",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:28.382134+00:00",
+      "joined": "2026-12-25T14:43:28.382178+00:00",
+      "last_seen": "2026-12-25T14:43:28.382181+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "8918806238": {
+      "_id": 8918806238,
+      "name": "‌‌‌‌‌🌱‌‌",
+      "username": "DBiya_ati",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:29.598393+00:00",
+      "joined": "2026-12-25T14:43:29.598478+00:00",
+      "last_seen": "2026-12-25T14:43:29.598483+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9033257505": {
+      "_id": 9033257505,
+      "name": "‌‌Arshia‌‌‌‌",
+      "username": "Helia17294",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:30.906951+00:00",
+      "joined": "2026-12-25T14:43:30.906998+00:00",
+      "last_seen": "2026-12-25T14:43:30.907007+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "8358091981": {
+      "_id": 8358091981,
+      "name": "‌‌‌baran‌‌‌‌‌",
+      "username": "b7aran139777",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:31.566145+00:00",
+      "joined": "2026-12-25T14:43:31.567358+00:00",
+      "last_seen": "2026-12-25T14:43:31.567369+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9069264841": {
+      "_id": 9069264841,
+      "name": "‌‌‌Eng👷🌇🏗️‌‌‌‌",
+      "username": "jubi2lanty",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:36.209573+00:00",
+      "joined": "2026-12-25T14:43:36.209616+00:00",
+      "last_seen": "2026-12-25T14:43:36.209624+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9062474392": {
+      "_id": 9062474392,
+      "name": "‌‌Ali‌‌‌‌‌",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:42.063630+00:00",
+      "joined": "2026-12-25T14:43:42.063681+00:00",
+      "last_seen": "2026-12-25T14:43:42.063685+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9148859136": {
+      "_id": 9148859136,
+      "name": "‌Reza‌‌‌‌‌",
+      "username": "RH57566",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:43.165253+00:00",
+      "joined": "2026-12-25T14:43:43.165294+00:00",
+      "last_seen": "2026-12-25T14:43:43.165300+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9050796436": {
+      "_id": 9050796436,
+      "name": "@ SEAVASH.SEFI51‌‌‌‌‌",
+      "username": "SELAVASHSEFI51",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:44.748584+00:00",
+      "joined": "2026-12-25T14:43:44.748619+00:00",
+      "last_seen": "2026-12-25T14:43:44.748622+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9227421257": {
+      "_id": 9227421257,
+      "name": "‌Arta‌‌‌",
+      "username": "JDHDUJ1KU",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:44.984428+00:00",
+      "joined": "2026-12-25T14:43:44.984466+00:00",
+      "last_seen": "2026-12-25T14:43:44.984469+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9245642736": {
+      "_id": 9245642736,
+      "name": "‌‌‌‌‌یادگار کسو کارم‌‌",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:46.868730+00:00",
+      "joined": "2026-12-25T14:43:46.868798+00:00",
+      "last_seen": "2026-12-25T14:43:46.868806+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9296334248": {
+      "_id": 9296334248,
+      "name": "سیاوش",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:49.551202+00:00",
+      "joined": "2026-12-25T14:43:49.551243+00:00",
+      "last_seen": "2026-12-25T14:43:49.551248+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9207963787": {
+      "_id": 9207963787,
+      "name": "‌‌Ma‌‌‌",
+      "username": "Mamhby",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:49.916418+00:00",
+      "joined": "2026-12-25T14:43:49.916452+00:00",
+      "last_seen": "2026-12-25T14:43:49.916455+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9243494226": {
+      "_id": 9243494226,
+      "name": "‌‌‌‌‌عصیانگر🗣️🔇‌‌",
+      "username": "khoade7sham07",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:51.008186+00:00",
+      "joined": "2026-12-25T14:43:51.008235+00:00",
+      "last_seen": "2026-12-25T14:43:51.008240+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9207393886": {
+      "_id": 9207393886,
+      "name": "‌‌‌‌$XAmir hoosein",
+      "username": "Amirhose8in2130",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:51.176147+00:00",
+      "joined": "2026-12-25T14:43:51.176183+00:00",
+      "last_seen": "2026-12-25T14:43:51.176281+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9288692740": {
+      "_id": 9288692740,
+      "name": "‌‌‌Fateme . Godarzi",
+      "username": "FatemeGodar6zi",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:51.526359+00:00",
+      "joined": "2026-12-25T14:43:51.527083+00:00",
+      "last_seen": "2026-12-25T14:43:51.527103+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9055753859": {
+      "_id": 9055753859,
+      "name": "‌خلیل آپو‌",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:51.671177+00:00",
+      "joined": "2026-12-25T14:43:51.671221+00:00",
+      "last_seen": "2026-12-25T14:43:51.671224+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "8642048006": {
+      "_id": 8642048006,
+      "name": "داوود‌‌‌‌",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:52.529544+00:00",
+      "joined": "2026-12-25T14:43:52.529579+00:00",
+      "last_seen": "2026-12-25T14:43:52.529581+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9043889342": {
+      "_id": 9043889342,
+      "name": "‌‌Aryamehr‌‌‌",
+      "username": "Aryamehrpa4hlavi",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:43:56.300159+00:00",
+      "joined": "2026-12-25T14:43:56.300199+00:00",
+      "last_seen": "2026-12-25T14:43:56.300203+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9269875938": {
+      "_id": 9269875938,
+      "name": "‌‌‌‌ØWĒN‌‌‌‌",
+      "username": "dwark_eowen",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:03.458108+00:00",
+      "joined": "2026-12-25T14:44:03.458139+00:00",
+      "last_seen": "2026-12-25T14:44:03.458402+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9295197424": {
+      "_id": 9295197424,
+      "name": "‌الهی به امید تو",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:05.369722+00:00",
+      "joined": "2026-12-25T14:44:05.369757+00:00",
+      "last_seen": "2026-12-25T14:44:05.369760+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9079627502": {
+      "_id": 9079627502,
+      "name": "‌‌Farxzane‌‌‌",
+      "username": "farxza9ne",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:07.814900+00:00",
+      "joined": "2026-12-25T14:44:07.814934+00:00",
+      "last_seen": "2026-12-25T14:44:07.814937+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9084902001": {
+      "_id": 9084902001,
+      "name": "‌‌‌‌Hi.404",
+      "username": "Mardan5eazadeh",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:10.845120+00:00",
+      "joined": "2026-12-25T14:44:10.845150+00:00",
+      "last_seen": "2026-12-25T14:44:10.845152+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9017287418": {
+      "_id": 9017287418,
+      "name": "💞‌‌",
+      "username": "N_eg1bini87",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:15.214595+00:00",
+      "joined": "2026-12-25T14:44:15.214627+00:00",
+      "last_seen": "2026-12-25T14:44:15.214630+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9247877978": {
+      "_id": 9247877978,
+      "name": "‌جلال بهنام‌‌‌‌",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:15.393319+00:00",
+      "joined": "2026-12-25T14:44:15.393359+00:00",
+      "last_seen": "2026-12-25T14:44:15.393362+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9261092097": {
+      "_id": 9261092097,
+      "name": "‌‌Sami",
+      "username": "SamiKeshtliban",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:16.057928+00:00",
+      "joined": "2026-12-25T14:44:16.057968+00:00",
+      "last_seen": "2026-12-25T14:44:16.057972+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9207447339": {
+      "_id": 9207447339,
+      "name": "‌‌مسعود‌",
+      "username": "masuodghader8i71",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:16.805770+00:00",
+      "joined": "2026-12-25T14:44:16.805815+00:00",
+      "last_seen": "2026-12-25T14:44:16.805819+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9054163982": {
+      "_id": 9054163982,
+      "name": "‌Ali‌‌‌",
+      "username": "Aliltu",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:17.271551+00:00",
+      "joined": "2026-12-25T14:44:17.271592+00:00",
+      "last_seen": "2026-12-25T14:44:17.271596+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9147402310": {
+      "_id": 9147402310,
+      "name": "‌‌farzad‌",
+      "username": "far3zad",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:17.592921+00:00",
+      "joined": "2026-12-25T14:44:17.592954+00:00",
+      "last_seen": "2026-12-25T14:44:17.592957+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9168145892": {
+      "_id": 9168145892,
+      "name": "‌علی",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:19.914880+00:00",
+      "joined": "2026-12-25T14:44:19.914915+00:00",
+      "last_seen": "2026-12-25T14:44:19.914918+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9161854094": {
+      "_id": 9161854094,
+      "name": "‌ℳ‌‌‌",
+      "username": "kshisksnlj",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:27.503100+00:00",
+      "joined": "2026-12-25T14:44:27.503136+00:00",
+      "last_seen": "2026-12-25T14:44:27.503138+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9180915499": {
+      "_id": 9180915499,
+      "name": "‌‌I'm King👑‌‌‌‌‌",
+      "username": "Zzz1lazem",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:28.065370+00:00",
+      "joined": "2026-12-25T14:44:28.065409+00:00",
+      "last_seen": "2026-12-25T14:44:28.065412+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9109317608": {
+      "_id": 9109317608,
+      "name": "‌سورنا‌‌‌‌",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:28.454018+00:00",
+      "joined": "2026-12-25T14:44:28.454063+00:00",
+      "last_seen": "2026-12-25T14:44:28.454066+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9005296259": {
+      "_id": 9005296259,
+      "name": "‌‌‌‌‌leila‌‌‌‌",
+      "username": "onlidne_shop_sumiya",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:28.812818+00:00",
+      "joined": "2026-12-25T14:44:28.812855+00:00",
+      "last_seen": "2026-12-25T14:44:28.812859+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9290870334": {
+      "_id": 9290870334,
+      "name": "‌‌‌‌RADAN",
+      "username": "am1irradann",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:29.651515+00:00",
+      "joined": "2026-12-25T14:44:29.651560+00:00",
+      "last_seen": "2026-12-25T14:44:29.651564+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9258546917": {
+      "_id": 9258546917,
+      "name": "‌‌‌وحید‌",
+      "username": "Vahidm5osavi70",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:31.193156+00:00",
+      "joined": "2026-12-25T14:44:31.193190+00:00",
+      "last_seen": "2026-12-25T14:44:31.193193+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9244552426": {
+      "_id": 9244552426,
+      "name": "‌‌‌‌اسماعیل‌‌‌‌",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:43.372905+00:00",
+      "joined": "2026-12-25T14:44:43.372930+00:00",
+      "last_seen": "2026-12-25T14:44:43.372933+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "8721827839": {
+      "_id": 8721827839,
+      "name": "‌‌رعنا‌‌",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:43.509160+00:00",
+      "joined": "2026-12-25T14:44:43.509201+00:00",
+      "last_seen": "2026-12-25T14:44:43.509203+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9111758628": {
+      "_id": 9111758628,
+      "name": "fatemeh",
+      "username": "fatemehkPooldipoor",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:45.218234+00:00",
+      "joined": "2026-12-25T14:44:45.218267+00:00",
+      "last_seen": "2026-12-25T14:44:45.218269+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9171575880": {
+      "_id": 9171575880,
+      "name": "‌‌A6671‌‌",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:46.344051+00:00",
+      "joined": "2026-12-25T14:44:46.344085+00:00",
+      "last_seen": "2026-12-25T14:44:46.344088+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9287920349": {
+      "_id": 9287920349,
+      "name": "Amiri‌‌‌‌‌",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:48.788567+00:00",
+      "joined": "2026-12-25T14:44:48.788606+00:00",
+      "last_seen": "2026-12-25T14:44:48.788611+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9221855766": {
+      "_id": 9221855766,
+      "name": "‌‌‌‌‌Farhad‌",
+      "username": "Far7hadKhorrami",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:52.675375+00:00",
+      "joined": "2026-12-25T14:44:52.675422+00:00",
+      "last_seen": "2026-12-25T14:44:52.675425+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9278467913": {
+      "_id": 9278467913,
+      "name": "‌‌....‌‌‌‌",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:52.794758+00:00",
+      "joined": "2026-12-25T14:44:52.794797+00:00",
+      "last_seen": "2026-12-25T14:44:52.794801+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9284563613": {
+      "_id": 9284563613,
+      "name": "‌‌‌‌Meh61‌‌‌",
+      "username": "Meh61095",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:53.845541+00:00",
+      "joined": "2026-12-25T14:44:53.845638+00:00",
+      "last_seen": "2026-12-25T14:44:53.845644+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9088466225": {
+      "_id": 9088466225,
+      "name": ".‌‌‌‌‌",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:54.110216+00:00",
+      "joined": "2026-12-25T14:44:54.110257+00:00",
+      "last_seen": "2026-12-25T14:44:54.110261+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9056451803": {
+      "_id": 9056451803,
+      "name": "‌‌‌‌akram‌‌",
+      "username": "akr0amsafarpour",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:55.964535+00:00",
+      "joined": "2026-12-25T14:44:55.964577+00:00",
+      "last_seen": "2026-12-25T14:44:55.964579+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9224485150": {
+      "_id": 9224485150,
+      "name": "‌‌Raha‌‌",
+      "username": "R4ahaj",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:44:58.464708+00:00",
+      "joined": "2026-12-25T14:44:58.464746+00:00",
+      "last_seen": "2026-12-25T14:44:58.464750+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9207337265": {
+      "_id": 9207337265,
+      "name": "‌꧁𝐀𝓛Ｉ꧂‌‌‌‌‌",
+      "username": "Arminnnbsnnnnnnmtn",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:45:01.422917+00:00",
+      "joined": "2026-12-25T14:45:01.422967+00:00",
+      "last_seen": "2026-12-25T14:45:01.422972+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9032075246": {
+      "_id": 9032075246,
+      "name": "‌Mehrnasab‌",
+      "username": "Mehr7nasab",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:45:03.176973+00:00",
+      "joined": "2026-12-25T14:45:03.177014+00:00",
+      "last_seen": "2026-12-25T14:45:03.177018+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9025887875": {
+      "_id": 9025887875,
+      "name": "‌‌⁪ᯏ𝑴𝒊𝓵𝓪𝒹 ᭄‌‌‌",
+      "username": "mhila1dpht",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:45:05.983277+00:00",
+      "joined": "2026-12-25T14:45:05.983312+00:00",
+      "last_seen": "2026-12-25T14:45:05.983316+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9185067709": {
+      "_id": 9185067709,
+      "name": "‌Amir‌‌‌‌‌",
+      "username": "amirkolushki1363",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:45:14.993955+00:00",
+      "joined": "2026-12-25T14:45:14.994002+00:00",
+      "last_seen": "2026-12-25T14:45:14.994006+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9049786639": {
+      "_id": 9049786639,
+      "name": "‌♡",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:45:16.425479+00:00",
+      "joined": "2026-12-25T14:45:16.425513+00:00",
+      "last_seen": "2026-12-25T14:45:16.425517+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9004059187": {
+      "_id": 9004059187,
+      "name": "‌Kosar shoeybi‌‌‌",
+      "username": "Kosharshoeybi",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:45:16.577262+00:00",
+      "joined": "2026-12-25T14:45:16.577295+00:00",
+      "last_seen": "2026-12-25T14:45:16.577297+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9204405005": {
+      "_id": 9204405005,
+      "name": "اسی♡♡",
+      "username": "Vafaj66310",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:45:18.288956+00:00",
+      "joined": "2026-12-25T14:45:18.289031+00:00",
+      "last_seen": "2026-12-25T14:45:18.289035+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9093946654": {
+      "_id": 9093946654,
+      "name": "‌‌Samadi.m‌‌",
+      "username": "Samadii8i75",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:45:21.814881+00:00",
+      "joined": "2026-12-25T14:45:21.814919+00:00",
+      "last_seen": "2026-12-25T14:45:21.814922+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9090590803": {
+      "_id": 9090590803,
+      "name": "‌‌‌مرتضی‌‌‌‌",
+      "username": "mortezamirsyhamsi0592",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:45:25.123195+00:00",
+      "joined": "2026-12-25T14:45:25.123233+00:00",
+      "last_seen": "2026-12-25T14:45:25.123236+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9285776529": {
+      "_id": 9285776529,
+      "name": "‌‌‌‌‌..‌",
+      "username": "nibima_03",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:45:26.964521+00:00",
+      "joined": "2026-12-25T14:45:26.964561+00:00",
+      "last_seen": "2026-12-25T14:45:26.964564+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9006585720": {
+      "_id": 9006585720,
+      "name": "‌?‌‌",
+      "username": "A4fuoS",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:45:28.927659+00:00",
+      "joined": "2026-12-25T14:45:28.927706+00:00",
+      "last_seen": "2026-12-25T14:45:28.927710+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9104405648": {
+      "_id": 9104405648,
+      "name": "‌‌mahdi law‌‌",
+      "username": "mahidi_laww",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:45:31.008255+00:00",
+      "joined": "2026-12-25T14:45:31.008303+00:00",
+      "last_seen": "2026-12-25T14:45:31.008311+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9063754762": {
+      "_id": 9063754762,
+      "name": "soleymanalibeyk‌‌",
+      "username": "S_zoleyman0",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:45:31.362400+00:00",
+      "joined": "2026-12-25T14:45:31.362479+00:00",
+      "last_seen": "2026-12-25T14:45:31.362484+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9170342855": {
+      "_id": 9170342855,
+      "name": "Sin‌‌",
+      "username": "SMinaSadeqi",
+      "plan": "free",
+      "plan_expires": "2027-01-01T14:45:32.799623+00:00",
+      "joined": "2026-12-25T14:45:32.803643+00:00",
+      "last_seen": "2026-12-25T14:45:32.803672+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "7275943377": {
+      "_id": 7275943377,
+      "name": "꧁𓆩『𝑴𝒖𝒛𝒂𝒎𝒎𝒊𝒍 ❖『𝑪𝒐𝒅𝒆𝒓』𓆪꧂ 𝐃ᴍʀ",
+      "username": "immuzammil",
+      "plan": "free",
+      "plan_expires": "2027-01-01T15:28:04.140704+00:00",
+      "joined": "2026-12-25T15:28:04.140911+00:00",
+      "last_seen": "2026-12-25T15:28:04.140917+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    },
+    "9237587903": {
+      "_id": 9237587903,
+      "name": "Javier",
+      "username": "",
+      "plan": "free",
+      "plan_expires": "2027-01-01T15:33:41.400163+00:00",
+      "joined": "2026-12-25T15:33:41.400433+00:00",
+      "last_seen": "2026-12-25T15:33:41.400442+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": false,
+      "verified_at": null,
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "bot_slots_bonus": 0,
+      "coin_history": [],
+      "coin_refs": [],
+      "referrals": [],
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 1
+      }
+    }
+  },
+  "bots": {
+    "f5f558be9c0c0cff": {
+      "_id": "f5f558be9c0c0cff",
+      "owner": 8660068736,
+      "name": "Hosting_1AM-FIX",
+      "dir": "/app/sandbox/8660068736_f5f558be9c0c0cff",
+      "created": "2026-12-22T20:28:34.580225+00:00",
+      "enc_files": [
+        {
+          "key_id": "rkrIqQ3gZmm1lYHNLL779w",
+          "enc_path": "/app/storage/encfiles/8660068736/1797971315_Hosting_1AM-FIX_py.enc",
+          "filename": "Hosting_1AM-FIX.py",
+          "rel_path": "Hosting_1AM-FIX.py"
+        }
+      ],
+      "env": {},
+      "status": "crashed",
+      "cron": {},
+      "gh_synced_at": 1798120348,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-23T04:04:19.624959+00:00",
+      "last_error": "             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/sandbox/8660068736_f5f558be9c0c0cff/Hosting_1AM-FIX.py\", line 226, in start_command\n    bot.send_message(uid, welcome, reply_markup=control_buttons())\n                                                ^^^^^^^^^^^^^^^^^\n  File \"/app/sandbox/8660068736_f5f558be9c0c0cff/Hosting_1AM-FIX.py\", line 195, in control_buttons\n    return ReplyKeyboardMarkup(\n           ^^^^^^^^^^^^^^^^^^^^\nTypeError: ReplyKeyboardMarkup.__init__() got multiple values for argument 'resize_keyboard'",
+      "last_exit_code": 1,
+      "last_exit_at": "2026-12-23T04:04:20.326139+00:00"
+    },
+    "67cffebb3942849a": {
+      "_id": "67cffebb3942849a",
+      "owner": 5788268046,
+      "name": "money_manager_bot_updated",
+      "dir": "/app/sandbox/5788268046_67cffebb3942849a",
+      "created": "2026-12-23T04:05:19.566934+00:00",
+      "enc_files": [
+        {
+          "key_id": "F_xZjCvyknxu7SNzOJbVTA",
+          "enc_path": "/app/storage/encfiles/5788268046/1797998720_money_manager_bot_updated_py.enc",
+          "filename": "money_manager_bot_updated.py",
+          "rel_path": "money_manager_bot_updated.py"
+        }
+      ],
+      "env": {},
+      "status": "crashed",
+      "cron": {},
+      "gh_synced_at": 1798120355,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-23T04:47:30.183109+00:00",
+      "last_error": "   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 127.9/127.9 kB 246.2 MB/s eta 0:00:00\nDownloading h11-0.16.0-py3-none-any.whl (37 kB)\nDownloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)\n   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 152.3 MB/s eta 0:00:00\nInstalling collected packages: typing_extensions, idna, h11, certifi, httpcore, anyio, httpx, python-telegram-bot\nSuccessfully installed anyio-4.16.0 certifi-2026.11.20 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 idna-3.22 python-telegram-bot-22.8 typing_extensions-4.16.0\n[✓] auto-install done (rc=0)\nBOT_TOKEN সেট করা নেই। Environment variable-এ আপনার Telegram Bot Token দিন।",
+      "last_exit_code": 1,
+      "last_exit_at": "2026-12-23T04:47:30.900691+00:00"
+    },
+    "b8985b7c9798668a": {
+      "_id": "b8985b7c9798668a",
+      "owner": 8665008403,
+      "name": "Download",
+      "dir": "/app/sandbox/8665008403_b8985b7c9798668a",
+      "created": "2026-12-23T08:36:53.524712+00:00",
+      "enc_files": [
+        {
+          "key_id": "bJBEHS2uwlyCBs1Fb4fd4w",
+          "enc_path": "/app/storage/encfiles/8665008403/1798015014_bot_py.enc",
+          "filename": "bot.py",
+          "rel_path": "bot.py"
+        },
+        {
+          "key_id": "N24GkOzCeaoabXLYlzKLeQ",
+          "enc_path": "/app/storage/encfiles/8665008403/1798015015_requirements_txt.enc",
+          "filename": "requirements.txt",
+          "rel_path": "requirements.txt"
+        }
+      ],
+      "env": {},
+      "status": "running",
+      "cron": {},
+      "security_scan": {
+        "verdict": "SUSPICIOUS",
+        "risk_score": 30,
+        "summary": "File type 'requirements.txt' allow nahi hai."
+      },
+      "gh_synced_at": 1798120363,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-24T15:43:58.173605+00:00",
+      "last_error": "",
+      "last_exit_code": null,
+      "last_exit_at": "2026-12-23T08:55:54.844065+00:00"
+    },
+    "251ea60f2823105d": {
+      "_id": "251ea60f2823105d",
+      "owner": 9254474315,
+      "name": "premiumhostingbotlav",
+      "dir": "/app/sandbox/9254474315_251ea60f2823105d",
+      "created": "2026-12-24T03:02:15.176387+00:00",
+      "enc_files": [
+        {
+          "key_id": "Z7r17XRmyU3Ir-XUjaCGRg",
+          "enc_path": "/app/storage/encfiles/9254474315/1798081335_premiumhostingbotlav_py.enc",
+          "filename": "premiumhostingbotlav.py",
+          "rel_path": "premiumhostingbotlav.py"
+        }
+      ],
+      "env": {},
+      "status": "crashed",
+      "cron": {},
+      "gh_synced_at": 1798120380,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-25T02:21:25.844050+00:00",
+      "last_error": "════════════════ START 2026-12-25T02:21:25.358405+00:00 ════════════════\n  File \"/app/sandbox/9254474315_251ea60f2823105d/premiumhostingbotlav.py\", line 1776\n    upt, SystemExit):\n                   ^\nSyntaxError: unmatched ')'",
+      "last_exit_code": 1,
+      "last_exit_at": "2026-12-25T02:21:25.943716+00:00"
+    },
+    "7dbc30df4f9f0bbc": {
+      "_id": "7dbc30df4f9f0bbc",
+      "owner": 8418284588,
+      "name": "dataleakerosint",
+      "dir": "/app/sandbox/8418284588_7dbc30df4f9f0bbc",
+      "created": "2026-12-24T10:59:13.787174+00:00",
+      "enc_files": [
+        {
+          "key_id": "xGC6Fit6XrLCNC4Aia7WDQ",
+          "enc_path": "/app/storage/encfiles/8418284588/1798109954_dataleakerosint_py.enc",
+          "filename": "dataleakerosint.py",
+          "rel_path": "dataleakerosint.py"
+        }
+      ],
+      "env": {},
+      "status": "pending_approval",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "pending"
+    },
+    "83df174d3890892c": {
+      "_id": "83df174d3890892c",
+      "owner": 8418284588,
+      "name": "AfzalOcintBot",
+      "dir": "/app/sandbox/8418284588_83df174d3890892c",
+      "created": "2026-12-24T10:59:13.854648+00:00",
+      "enc_files": [
+        {
+          "key_id": "Em5XL6AdgDV3QnWR9kPJfw",
+          "enc_path": "/app/storage/encfiles/8418284588/1798109954_AfzalOcintBot_py.enc",
+          "filename": "AfzalOcintBot.py",
+          "rel_path": "AfzalOcintBot.py"
+        }
+      ],
+      "env": {},
+      "status": "crashed",
+      "cron": {},
+      "gh_synced_at": 1798120387,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-24T15:44:01.276314+00:00",
+      "last_error": "    await action_cb()\n  File \"/opt/venv/lib/python3.11/site-packages/telegram/ext/_application.py\", line 489, in initialize\n    await self.bot.initialize()\n  File \"/opt/venv/lib/python3.11/site-packages/telegram/ext/_extbot.py\", line 324, in initialize\n    await super().initialize()\n  File \"/opt/venv/lib/python3.11/site-packages/telegram/_bot.py\", line 868, in initialize\n    raise InvalidToken(f\"The token `{self._token}` was rejected by the server.\") from exc\ntelegram.error.InvalidToken: The token `9038293216:AAGURuRclWZ5FS6LQS1yQ6nZAE4ygM_JAKI` was rejected by the server.",
+      "last_exit_code": 1,
+      "last_exit_at": "2026-12-24T15:44:06.076433+00:00"
+    },
+    "152b26f924ee563d": {
+      "_id": "152b26f924ee563d",
+      "owner": 7471068877,
+      "name": "fbedit",
+      "dir": "/app/sandbox/7471068877_152b26f924ee563d",
+      "created": "2026-12-25T02:30:21.624378+00:00",
+      "enc_files": [
+        {
+          "key_id": "bT1vUd8avCXFuoB5-el3nA",
+          "enc_path": "/app/storage/encfiles/7471068877/1798165822_fbedit_py.enc",
+          "filename": "fbedit.py",
+          "rel_path": "fbedit.py"
+        }
+      ],
+      "env": {},
+      "status": "running",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-25T02:33:44.913850+00:00",
+      "last_error": "",
+      "last_exit_code": null
+    },
+    "1a2e1988d8de91ea": {
+      "_id": "1a2e1988d8de91ea",
+      "owner": 8500646695,
+      "name": "dev_ka_bot_hai",
+      "dir": "/app/sandbox/8500646695_1a2e1988d8de91ea",
+      "created": "2026-12-25T14:49:43.539936+00:00",
+      "enc_files": [
+        {
+          "key_id": "k-L1qlH5j9UPqMlr_qBFjg",
+          "enc_path": "/app/storage/encfiles/8500646695/1798210184_dev_ka_bot_hai_py.enc",
+          "filename": "dev.ka.bot.hai.py",
+          "rel_path": "dev.ka.bot.hai.py"
+        }
+      ],
+      "env": {},
+      "status": "stopped",
+      "cron": {},
+      "security_scan": {
+        "verdict": "SUSPICIOUS",
+        "risk_score": 35,
+        "summary": "🔍 File suspicious hai. Admin se manual review karwao."
+      },
+      "gh_synced_at": 0,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-25T14:50:37.000910+00:00",
+      "last_error": "2026-12-25 14:53:19,405 INFO HTTP Request: POST https://api.telegram.org/bot9244392335:AAGYR0gLdGgP-ig7OpOb2_ytysB193Xrzp0/sendMessage \"HTTP/1.1 200 OK\"\n2026-12-25 14:53:19,414 INFO HTTP Request: POST https://api.telegram.org/bot9244392335:AAGYR0gLdGgP-ig7OpOb2_ytysB193Xrzp0/getUpdates \"HTTP/1.1 200 OK\"\n2026-12-25 14:53:19,614 INFO HTTP Request: POST https://api.telegram.org/bot9244392335:AAGYR0gLdGgP-ig7OpOb2_ytysB193Xrzp0/sendMessage \"HTTP/1.1 429 Too Many Requests\"\n2026-12-25 14:53:19,619 ERROR Send text error: Flood control exceeded. Retry in 40 seconds\n2026-12-25 14:53:20,038 INFO HTTP Request: POST https://api.telegram.org/bot9244392335:AAGYR0gLdGgP-ig7OpOb2_ytysB193Xrzp0/sendDocument \"HTTP/1.1 429 Too Many Requests\"\n2026-12-25 14:53:22,885 INFO HTTP Request: POST https://api.telegram.org/bot9244392335:AAGYR0gLdGgP-ig7OpOb2_ytysB193Xrzp0/getUpdates \"HTTP/1.1 200 OK\"\n2026-12-25 14:53:32,498 INFO HTTP Request: POST https://api.telegram.org/bot9244392335:AAGYR0gLdGgP-ig7OpOb2_ytysB193Xrzp0/getUpdates \"HTTP/1.1 200 OK\"\n2026-12-25 14:53:32,499 INFO Application is stopping. This might take a moment.",
+      "last_exit_code": -9,
+      "last_exit_at": "2026-12-25T14:53:35.485206+00:00"
+    },
+    "a7d6fe44a98bb319": {
+      "_id": "a7d6fe44a98bb319",
+      "owner": 7678294644,
+      "name": "damienmain",
+      "dir": "/app/sandbox/7678294644_a7d6fe44a98bb319",
+      "created": "2026-12-25T15:23:47.488197+00:00",
+      "enc_files": [
+        {
+          "key_id": "oF8GHoAmFl0IwHijTMlCdw",
+          "enc_path": "/app/storage/encfiles/7678294644/1798212228_damienmain_py.enc",
+          "filename": "damienmain.py",
+          "rel_path": "damienmain.py"
+        }
+      ],
+      "env": {},
+      "status": "pending_approval",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "pending"
+    },
+    "e213b3eb1e9c8ba3": {
+      "_id": "e213b3eb1e9c8ba3",
+      "owner": 6341103048,
+      "name": "bot_updated",
+      "dir": "/app/sandbox/6341103048_e213b3eb1e9c8ba3",
+      "created": "2026-12-25T15:24:05.192578+00:00",
+      "enc_files": [
+        {
+          "key_id": "cen1eQPW3TV6hGJZX8RcpQ",
+          "enc_path": "/app/storage/encfiles/6341103048/1798212245_bot_updated_py.enc",
+          "filename": "bot_updated.py",
+          "rel_path": "bot_updated.py"
+        }
+      ],
+      "env": {},
+      "status": "running",
+      "cron": {},
+      "gh_synced_at": 0,
+      "approval_status": "approved",
+      "approval_reason": "",
+      "last_started": "2026-12-25T15:25:12.289551+00:00",
+      "last_error": "",
+      "last_exit_code": null
+    }
+  },
+  "payments": [
+    {
+      "id": "301I0Z2H",
+      "uid": 8755911692,
+      "username": "Ethical_hacker1232",
+      "method": "upi",
+      "plan": null,
+      "amount": 20,
+      "status": "approved",
+      "ts": "2026-12-22T16:24:59.481658+00:00",
+      "kind": "credit_topup",
+      "screenshot_file_id": "AgACAgUAAxkBAAIKbGsqpE1l3pu97ngNSk-4TmPKEBAfAAL0FGsbZAlQVXOHLcXg1t5PAQADAgADeQADPQQ",
+      "utr": "445677787754",
+      "created_at": "2026-12-22T16:24:59.481658+00:00",
+      "suggested_credits": 60.0,
+      "credits": 60.0,
+      "coin_rate": 3.0,
+      "coins_credited": 60.0,
+      "approved_by": 8816528707,
+      "approved_at": "2026-12-22T16:25:15.805982+00:00",
+      "updated": "2026-12-22T16:25:15.805987+00:00"
+    },
+    {
+      "id": "JGMO47WW",
+      "uid": 8755911692,
+      "username": "Ethical_hacker1232",
+      "method": "upi",
+      "plan": null,
+      "amount": 100,
+      "status": "approved",
+      "ts": "2026-12-22T16:26:02.708666+00:00",
+      "kind": "credit_topup",
+      "screenshot_file_id": "AgACAgUAAxkBAAIKbGsqpE1l3pu97ngNSk-4TmPKEBAfAAL0FGsbZAlQVXOHLcXg1t5PAQADAgADeQADPQQ",
+      "utr": "456675556449",
+      "created_at": "2026-12-22T16:26:02.708666+00:00",
+      "suggested_credits": 300.0,
+      "credits": 300.0,
+      "coin_rate": 3.0,
+      "coins_credited": 300.0,
+      "approved_by": 8816528707,
+      "approved_at": "2026-12-22T16:26:17.465693+00:00",
+      "updated": "2026-12-22T16:26:17.465701+00:00"
+    }
+  ],
+  "admins": {},
+  "audit": [
+    {
+      "ts": "2026-12-22T12:51:53.780527+00:00",
+      "uid": 8816528707,
+      "action": "owner_backup_sent",
+      "detail": "size=101128 file=himanshu_bothost_complete_backup_20261222_125152.zip"
+    },
+    {
+      "ts": "2026-12-22T12:52:27.710840+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=fb6a205e66575e0f"
+    },
+    {
+      "ts": "2026-12-22T12:53:42.011166+00:00",
+      "uid": 9254474315,
+      "action": "bot_delete",
+      "detail": "bot=fb6a205e66575e0f; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-22T12:55:08.993888+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=eee33bea33c5b111"
+    },
+    {
+      "ts": "2026-12-22T12:56:51.491372+00:00",
+      "uid": 9254474315,
+      "action": "bot_delete",
+      "detail": "bot=eee33bea33c5b111; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-22T12:58:15.182192+00:00",
+      "uid": 9254474315,
+      "action": "bot_download",
+      "detail": "bot=1e738604ad1f6d3d"
+    },
+    {
+      "ts": "2026-12-22T13:00:29.866684+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=1e738604ad1f6d3d"
+    },
+    {
+      "ts": "2026-12-22T13:05:52.180861+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=admin bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T13:06:08.439982+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=main bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T13:07:15.754938+00:00",
+      "uid": 8816528707,
+      "action": "grpv_add",
+      "detail": "name=FREE FIRE PANEL SELLER id=@FreeFirePanelSeller3"
+    },
+    {
+      "ts": "2026-12-22T13:07:23.827162+00:00",
+      "uid": 8816528707,
+      "action": "grpv_add",
+      "detail": "name=FILE CHANNEL id=@bkkit5u"
+    },
+    {
+      "ts": "2026-12-22T13:07:44.123493+00:00",
+      "uid": 8816528707,
+      "action": "ref_reward_set",
+      "detail": "10"
+    },
+    {
+      "ts": "2026-12-22T13:09:23.416354+00:00",
+      "uid": 8816528707,
+      "action": "credit_redeem_code_create",
+      "detail": "code=CREDIT262D7074 credits=20.0 uses=100"
+    },
+    {
+      "ts": "2026-12-22T13:10:21.946643+00:00",
+      "uid": 8162692393,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-22T13:10:27.120163+00:00",
+      "uid": 7712542533,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-22T13:10:52.909689+00:00",
+      "uid": 8894581637,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-22T13:11:03.720876+00:00",
+      "uid": 8755911692,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-22T13:12:01.349428+00:00",
+      "uid": 9060444906,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-22T13:12:21.449750+00:00",
+      "uid": 7678294644,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-22T13:12:47.906780+00:00",
+      "uid": 8816528707,
+      "action": "ref_reward_set",
+      "detail": "10"
+    },
+    {
+      "ts": "2026-12-22T13:13:16.987199+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=95c2635fb341f2c8"
+    },
+    {
+      "ts": "2026-12-22T13:13:35.556965+00:00",
+      "uid": 8360502242,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-22T13:20:26.277063+00:00",
+      "uid": 8990955935,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-22T13:24:27.664675+00:00",
+      "uid": 8181720032,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-22T13:25:04.668365+00:00",
+      "uid": 8716831311,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-22T13:40:44.009546+00:00",
+      "uid": 8616717312,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-22T13:51:03.922524+00:00",
+      "uid": 7777242287,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-22T14:18:18.676415+00:00",
+      "uid": 7598931348,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-22T14:58:29.109433+00:00",
+      "uid": 6116640154,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-22T15:48:29.833152+00:00",
+      "uid": 8157796187,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-22T16:19:36.923146+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=bot bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:19:46.792584+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=bots bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:19:58.293742+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=broadcast bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:20:07.925305+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=buy bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:20:19.557434+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=plans bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:20:31.391626+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=security bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:20:41.569288+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=stats bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:20:52.685705+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=support bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:21:10.051703+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=upload bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:21:27.407655+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=ticket bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:21:36.657242+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=wallet bytes=350960"
+    },
+    {
+      "ts": "2026-12-22T16:27:02.458059+00:00",
+      "uid": 8755911692,
+      "action": "plan_purchase_credits",
+      "detail": "plan=enterprise credits=350.0 id=cp_Z87U0U0NAY"
+    },
+    {
+      "ts": "2026-12-22T16:50:27.026912+00:00",
+      "uid": 8816528707,
+      "action": "credit_redeem_code_create",
+      "detail": "code=CREDIT6F7C63E2 credits=999.0 uses=2"
+    },
+    {
+      "ts": "2026-12-22T16:52:20.967650+00:00",
+      "uid": 8771273114,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT6F7C63E2 credits=999.0"
+    },
+    {
+      "ts": "2026-12-22T16:54:48.733623+00:00",
+      "uid": 6932209742,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT6F7C63E2 credits=999.0"
+    },
+    {
+      "ts": "2026-12-22T16:58:26.853185+00:00",
+      "uid": 8523918665,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-22T18:31:36.048651+00:00",
+      "uid": 8665008403,
+      "action": "bot_delete",
+      "detail": "bot=32dbc558ad37ef33; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-22T18:32:06.722418+00:00",
+      "uid": 8665008403,
+      "action": "bot_delete",
+      "detail": "bot=ce883a6cade9c287; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-23T01:24:49.925859+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=f5f558be9c0c0cff"
+    },
+    {
+      "ts": "2026-12-23T04:47:27.035457+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=67cffebb3942849a"
+    },
+    {
+      "ts": "2026-12-23T05:30:49.411226+00:00",
+      "uid": 9020527130,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-23T06:26:14.942385+00:00",
+      "uid": 720231231,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-23T06:26:44.779178+00:00",
+      "uid": 7524448410,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-23T07:24:03.061364+00:00",
+      "uid": 8816528707,
+      "action": "bot_delete",
+      "detail": "bot=63653b110fc5bc40; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-23T07:24:04.679172+00:00",
+      "uid": 8816528707,
+      "action": "bot_delete",
+      "detail": "bot=63653b110fc5bc40; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-23T07:24:34.282244+00:00",
+      "uid": 8816528707,
+      "action": "plan_edit",
+      "detail": "starter price_coins=150.0"
+    },
+    {
+      "ts": "2026-12-23T07:24:48.786168+00:00",
+      "uid": 8816528707,
+      "action": "plan_edit",
+      "detail": "basic price_coins=250.0"
+    },
+    {
+      "ts": "2026-12-23T07:25:07.504057+00:00",
+      "uid": 8816528707,
+      "action": "plan_edit",
+      "detail": "pro price_coins=300.0"
+    },
+    {
+      "ts": "2026-12-23T07:25:21.870156+00:00",
+      "uid": 8816528707,
+      "action": "plan_edit",
+      "detail": "enterprise price_coins=600.0"
+    },
+    {
+      "ts": "2026-12-23T07:25:36.044217+00:00",
+      "uid": 8816528707,
+      "action": "plan_toggle",
+      "detail": "lifetime enabled=False"
+    },
+    {
+      "ts": "2026-12-23T07:33:26.601388+00:00",
+      "uid": 8816528707,
+      "action": "broadcast_sent",
+      "detail": "sent=45 fail=2"
+    },
+    {
+      "ts": "2026-12-23T07:34:32.396800+00:00",
+      "uid": 8816528707,
+      "action": "broadcast_sent",
+      "detail": "sent=45 fail=2"
+    },
+    {
+      "ts": "2026-12-23T07:50:43.512789+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=880143d45b3be6b2"
+    },
+    {
+      "ts": "2026-12-23T07:53:16.821662+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=880143d45b3be6b2; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-23T07:58:48.729793+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=653ea603871ceb1d"
+    },
+    {
+      "ts": "2026-12-23T08:01:05.801732+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=653ea603871ceb1d; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-23T08:01:25.543029+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=6d25e8bf40f5a58b"
+    },
+    {
+      "ts": "2026-12-23T08:12:43.224054+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=6d25e8bf40f5a58b; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-23T08:38:26.859440+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=b8985b7c9798668a"
+    },
+    {
+      "ts": "2026-12-23T10:43:39.803073+00:00",
+      "uid": 8665008403,
+      "action": "bot_download",
+      "detail": "bot=b8985b7c9798668a"
+    },
+    {
+      "ts": "2026-12-23T11:18:43.465790+00:00",
+      "uid": 9254474315,
+      "action": "bot_delete",
+      "detail": "bot=1e738604ad1f6d3d; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-23T11:21:06.687217+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=b7d7579c302da429"
+    },
+    {
+      "ts": "2026-12-23T12:52:17.324014+00:00",
+      "uid": 8816528707,
+      "action": "owner_backup_sent",
+      "detail": "size=10219024 file=himanshu_bothost_complete_backup_20261223_125203.zip"
+    },
+    {
+      "ts": "2026-12-23T14:26:18.691586+00:00",
+      "uid": 8816528707,
+      "action": "reject_bot",
+      "detail": "bot=d3f743cc2a492140 reason=rejected by admin"
+    },
+    {
+      "ts": "2026-12-23T14:27:44.390660+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=b7a6ea1ac9aca1c0"
+    },
+    {
+      "ts": "2026-12-24T03:01:59.984083+00:00",
+      "uid": 9254474315,
+      "action": "bot_delete",
+      "detail": "bot=b7d7579c302da429; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-24T03:04:30.572007+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=251ea60f2823105d"
+    },
+    {
+      "ts": "2026-12-24T09:11:18.673985+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=6f2d75f1820d2256"
+    },
+    {
+      "ts": "2026-12-24T11:06:05.363009+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=83df174d3890892c"
+    },
+    {
+      "ts": "2026-12-24T12:10:49.650696+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=6f2d75f1820d2256; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-24T12:14:01.536898+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=8e70335a42ba6f3d"
+    },
+    {
+      "ts": "2026-12-24T12:17:32.465479+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=8e70335a42ba6f3d; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-24T12:17:54.723234+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=936155822217362e"
+    },
+    {
+      "ts": "2026-12-24T12:36:15.642127+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=936155822217362e; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-24T12:36:43.404877+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=3b077e296c7d0fdd"
+    },
+    {
+      "ts": "2026-12-24T12:52:48.330694+00:00",
+      "uid": 8816528707,
+      "action": "owner_backup_sent",
+      "detail": "size=10165960 file=himanshu_bothost_complete_backup_20261224_125232.zip"
+    },
+    {
+      "ts": "2026-12-24T12:56:28.483025+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=3b077e296c7d0fdd; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-24T12:56:53.491115+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=8ff8569e2034ab81"
+    },
+    {
+      "ts": "2026-12-24T13:11:53.346803+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=8ff8569e2034ab81; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-24T13:12:48.087366+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=ff5642aace2a8169"
+    },
+    {
+      "ts": "2026-12-24T13:14:29.875603+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=ff5642aace2a8169; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-24T13:14:57.056486+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=25ccfb07ecb07c17"
+    },
+    {
+      "ts": "2026-12-24T13:27:43.530927+00:00",
+      "uid": 8755911692,
+      "action": "bot_download",
+      "detail": "bot=25ccfb07ecb07c17"
+    },
+    {
+      "ts": "2026-12-24T13:27:57.821782+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=25ccfb07ecb07c17; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-24T13:28:20.061301+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=a371462a6d248899"
+    },
+    {
+      "ts": "2026-12-24T13:48:10.316415+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=a371462a6d248899; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-24T13:48:33.540745+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=8dc56232f2baf203"
+    },
+    {
+      "ts": "2026-12-24T22:59:16.402850+00:00",
+      "uid": 8709893303,
+      "action": "credit_redeem_code",
+      "detail": "code=CREDIT262D7074 credits=20.0"
+    },
+    {
+      "ts": "2026-12-25T02:33:37.920090+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=152b26f924ee563d"
+    },
+    {
+      "ts": "2026-12-25T03:15:30.670458+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=7a43e7d9f6dd2d86"
+    },
+    {
+      "ts": "2026-12-25T03:26:40.081670+00:00",
+      "uid": 6932209742,
+      "action": "plan_purchase_credits",
+      "detail": "plan=enterprise credits=600.0 id=cp_6I3ZX1X8SR"
+    },
+    {
+      "ts": "2026-12-25T03:27:00.976238+00:00",
+      "uid": 8816528707,
+      "action": "bot_delete",
+      "detail": "bot=10abd409ecbc0ed1; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T03:27:03.674584+00:00",
+      "uid": 6932209742,
+      "action": "plan_purchase_credits",
+      "detail": "plan=pro credits=300.0 id=cp_25ZPTFKSNX"
+    },
+    {
+      "ts": "2026-12-25T05:49:33.221255+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=8dc56232f2baf203; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T06:00:28.180102+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=a8d92bd25f11d47f"
+    },
+    {
+      "ts": "2026-12-25T06:14:20.315685+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=a8d92bd25f11d47f; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T06:14:46.023817+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=d4e8204dd134dc2f"
+    },
+    {
+      "ts": "2026-12-25T06:18:16.063398+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=0de8a8bbe96f7c92"
+    },
+    {
+      "ts": "2026-12-25T07:08:33.279232+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=d4e8204dd134dc2f; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T07:08:52.027898+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=0de8a8bbe96f7c92; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T07:09:09.677562+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=b7a6ea1ac9aca1c0; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T07:09:40.397819+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=9a2f0f7bc143b91d"
+    },
+    {
+      "ts": "2026-12-25T07:28:01.673022+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=9a2f0f7bc143b91d; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T07:28:22.505846+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=1a10215790b8a9e1"
+    },
+    {
+      "ts": "2026-12-25T07:39:12.618167+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=a2b3717318e2327b"
+    },
+    {
+      "ts": "2026-12-25T08:54:45.977305+00:00",
+      "uid": 6341103048,
+      "action": "bot_download",
+      "detail": "bot=7a43e7d9f6dd2d86"
+    },
+    {
+      "ts": "2026-12-25T08:56:01.979228+00:00",
+      "uid": 6341103048,
+      "action": "bot_delete",
+      "detail": "bot=7a43e7d9f6dd2d86; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T09:02:49.045963+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=01f56fde99c486e8"
+    },
+    {
+      "ts": "2026-12-25T10:12:19.597205+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=a2b3717318e2327b; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T10:12:35.609138+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=1a10215790b8a9e1; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T10:12:55.317652+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=e4c8f69edcf26ec5"
+    },
+    {
+      "ts": "2026-12-25T10:28:29.524074+00:00",
+      "uid": 7678294644,
+      "action": "bot_delete",
+      "detail": "bot=95c2635fb341f2c8; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T10:55:50.802088+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=4fba85cca1ff3ee6"
+    },
+    {
+      "ts": "2026-12-25T14:03:53.028824+00:00",
+      "uid": 8816528707,
+      "action": "owner_backup_sent",
+      "detail": "size=4631368 file=himanshu_bothost_complete_backup_20261225_140351.zip"
+    },
+    {
+      "ts": "2026-12-25T14:07:25.308667+00:00",
+      "uid": 8816528707,
+      "action": "ref_reward_set",
+      "detail": "10"
+    },
+    {
+      "ts": "2026-12-25T14:07:57.428730+00:00",
+      "uid": 8816528707,
+      "action": "plan_edit",
+      "detail": "starter price_coins=150.0"
+    },
+    {
+      "ts": "2026-12-25T14:08:08.515045+00:00",
+      "uid": 8816528707,
+      "action": "plan_edit",
+      "detail": "basic price_coins=250.0"
+    },
+    {
+      "ts": "2026-12-25T14:08:26.687138+00:00",
+      "uid": 8816528707,
+      "action": "plan_edit",
+      "detail": "pro price_coins=450.0"
+    },
+    {
+      "ts": "2026-12-25T14:08:42.245220+00:00",
+      "uid": 8816528707,
+      "action": "plan_edit",
+      "detail": "enterprise price_coins=599.0"
+    },
+    {
+      "ts": "2026-12-25T14:08:52.674888+00:00",
+      "uid": 8816528707,
+      "action": "plan_delete",
+      "detail": "lifetime: Plan deleted."
+    },
+    {
+      "ts": "2026-12-25T14:17:07.799401+00:00",
+      "uid": 8816528707,
+      "action": "broadcast_sent",
+      "detail": "type=text sent=60 fail=4"
+    },
+    {
+      "ts": "2026-12-25T14:18:46.316336+00:00",
+      "uid": 8816528707,
+      "action": "grpv_add",
+      "detail": "name=HIMANSHU FILE CHANNEL id=@bkkit5u"
+    },
+    {
+      "ts": "2026-12-25T14:19:38.567625+00:00",
+      "uid": 8816528707,
+      "action": "grpv_add",
+      "detail": "name=FREE FIRE PANEL SELLER id=@FreeFirePanelSeller3"
+    },
+    {
+      "ts": "2026-12-25T14:35:00.451304+00:00",
+      "uid": 8816528707,
+      "action": "broadcast_sent",
+      "detail": "type=text sent=61 fail=5"
+    },
+    {
+      "ts": "2026-12-25T14:50:32.270077+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=1a2e1988d8de91ea"
+    },
+    {
+      "ts": "2026-12-25T15:20:15.316625+00:00",
+      "uid": 7678294644,
+      "action": "bot_delete",
+      "detail": "bot=4fba85cca1ff3ee6; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T15:21:06.258222+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=e21c02f4e6ab5366"
+    },
+    {
+      "ts": "2026-12-25T15:22:30.353114+00:00",
+      "uid": 6341103048,
+      "action": "bot_delete",
+      "detail": "bot=01f56fde99c486e8; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-25T15:25:10.088584+00:00",
+      "uid": 8816528707,
+      "action": "approve_bot",
+      "detail": "bot=e213b3eb1e9c8ba3"
+    },
+    {
+      "ts": "2026-12-26T02:58:49.051965+00:00",
+      "uid": 8816528707,
+      "action": "owner_backup_sent",
+      "detail": "size=4638370 file=himanshu_bothost_complete_backup_20261226_025843.zip"
+    },
+    {
+      "ts": "2026-12-26T03:37:50.799365+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=main bytes=168480"
+    },
+    {
+      "ts": "2026-12-26T03:40:18.655472+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=e4c8f69edcf26ec5; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-26T03:40:25.690879+00:00",
+      "uid": 8755911692,
+      "action": "bot_delete",
+      "detail": "bot=e21c02f4e6ab5366; stop_ok=True"
+    },
+    {
+      "ts": "2026-12-26T03:41:46.703127+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=admin bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T03:41:50.891610+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=bot bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T03:41:58.272102+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=bots bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T03:42:21.476362+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=buy bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T03:42:29.722785+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=broadcast bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T03:42:42.261009+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=main bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T03:42:51.283097+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=plans bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T06:21:47.712721+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=admin bytes=396267"
+    }
+  ],
+  "credit_redeem_codes": {
+    "CREDIT262D7074": {
+      "credits": 20.0,
+      "max_uses": 100,
+      "uses": 20,
+      "per_user_limit": 1,
+      "used_by": {
+        "8162692393": 1,
+        "7712542533": 1,
+        "8894581637": 1,
+        "8755911692": 1,
+        "9060444906": 1,
+        "7678294644": 1,
+        "8360502242": 1,
+        "8990955935": 1,
+        "8181720032": 1,
+        "8716831311": 1,
+        "8616717312": 1,
+        "7777242287": 1,
+        "7598931348": 1,
+        "6116640154": 1,
+        "8157796187": 1,
+        "8523918665": 1,
+        "9020527130": 1,
+        "720231231": 1,
+        "7524448410": 1,
+        "8709893303": 1
+      },
+      "enabled": true,
+      "expiry": "2026-12-29T13:09:23.401056+00:00",
+      "validity": "7d",
+      "created_at": "2026-12-22T13:09:23.401085+00:00",
+      "created_by": 8816528707,
+      "redemption_log": [
+        {
+          "uid": 8162692393,
+          "credits": 20.0,
+          "ts": "2026-12-22T13:10:21.932620+00:00"
+        },
+        {
+          "uid": 7712542533,
+          "credits": 20.0,
+          "ts": "2026-12-22T13:10:27.108044+00:00"
+        },
+        {
+          "uid": 8894581637,
+          "credits": 20.0,
+          "ts": "2026-12-22T13:10:52.895113+00:00"
+        },
+        {
+          "uid": 8755911692,
+          "credits": 20.0,
+          "ts": "2026-12-22T13:11:03.705888+00:00"
+        },
+        {
+          "uid": 9060444906,
+          "credits": 20.0,
+          "ts": "2026-12-22T13:12:01.322797+00:00"
+        },
+        {
+          "uid": 7678294644,
+          "credits": 20.0,
+          "ts": "2026-12-22T13:12:21.431287+00:00"
+        },
+        {
+          "uid": 8360502242,
+          "credits": 20.0,
+          "ts": "2026-12-22T13:13:35.537670+00:00"
+        },
+        {
+          "uid": 8990955935,
+          "credits": 20.0,
+          "ts": "2026-12-22T13:20:26.260098+00:00"
+        },
+        {
+          "uid": 8181720032,
+          "credits": 20.0,
+          "ts": "2026-12-22T13:24:27.642104+00:00"
+        },
+        {
+          "uid": 8716831311,
+          "credits": 20.0,
+          "ts": "2026-12-22T13:25:04.647892+00:00"
+        },
+        {
+          "uid": 8616717312,
+          "credits": 20.0,
+          "ts": "2026-12-22T13:40:43.959090+00:00"
+        },
+        {
+          "uid": 7777242287,
+          "credits": 20.0,
+          "ts": "2026-12-22T13:51:03.898909+00:00"
+        },
+        {
+          "uid": 7598931348,
+          "credits": 20.0,
+          "ts": "2026-12-22T14:18:18.656801+00:00"
+        },
+        {
+          "uid": 6116640154,
+          "credits": 20.0,
+          "ts": "2026-12-22T14:58:29.093805+00:00"
+        },
+        {
+          "uid": 8157796187,
+          "credits": 20.0,
+          "ts": "2026-12-22T15:48:29.819112+00:00"
+        },
+        {
+          "uid": 8523918665,
+          "credits": 20.0,
+          "ts": "2026-12-22T16:58:26.831623+00:00"
+        },
+        {
+          "uid": 9020527130,
+          "credits": 20.0,
+          "ts": "2026-12-23T05:30:49.397724+00:00"
+        },
+        {
+          "uid": 720231231,
+          "credits": 20.0,
+          "ts": "2026-12-23T06:26:14.913194+00:00"
+        },
+        {
+          "uid": 7524448410,
+          "credits": 20.0,
+          "ts": "2026-12-23T06:26:44.757280+00:00"
+        },
+        {
+          "uid": 8709893303,
+          "credits": 20.0,
+          "ts": "2026-12-24T22:59:16.375940+00:00"
+        }
+      ]
+    },
+    "CREDIT6F7C63E2": {
+      "credits": 999.0,
+      "max_uses": 2,
+      "uses": 2,
+      "per_user_limit": 1,
+      "used_by": {
+        "8771273114": 1,
+        "6932209742": 1
+      },
+      "enabled": true,
+      "expiry": "2026-12-22T17:50:27.004522+00:00",
+      "validity": "1h",
+      "created_at": "2026-12-22T16:50:27.004612+00:00",
+      "created_by": 8816528707,
+      "redemption_log": [
+        {
+          "uid": 8771273114,
+          "credits": 999.0,
+          "ts": "2026-12-22T16:52:20.941259+00:00"
+        },
+        {
+          "uid": 6932209742,
+          "credits": 999.0,
+          "ts": "2026-12-22T16:54:48.710405+00:00"
+        }
+      ]
+    }
+  },
+  "coupons": {},
+  "tickets": {},
+  "scheduled_broadcasts": [],
+  "notes": {},
+  "rate_violations": {},
+  "scan_log": [
+    {
+      "ts": "2026-12-22T12:51:56.604888+00:00",
+      "uid": "9254474315",
+      "filename": "lavnewprminumhosterrobot.py",
+      "verdict": "SAFE",
+      "risk_score": 15,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-22T12:55:01.192336+00:00",
+      "uid": "9254474315",
+      "filename": "storel.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-22T12:57:15.747168+00:00",
+      "uid": "9254474315",
+      "filename": "premiumhostingbot.py",
+      "verdict": "SAFE",
+      "risk_score": 5,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-22T13:12:58.367888+00:00",
+      "uid": "7678294644",
+      "filename": "requirements.txt",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 30,
+      "summary": "File type 'requirements.txt' allow nahi hai."
+    },
+    {
+      "ts": "2026-12-22T18:30:38.145173+00:00",
+      "uid": "8665008403",
+      "filename": "requirements.txt",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 30,
+      "summary": "File type 'requirements.txt' allow nahi hai."
+    },
+    {
+      "ts": "2026-12-22T18:30:39.422082+00:00",
+      "uid": "8665008403",
+      "filename": "bot.py",
+      "verdict": "SAFE",
+      "risk_score": 20,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-22T20:28:34.835710+00:00",
+      "uid": "8660068736",
+      "filename": "Hosting_1AM-FIX.py",
+      "verdict": "SAFE",
+      "risk_score": 20,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-23T04:05:20.269440+00:00",
+      "uid": "5788268046",
+      "filename": "money_manager_bot_updated.py",
+      "verdict": "SAFE",
+      "risk_score": 15,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-23T07:23:20.717405+00:00",
+      "uid": "8816528707",
+      "filename": "README.md",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 30,
+      "summary": "File type 'readme.md' allow nahi hai."
+    },
+    {
+      "ts": "2026-12-23T07:50:36.797451+00:00",
+      "uid": "8755911692",
+      "filename": "sms_bot.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-23T07:58:38.747035+00:00",
+      "uid": "8755911692",
+      "filename": "emoji.json",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 30,
+      "summary": "File type 'emoji.json' allow nahi hai."
+    },
+    {
+      "ts": "2026-12-23T08:01:18.351291+00:00",
+      "uid": "8755911692",
+      "filename": "emoji.json",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 30,
+      "summary": "File type 'emoji.json' allow nahi hai."
+    },
+    {
+      "ts": "2026-12-23T08:36:54.238324+00:00",
+      "uid": "8665008403",
+      "filename": "requirements.txt",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 30,
+      "summary": "File type 'requirements.txt' allow nahi hai."
+    },
+    {
+      "ts": "2026-12-23T11:20:59.849669+00:00",
+      "uid": "9254474315",
+      "filename": "uffsell.py",
+      "verdict": "SAFE",
+      "risk_score": 15,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-23T14:25:51.404455+00:00",
+      "uid": "8755911692",
+      "filename": "README.txt",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 30,
+      "summary": "File type 'readme.txt' allow nahi hai."
+    },
+    {
+      "ts": "2026-12-23T14:27:24.488347+00:00",
+      "uid": "8755911692",
+      "filename": "README.txt",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 30,
+      "summary": "File type 'readme.txt' allow nahi hai."
+    },
+    {
+      "ts": "2026-12-24T03:02:15.589448+00:00",
+      "uid": "9254474315",
+      "filename": "premiumhostingbotlav.py",
+      "verdict": "SAFE",
+      "risk_score": 15,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-24T09:11:09.258376+00:00",
+      "uid": "8755911692",
+      "filename": "requirements.txt",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 30,
+      "summary": "File type 'requirements.txt' allow nahi hai."
+    },
+    {
+      "ts": "2026-12-24T10:59:14.015625+00:00",
+      "uid": "8418284588",
+      "filename": "dataleakerosint.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-24T10:59:14.288179+00:00",
+      "uid": "8418284588",
+      "filename": "AfzalOcintBot.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-24T12:13:54.135920+00:00",
+      "uid": "8755911692",
+      "filename": "jwtautoupdatebot.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-24T12:17:47.208396+00:00",
+      "uid": "8755911692",
+      "filename": "jwtautoupdatebot_fixed.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-24T12:36:38.058968+00:00",
+      "uid": "8755911692",
+      "filename": "jwtautoupdatebot_fixed.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-24T12:56:45.804279+00:00",
+      "uid": "8755911692",
+      "filename": "bot_fixed_menu_fixed.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-24T13:12:42.155907+00:00",
+      "uid": "8755911692",
+      "filename": "bot_fixed.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-24T13:14:45.553283+00:00",
+      "uid": "8755911692",
+      "filename": "jwtautoupdatebot_fixed.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-24T13:28:15.098688+00:00",
+      "uid": "8755911692",
+      "filename": "bot_fixed.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-24T13:48:26.262532+00:00",
+      "uid": "8755911692",
+      "filename": "bot_fixed.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-24T15:01:52.416631+00:00",
+      "uid": "8816528707",
+      "filename": "AfzalOcintBot.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T02:30:22.026794+00:00",
+      "uid": "7471068877",
+      "filename": "fbedit.py",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 10,
+      "summary": "🔍 File suspicious hai. Admin se manual review karwao."
+    },
+    {
+      "ts": "2026-12-25T03:13:17.488728+00:00",
+      "uid": "6341103048",
+      "filename": "bot.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T05:59:39.704295+00:00",
+      "uid": "8755911692",
+      "filename": "auto-like-bot-src-fixed.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T06:14:37.456855+00:00",
+      "uid": "8755911692",
+      "filename": "auto-like-bot.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T06:18:05.409832+00:00",
+      "uid": "8755911692",
+      "filename": "bot_fixed.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T07:09:29.379568+00:00",
+      "uid": "8755911692",
+      "filename": "requirements.txt",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 30,
+      "summary": "File type 'requirements.txt' allow nahi hai."
+    },
+    {
+      "ts": "2026-12-25T07:28:17.341694+00:00",
+      "uid": "8755911692",
+      "filename": "requirements.txt",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 30,
+      "summary": "File type 'requirements.txt' allow nahi hai."
+    },
+    {
+      "ts": "2026-12-25T07:38:47.185031+00:00",
+      "uid": "8755911692",
+      "filename": "auto-like-bot.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T08:56:10.862651+00:00",
+      "uid": "6341103048",
+      "filename": "bot_updated.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T10:12:49.518061+00:00",
+      "uid": "8755911692",
+      "filename": "bot_ff.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T10:28:52.930831+00:00",
+      "uid": "7678294644",
+      "filename": "Klaus_HOSTER.py",
+      "verdict": "SAFE",
+      "risk_score": 0,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T14:49:43.869875+00:00",
+      "uid": "8500646695",
+      "filename": "dev.ka.bot.hai.py",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 35,
+      "summary": "🔍 File suspicious hai. Admin se manual review karwao."
+    },
+    {
+      "ts": "2026-12-25T15:21:02.226848+00:00",
+      "uid": "8755911692",
+      "filename": "bot_fixed.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T15:23:47.879547+00:00",
+      "uid": "7678294644",
+      "filename": "damienmain.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-25T15:24:05.596875+00:00",
+      "uid": "6341103048",
+      "filename": "bot_updated.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    }
+  ],
+  "referral_claims": {},
+  "trial_used_ids": [],
+  "_schema_version": 2,
+  "meta": {
+    "free_slot_expiry_v1_initialized": true,
+    "free_slot_expiry_v1_initialized_at": "2026-12-25T14:03:51.816618+00:00"
+  }
+}
