@@ -36,7 +36,7 @@
       "plan": "free",
       "plan_expires": "2027-01-01T14:03:51.816618+00:00",
       "joined": "2026-12-22T12:52:27.397264+00:00",
-      "last_seen": "2026-12-26T06:21:37.221912+00:00",
+      "last_seen": "2026-12-26T06:26:27.664061+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -53,7 +53,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 383
+        "logins": 426
       },
       "free_slot_reminded": false,
       "free_slot_expired": false
@@ -6324,6 +6324,102 @@
       "uid": 8816528707,
       "action": "menu_photo_replace",
       "detail": "key=plans bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T06:21:47.712721+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=admin bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T06:21:56.541546+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=bot bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T06:22:07.854144+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=bots bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T06:22:16.971587+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=broadcast bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T06:22:31.250031+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=buy bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T06:22:57.190764+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=main bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T06:23:11.687059+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=plans bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T06:23:22.518289+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=security bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T06:23:33.803637+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=stats bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T06:23:45.273270+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=support bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T06:24:04.252344+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=ticket bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T06:24:14.930882+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=upload bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T06:24:26.391232+00:00",
+      "uid": 8816528707,
+      "action": "menu_photo_replace",
+      "detail": "key=wallet bytes=396267"
+    },
+    {
+      "ts": "2026-12-26T06:24:39.962324+00:00",
+      "uid": 8816528707,
+      "action": "ref_reward_set",
+      "detail": "10"
+    },
+    {
+      "ts": "2026-12-26T06:25:00.948754+00:00",
+      "uid": 8816528707,
+      "action": "plan_delete",
+      "detail": "lifetime: Plan deleted."
+    },
+    {
+      "ts": "2026-12-26T06:26:27.707891+00:00",
+      "uid": 8816528707,
+      "action": "grpv_add",
+      "detail": "name=FILE WALA CHANNEL id=@bkkit5u"
     }
   ],
   "credit_redeem_codes": {
